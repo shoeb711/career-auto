@@ -41,7 +41,7 @@ jobs:
       - name: Install Node dependencies
         run: npm ci
 
-       - name: Install Hermes Agent
+      - name: Install Hermes Agent
         shell: bash
         run: |
           curl -fsSL https://hermes-agent.nousresearch.com/install.sh \
