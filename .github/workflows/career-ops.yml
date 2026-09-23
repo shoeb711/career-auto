@@ -98,5 +98,7 @@ jobs:
           fi
 
           git commit -m "chore: update career ops state"
+          git fetch origin main
+          git rebase origin/main
 
-          git push
+          git push origin HEAD:main
