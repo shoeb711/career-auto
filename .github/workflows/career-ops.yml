@@ -23,30 +23,30 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 20
           cache: npm
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
       - name: Install Node dependencies
         run: npm ci
 
-      - name: Install Hermes Agent
+       - name: Install Hermes Agent
         shell: bash
         run: |
           curl -fsSL https://hermes-agent.nousresearch.com/install.sh \
             | bash -s -- \
-              --tag v0.21.4 \
+              --branch main \
               --hermes-home "$HERMES_HOME" \
               --skip-setup \
               --non-interactive
