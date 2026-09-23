@@ -2,98 +2,46 @@ const fs = require("fs");
 const path = require("path");
 const { spawn } = require("child_process");
 
-const JOB_AGENT_DIR =
-  path.resolve(__dirname, "..");
+const { getHermesRuntime } = require("./hermes-runtime");
 
-const HERMES_DIR = path.resolve(
-  JOB_AGENT_DIR,
-  "..",
-  "hermes-agent"
-);
+const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
-const INPUT_FILE =
-  process.argv[2] || "discovered-jobs.json";
+const INPUT_FILE = process.argv[2] || "discovered-jobs.json";
 
-const JOBS_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  INPUT_FILE
-);
+const JOBS_PATH = path.join(JOB_AGENT_DIR, "data", INPUT_FILE);
 
-const PROMPT_PATH = path.join(
-  JOB_AGENT_DIR,
-  "prompts",
-  "date-verification.md"
-);
+const PROMPT_PATH = path.join(JOB_AGENT_DIR, "prompts", "date-verification.md");
 
-const OUTPUT_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "date-verified-jobs.json"
-);
+const OUTPUT_PATH = path.join(JOB_AGENT_DIR, "data", "date-verified-jobs.json");
 
-const RAW_DIR = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "raw"
-);
+const RAW_DIR = path.join(JOB_AGENT_DIR, "data", "raw");
 
 function readJson(filePath) {
-  return JSON.parse(
-    fs.readFileSync(
-      filePath,
-      "utf8"
-    )
-  );
+  return JSON.parse(fs.readFileSync(filePath, "utf8"));
 }
 
 function readFile(filePath) {
-  return fs.readFileSync(
-    filePath,
-    "utf8"
-  );
+  return fs.readFileSync(filePath, "utf8");
 }
 
 function extractJsonObject(text) {
-  const start =
-    text.indexOf("{");
+  const start = text.indexOf("{");
 
-  const end =
-    text.lastIndexOf("}");
+  const end = text.lastIndexOf("}");
 
-  if (
-    start === -1 ||
-    end === -1 ||
-    end <= start
-  ) {
-    throw new Error(
-      "No JSON object found in Hermes response"
-    );
+  if (start === -1 || end === -1 || end <= start) {
+    throw new Error("No JSON object found in Hermes response");
   }
 
-  const jsonText =
-    text.slice(
-      start,
-      end + 1
-    );
+  const jsonText = text.slice(start, end + 1);
 
-  return JSON.parse(
-    jsonText
-  );
+  return JSON.parse(jsonText);
 }
 
-function buildPrompt(
-  job,
-  instructions
-) {
-  const currentTime =
-    new Date();
+function buildPrompt(job, instructions) {
+  const currentTime = new Date();
 
-  const windowStart =
-    new Date(
-      currentTime.getTime() -
-        72 * 60 * 60 * 1000
-    );
+  const windowStart = new Date(currentTime.getTime() - 72 * 60 * 60 * 1000);
 
   return `
 ${instructions}
@@ -115,11 +63,7 @@ ${currentTime.toISOString()}
 
 ## Job To Verify
 
-${JSON.stringify(
-  job,
-  null,
-  2
-)}
+${JSON.stringify(job, null, 2)}
 
 ---
 
@@ -132,162 +76,105 @@ by the verification instructions.
 }
 
 function runHermes(prompt) {
-  return new Promise(
-    (resolve, reject) => {
-      const hermesPath =
-        path.join(
-          HERMES_DIR,
-          "hermes"
-        );
+  return new Promise((resolve, reject) => {
+    let runtime;
 
-      const process =
-        spawn(
-          "python",
-          [
-            hermesPath,
-            "--oneshot",
-            prompt,
-          ],
-          {
-            cwd: HERMES_DIR,
-            stdio: [
-              "ignore",
-              "pipe",
-              "pipe",
-            ],
-            shell: false,
-          }
-        );
-
-      let stdout = "";
-      let stderr = "";
-
-      process.stdout.on(
-        "data",
-        (data) => {
-          stdout +=
-            data.toString();
-        }
-      );
-
-      process.stderr.on(
-        "data",
-        (data) => {
-          stderr +=
-            data.toString();
-        }
-      );
-
-      process.on(
-        "error",
-        reject
-      );
-
-      process.on(
-        "close",
-        (code) => {
-          if (code !== 0) {
-            reject(
-              new Error(
-                `Hermes exited with code ${code}\n${stderr}`
-              )
-            );
-
-            return;
-          }
-
-          resolve(
-            stdout.trim()
-          );
-        }
-      );
+    try {
+      runtime = getHermesRuntime();
+    } catch (error) {
+      reject(error);
+      return;
     }
-  );
-}
 
-function saveRawResponse(
-  jobId,
-  response
-) {
-  fs.mkdirSync(
-    RAW_DIR,
-    {
-      recursive: true,
-    }
-  );
-
-  const filePath =
-    path.join(
-      RAW_DIR,
-      `date-${jobId}.txt`
+    const child = spawn(
+      runtime.hermesPython,
+      [runtime.hermesScript, "--oneshot", prompt],
+      {
+        cwd: runtime.hermesDir,
+        stdio: ["ignore", "pipe", "pipe"],
+        shell: false,
+        env: {
+          ...process.env,
+        },
+      },
     );
 
-  fs.writeFileSync(
-    filePath,
-    response,
-    "utf8"
-  );
+    let stdout = "";
+    let stderr = "";
+
+    child.stdout.on("data", (data) => {
+      stdout += data.toString();
+    });
+
+    child.stderr.on("data", (data) => {
+      stderr += data.toString();
+    });
+
+    child.on("error", (error) => {
+      reject(new Error(`Failed to start Hermes:\n${error.message}`));
+    });
+
+    child.on("close", (code) => {
+      if (code !== 0) {
+        reject(
+          new Error(
+            [`Hermes exited with code ${code}`, stderr.trim()]
+              .filter(Boolean)
+              .join("\n"),
+          ),
+        );
+
+        return;
+      }
+
+      resolve(stdout.trim());
+    });
+  });
 }
 
-async function verifyJobs(
-  jobs,
-  instructions
-) {
+function saveRawResponse(jobId, response) {
+  fs.mkdirSync(RAW_DIR, {
+    recursive: true,
+  });
+
+  const filePath = path.join(RAW_DIR, `date-${jobId}.txt`);
+
+  fs.writeFileSync(filePath, response, "utf8");
+}
+
+async function verifyJobs(jobs, instructions) {
   const results = [];
 
-  for (
-    const [
-      index,
-      job,
-    ] of jobs.entries()
-  ) {
+  for (const [index, job] of jobs.entries()) {
     console.log(
-      `\n[${index + 1}/${jobs.length}] ${job.title} — ${job.company}`
+      `\n[${index + 1}/${jobs.length}] ${job.title} — ${job.company}`,
     );
 
     try {
-      const prompt =
-        buildPrompt(
-          job,
-          instructions
-        );
+      const prompt = buildPrompt(job, instructions);
 
-      const response =
-        await runHermes(
-          prompt
-        );
+      const response = await runHermes(prompt);
 
-      saveRawResponse(
-        job.id,
-        response
-      );
+      saveRawResponse(job.id, response);
 
-      const verification =
-        extractJsonObject(
-          response
-        );
+      const verification = extractJsonObject(response);
 
       results.push({
         ...job,
         ...verification,
         id: job.id,
-        job_url:
-          job.job_url,
+        job_url: job.job_url,
       });
 
       console.log(
         verification.date_found
           ? `Date verified: ${verification.posted_date}`
-          : "Date could not be verified."
+          : "Date could not be verified.",
       );
     } catch (error) {
-      console.error(
-        `Date verification failed for ${job.id}:`
-      );
+      console.error(`Date verification failed for ${job.id}:`);
 
-      console.error(
-        error.message
-      );
+      console.error(error.message);
 
       results.push({
         ...job,
@@ -309,63 +196,29 @@ async function verifyJobs(
 
 async function main() {
   try {
-    const jobs =
-      readJson(
-        JOBS_PATH
-      );
+    const jobs = readJson(JOBS_PATH);
 
     if (!Array.isArray(jobs)) {
-      throw new Error(
-        "discovered-jobs.json must contain an array"
-      );
+      throw new Error("discovered-jobs.json must contain an array");
     }
 
-    const instructions =
-      readFile(
-        PROMPT_PATH
-      );
+    const instructions = readFile(PROMPT_PATH);
 
-    console.log(
-      `Jobs to verify: ${jobs.length}`
-    );
+    console.log(`Jobs to verify: ${jobs.length}`);
 
-    const results =
-      await verifyJobs(
-        jobs,
-        instructions
-      );
+    const results = await verifyJobs(jobs, instructions);
 
-    fs.writeFileSync(
-      OUTPUT_PATH,
-      JSON.stringify(
-        results,
-        null,
-        2
-      ),
-      "utf8"
-    );
+    fs.writeFileSync(OUTPUT_PATH, JSON.stringify(results, null, 2), "utf8");
 
-    const verified =
-      results.filter(
-        (job) =>
-          job.posting_date_verified
-      );
+    const verified = results.filter((job) => job.posting_date_verified);
 
-    console.log(
-      `\nVerified dates: ${verified.length}/${results.length}`
-    );
+    console.log(`\nVerified dates: ${verified.length}/${results.length}`);
 
-    console.log(
-      `Date-verified jobs saved to:\n${OUTPUT_PATH}`
-    );
+    console.log(`Date-verified jobs saved to:\n${OUTPUT_PATH}`);
   } catch (error) {
-    console.error(
-      "\nDate verification failed:"
-    );
+    console.error("\nDate verification failed:");
 
-    console.error(
-      error.message
-    );
+    console.error(error.message);
 
     process.exitCode = 1;
   }

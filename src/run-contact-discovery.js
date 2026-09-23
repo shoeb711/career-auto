@@ -2,60 +2,28 @@ const fs = require("fs");
 const path = require("path");
 const { spawn } = require("child_process");
 
-const {
-  addContactId,
-  deduplicateContacts,
-} = require("./contact-identity");
+const { getHermesRuntime } = require("./hermes-runtime");
 
-const {
-  getState,
-  upsertContact,
-} = require("./job-state");
+const { addContactId, deduplicateContacts } = require("./contact-identity");
 
-const JOB_AGENT_DIR =
-  path.resolve(__dirname, "..");
+const { getState, upsertContact } = require("./job-state");
 
-const HERMES_DIR = path.resolve(
-  JOB_AGENT_DIR,
-  "..",
-  "hermes-agent"
-);
+const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
-const PROFILE_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "candidate-profile.json"
-);
+const PROFILE_PATH = path.join(JOB_AGENT_DIR, "data", "candidate-profile.json");
 
-const PROMPT_PATH = path.join(
-  JOB_AGENT_DIR,
-  "prompts",
-  "contact-discovery.md"
-);
+const PROMPT_PATH = path.join(JOB_AGENT_DIR, "prompts", "contact-discovery.md");
 
-const OUTPUT_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "contacts.json"
-);
+const OUTPUT_PATH = path.join(JOB_AGENT_DIR, "data", "contacts.json");
 
-const RAW_DIR = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "raw"
-);
+const RAW_DIR = path.join(JOB_AGENT_DIR, "data", "raw");
 
 function readFile(filePath) {
-  return fs.readFileSync(
-    filePath,
-    "utf8"
-  );
+  return fs.readFileSync(filePath, "utf8");
 }
 
 function readJson(filePath) {
-  return JSON.parse(
-    readFile(filePath)
-  );
+  return JSON.parse(readFile(filePath));
 }
 
 function extractJsonArray(text) {
@@ -64,35 +32,18 @@ function extractJsonArray(text) {
     .replace(/```/g, "")
     .trim();
 
-  const start =
-    cleanedText.indexOf("[");
+  const start = cleanedText.indexOf("[");
 
-  const end =
-    cleanedText.lastIndexOf("]");
+  const end = cleanedText.lastIndexOf("]");
 
-  if (
-    start === -1 ||
-    end === -1 ||
-    end <= start
-  ) {
-    throw new Error(
-      "No JSON array found in Hermes response"
-    );
+  if (start === -1 || end === -1 || end <= start) {
+    throw new Error("No JSON array found in Hermes response");
   }
 
-  return JSON.parse(
-    cleanedText.slice(
-      start,
-      end + 1
-    )
-  );
+  return JSON.parse(cleanedText.slice(start, end + 1));
 }
 
-function buildPrompt({
-  job,
-  candidateProfile,
-  instructions,
-}) {
+function buildPrompt({ job, candidateProfile, instructions }) {
   return `
 ${instructions}
 
@@ -100,21 +51,13 @@ ${instructions}
 
 ## Candidate Profile
 
-${JSON.stringify(
-  candidateProfile,
-  null,
-  2
-)}
+${JSON.stringify(candidateProfile, null, 2)}
 
 ---
 
 ## Job
 
-${JSON.stringify(
-  job,
-  null,
-  2
-)}
+${JSON.stringify(job, null, 2)}
 
 ---
 
@@ -126,235 +69,147 @@ Return ONLY the JSON array requested by the instructions.
 }
 
 function runHermes(prompt) {
-  return new Promise(
-    (resolve, reject) => {
-      const hermesPath =
-        path.join(
-          HERMES_DIR,
-          "hermes"
-        );
+  return new Promise((resolve, reject) => {
+    let runtime;
 
-      const child =
-        spawn(
-          "python",
-          [
-            hermesPath,
-            "--oneshot",
-            prompt,
-          ],
-          {
-            cwd: HERMES_DIR,
-            stdio: [
-              "ignore",
-              "pipe",
-              "pipe",
-            ],
-            shell: false,
-          }
-        );
-
-      let stdout = "";
-      let stderr = "";
-
-      child.stdout.on(
-        "data",
-        (data) => {
-          stdout +=
-            data.toString();
-        }
-      );
-
-      child.stderr.on(
-        "data",
-        (data) => {
-          stderr +=
-            data.toString();
-        }
-      );
-
-      child.on(
-        "error",
-        reject
-      );
-
-      child.on(
-        "close",
-        (code) => {
-          if (code !== 0) {
-            reject(
-              new Error(
-                `Hermes exited with code ${code}\n${stderr}`
-              )
-            );
-
-            return;
-          }
-
-          resolve(
-            stdout.trim()
-          );
-        }
-      );
+    try {
+      runtime = getHermesRuntime();
+    } catch (error) {
+      reject(error);
+      return;
     }
-  );
-}
 
-function saveRawResponse(
-  jobId,
-  response
-) {
-  fs.mkdirSync(
-    RAW_DIR,
-    {
-      recursive: true,
-    }
-  );
-
-  const filePath =
-    path.join(
-      RAW_DIR,
-      `contacts-${jobId}.txt`
+    const child = spawn(
+      runtime.hermesPython,
+      [runtime.hermesScript, "--oneshot", prompt],
+      {
+        cwd: runtime.hermesDir,
+        stdio: ["ignore", "pipe", "pipe"],
+        shell: false,
+        env: {
+          ...process.env,
+        },
+      },
     );
 
-  fs.writeFileSync(
-    filePath,
-    response,
-    "utf8"
-  );
+    let stdout = "";
+    let stderr = "";
+
+    child.stdout.on("data", (data) => {
+      stdout += data.toString();
+    });
+
+    child.stderr.on("data", (data) => {
+      stderr += data.toString();
+    });
+
+    child.on("error", (error) => {
+      reject(new Error(`Failed to start Hermes:\n${error.message}`));
+    });
+
+    child.on("close", (code) => {
+      if (code !== 0) {
+        reject(
+          new Error(
+            [`Hermes exited with code ${code}`, stderr.trim()]
+              .filter(Boolean)
+              .join("\n"),
+          ),
+        );
+
+        return;
+      }
+
+      resolve(stdout.trim());
+    });
+  });
+}
+
+function saveRawResponse(jobId, response) {
+  fs.mkdirSync(RAW_DIR, {
+    recursive: true,
+  });
+
+  const filePath = path.join(RAW_DIR, `contacts-${jobId}.txt`);
+
+  fs.writeFileSync(filePath, response, "utf8");
 }
 
 async function main() {
   try {
-    const state =
-      getState();
+    const state = getState();
 
-    const candidateProfile =
-      readJson(
-        PROFILE_PATH
-      );
+    const candidateProfile = readJson(PROFILE_PATH);
 
-    const instructions =
-      readFile(
-        PROMPT_PATH
-      );
+    const instructions = readFile(PROMPT_PATH);
 
-    const jobs =
-      state.jobs || [];
+    const jobs = state.jobs || [];
 
-    console.log(
-      `Jobs available for contact discovery: ${jobs.length}`
-    );
+    console.log(`Jobs available for contact discovery: ${jobs.length}`);
 
     if (jobs.length === 0) {
-      console.log(
-        "No jobs available."
-      );
+      console.log("No jobs available.");
 
       return;
     }
 
     const allContacts = [];
 
-    for (
-      const [index, job]
-      of jobs.entries()
-    ) {
+    for (const [index, job] of jobs.entries()) {
       console.log(
-        `\n[${index + 1}/${jobs.length}] ${job.title} — ${job.company}`
+        `\n[${index + 1}/${jobs.length}] ${job.title} — ${job.company}`,
       );
 
       try {
-        const prompt =
-          buildPrompt({
-            job,
-            candidateProfile,
-            instructions,
-          });
+        const prompt = buildPrompt({
+          job,
+          candidateProfile,
+          instructions,
+        });
 
-        const response =
-          await runHermes(
-            prompt
-          );
+        const response = await runHermes(prompt);
 
-        saveRawResponse(
-          job.id,
-          response
+        saveRawResponse(job.id, response);
+
+        const contacts = extractJsonArray(response);
+
+        const normalizedContacts = contacts.map((contact) =>
+          addContactId({
+            ...contact,
+            job_id: job.id,
+            company: contact.company || job.company,
+          }),
         );
 
-        const contacts =
-          extractJsonArray(
-            response
-          );
+        allContacts.push(...normalizedContacts);
 
-        const normalizedContacts =
-          contacts.map(
-            (contact) =>
-              addContactId({
-                ...contact,
-                job_id: job.id,
-                company:
-                  contact.company ||
-                  job.company,
-              })
-          );
+        console.log(`Contacts found: ${normalizedContacts.length}`);
 
-        allContacts.push(
-          ...normalizedContacts
-        );
-
-        console.log(
-          `Contacts found: ${normalizedContacts.length}`
-        );
-
-        for (
-          const contact
-          of normalizedContacts
-        ) {
-          upsertContact(
-            contact
-          );
+        for (const contact of normalizedContacts) {
+          upsertContact(contact);
         }
       } catch (error) {
-        console.error(
-          `Contact discovery failed for ${job.id}:`
-        );
+        console.error(`Contact discovery failed for ${job.id}:`);
 
-        console.error(
-          error.message
-        );
+        console.error(error.message);
       }
     }
 
-    const uniqueContacts =
-      deduplicateContacts(
-        allContacts
-      );
+    const uniqueContacts = deduplicateContacts(allContacts);
 
     fs.writeFileSync(
       OUTPUT_PATH,
-      JSON.stringify(
-        uniqueContacts,
-        null,
-        2
-      ),
-      "utf8"
+      JSON.stringify(uniqueContacts, null, 2),
+      "utf8",
     );
 
-    console.log(
-      `\nUnique contacts: ${uniqueContacts.length}`
-    );
+    console.log(`\nUnique contacts: ${uniqueContacts.length}`);
 
-    console.log(
-      `Contacts saved to:\n${OUTPUT_PATH}`
-    );
+    console.log(`Contacts saved to:\n${OUTPUT_PATH}`);
   } catch (error) {
-    console.error(
-      "\nContact discovery failed:"
-    );
+    console.error("\nContact discovery failed:");
 
-    console.error(
-      error.message
-    );
+    console.error(error.message);
 
     process.exitCode = 1;
   }

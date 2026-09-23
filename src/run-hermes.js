@@ -1,74 +1,40 @@
+const { getHermesRuntime } = require("./hermes-runtime");
 const { spawn } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 
 const { extractJsonArray } = require("./parse-json");
 
-const {
-  deduplicateJobs,
-} = require("./job-identity");
+const { deduplicateJobs } = require("./job-identity");
 
-const {
-  upsertJob,
-} = require("./job-state");
+const { upsertJob } = require("./job-state");
 
-const JOB_AGENT_DIR = path.resolve(
-  __dirname,
-  ".."
-);
+const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
-const HERMES_DIR = path.resolve(
-  JOB_AGENT_DIR,
-  "..",
-  "hermes-agent"
-);
+const PROFILE_PATH = path.join(JOB_AGENT_DIR, "data", "candidate-profile.json");
 
-const PROFILE_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "candidate-profile.json"
-);
+const PROMPT_PATH = path.join(JOB_AGENT_DIR, "prompts", "job-discovery.md");
 
-const PROMPT_PATH = path.join(
-  JOB_AGENT_DIR,
-  "prompts",
-  "job-discovery.md"
-);
-
-const RAW_DIR = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "raw"
-);
+const RAW_DIR = path.join(JOB_AGENT_DIR, "data", "raw");
 
 const DISCOVERED_JOBS_PATH = path.join(
   JOB_AGENT_DIR,
   "data",
-  "discovered-jobs.json"
+  "discovered-jobs.json",
 );
 
 function readFile(filePath) {
-  return fs.readFileSync(
-    filePath,
-    "utf8"
-  );
+  return fs.readFileSync(filePath, "utf8");
 }
 
 function buildPrompt() {
-  const candidateProfile =
-    readFile(PROFILE_PATH);
+  const candidateProfile = readFile(PROFILE_PATH);
 
-  const discoveryPrompt =
-    readFile(PROMPT_PATH);
+  const discoveryPrompt = readFile(PROMPT_PATH);
 
-  const currentTime =
-    new Date();
+  const currentTime = new Date();
 
-  const windowStart =
-    new Date(
-      currentTime.getTime() -
-        72 * 60 * 60 * 1000
-    );
+  const windowStart = new Date(currentTime.getTime() - 72 * 60 * 60 * 1000);
 
   return `
 ${discoveryPrompt}
@@ -101,129 +67,85 @@ Return ONLY the JSON array specified by the discovery instructions.
 }
 
 function runHermes(prompt) {
-  return new Promise(
-    (resolve, reject) => {
-      const hermesPath =
-        path.join(
-          HERMES_DIR,
-          "hermes"
-        );
+  return new Promise((resolve, reject) => {
+    let runtime;
 
-      const process =
-        spawn(
-          "python",
-          [
-            hermesPath,
-            "--oneshot",
-            prompt,
-          ],
-          {
-            cwd: HERMES_DIR,
-            stdio: [
-              "ignore",
-              "pipe",
-              "pipe",
-            ],
-            shell: false,
-          }
-        );
-
-      let stdout = "";
-      let stderr = "";
-
-      process.stdout.on(
-        "data",
-        (data) => {
-          stdout +=
-            data.toString();
-        }
-      );
-
-      process.stderr.on(
-        "data",
-        (data) => {
-          stderr +=
-            data.toString();
-        }
-      );
-
-      process.on(
-        "error",
-        reject
-      );
-
-      process.on(
-        "close",
-        (code) => {
-          if (code !== 0) {
-            reject(
-              new Error(
-                `Hermes exited with code ${code}\n${stderr}`
-              )
-            );
-
-            return;
-          }
-
-          resolve(
-            stdout.trim()
-          );
-        }
-      );
+    try {
+      runtime = getHermesRuntime();
+    } catch (error) {
+      reject(error);
+      return;
     }
-  );
-}
 
-function saveRawResponse(
-  response
-) {
-  fs.mkdirSync(
-    RAW_DIR,
-    {
-      recursive: true,
-    }
-  );
+    console.log(`Hermes Python:\n${runtime.hermesPython}`);
 
-  const timestamp =
-    new Date()
-      .toISOString()
-      .replace(
-        /[:.]/g,
-        "-"
-      );
+    console.log(`Hermes directory:\n${runtime.hermesDir}\n`);
 
-  const filePath =
-    path.join(
-      RAW_DIR,
-      `discovery-${timestamp}.txt`
+    const child = spawn(
+      runtime.hermesPython,
+      [runtime.hermesScript, "--oneshot", prompt],
+      {
+        cwd: runtime.hermesDir,
+        stdio: ["ignore", "pipe", "pipe"],
+        shell: false,
+        env: {
+          ...process.env,
+        },
+      },
     );
 
-  fs.writeFileSync(
-    filePath,
-    response,
-    "utf8"
-  );
+    let stdout = "";
+    let stderr = "";
+
+    child.stdout.on("data", (data) => {
+      stdout += data.toString();
+    });
+
+    child.stderr.on("data", (data) => {
+      stderr += data.toString();
+    });
+
+    child.on("error", (error) => {
+      reject(new Error(`Failed to start Hermes:\n${error.message}`));
+    });
+
+    child.on("close", (code) => {
+      if (code !== 0) {
+        reject(
+          new Error(
+            [`Hermes exited with code ${code}`, stderr.trim()]
+              .filter(Boolean)
+              .join("\n"),
+          ),
+        );
+
+        return;
+      }
+
+      resolve(stdout.trim());
+    });
+  });
+}
+
+function saveRawResponse(response) {
+  fs.mkdirSync(RAW_DIR, {
+    recursive: true,
+  });
+
+  const timestamp = new Date().toISOString().replace(/[:.]/g, "-");
+
+  const filePath = path.join(RAW_DIR, `discovery-${timestamp}.txt`);
+
+  fs.writeFileSync(filePath, response, "utf8");
 
   return filePath;
 }
 
-function saveDiscoveredJobs(
-  jobs
-) {
-  fs.writeFileSync(
-    DISCOVERED_JOBS_PATH,
-    JSON.stringify(
-      jobs,
-      null,
-      2
-    ),
-    "utf8"
-  );
+function saveDiscoveredJobs(jobs) {
+  fs.writeFileSync(DISCOVERED_JOBS_PATH, JSON.stringify(jobs, null, 2), "utf8");
 }
 
-function saveJobsToState(
-  jobs
-) {
+function saveJobsToState(jobs) {
   for (const job of jobs) {
     upsertJob({
       ...job,
@@ -234,84 +156,41 @@ function saveJobsToState(
 
 async function main() {
   try {
-    console.log(
-      "Starting Hermes job discovery...\n"
-    );
+    console.log("Starting Hermes job discovery...\n");
 
-    const prompt =
-      buildPrompt();
+    const prompt = buildPrompt();
 
-    fs.mkdirSync(
-      RAW_DIR,
-      {
-        recursive: true,
-      }
-    );
+    fs.mkdirSync(RAW_DIR, {
+      recursive: true,
+    });
 
-    fs.writeFileSync(
-      path.join(
-        RAW_DIR,
-        "debug-prompt.txt"
-      ),
-      prompt,
-      "utf8"
-    );
+    fs.writeFileSync(path.join(RAW_DIR, "debug-prompt.txt"), prompt, "utf8");
 
-    const output =
-      await runHermes(
-        prompt
-      );
+    const output = await runHermes(prompt);
 
-    const rawFilePath =
-      saveRawResponse(
-        output
-      );
+    const rawFilePath = saveRawResponse(output);
 
-    console.log(
-      `Raw Hermes response saved to:\n${rawFilePath}\n`
-    );
+    console.log(`Raw Hermes response saved to:\n${rawFilePath}\n`);
 
-    const parsedJobs =
-      extractJsonArray(
-        output
-      );
+    const parsedJobs = extractJsonArray(output);
 
-    const jobs =
-      deduplicateJobs(
-        parsedJobs
-      );
+    const jobs = deduplicateJobs(parsedJobs);
 
-    saveDiscoveredJobs(
-      jobs
-    );
+    saveDiscoveredJobs(jobs);
 
-    saveJobsToState(
-      jobs
-    );
+    saveJobsToState(jobs);
 
-    console.log(
-      `Parsed jobs: ${parsedJobs.length}`
-    );
+    console.log(`Parsed jobs: ${parsedJobs.length}`);
 
-    console.log(
-      `Unique jobs: ${jobs.length}`
-    );
+    console.log(`Unique jobs: ${jobs.length}`);
 
-    console.log(
-      `Jobs persisted to job-state.json: ${jobs.length}`
-    );
+    console.log(`Jobs persisted to job-state.json: ${jobs.length}`);
 
-    console.log(
-      `Structured jobs saved to:\n${DISCOVERED_JOBS_PATH}`
-    );
+    console.log(`Structured jobs saved to:\n${DISCOVERED_JOBS_PATH}`);
   } catch (error) {
-    console.error(
-      "Job discovery failed:"
-    );
+    console.error("Job discovery failed:");
 
-    console.error(
-      error.message
-    );
+    console.error(error.message);
 
     process.exitCode = 1;
   }

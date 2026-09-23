@@ -2,89 +2,43 @@ const fs = require("fs");
 const path = require("path");
 const { spawn } = require("child_process");
 
-const JOB_AGENT_DIR =
-  path.resolve(__dirname, "..");
+const { getHermesRuntime } = require("./hermes-runtime");
 
-const HERMES_DIR = path.resolve(
-  JOB_AGENT_DIR,
-  "..",
-  "hermes-agent"
-);
+const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
-const JOBS_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "validated-jobs.json"
-);
+const JOBS_PATH = path.join(JOB_AGENT_DIR, "data", "validated-jobs.json");
 
-const PROFILE_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "candidate-profile.json"
-);
+const PROFILE_PATH = path.join(JOB_AGENT_DIR, "data", "candidate-profile.json");
 
-const PROMPT_PATH = path.join(
-  JOB_AGENT_DIR,
-  "prompts",
-  "job-relevance.md"
-);
+const PROMPT_PATH = path.join(JOB_AGENT_DIR, "prompts", "job-relevance.md");
 
-const OUTPUT_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "relevant-jobs.json"
-);
+const OUTPUT_PATH = path.join(JOB_AGENT_DIR, "data", "relevant-jobs.json");
 
-const RAW_DIR = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "raw"
-);
+const RAW_DIR = path.join(JOB_AGENT_DIR, "data", "raw");
 
 function readFile(filePath) {
-  return fs.readFileSync(
-    filePath,
-    "utf8"
-  );
+  return fs.readFileSync(filePath, "utf8");
 }
 
 function readJson(filePath) {
-  return JSON.parse(
-    readFile(filePath)
-  );
+  return JSON.parse(readFile(filePath));
 }
 
 function extractJsonObject(text) {
-  const start =
-    text.indexOf("{");
+  const start = text.indexOf("{");
 
-  const end =
-    text.lastIndexOf("}");
+  const end = text.lastIndexOf("}");
 
-  if (
-    start === -1 ||
-    end === -1 ||
-    end <= start
-  ) {
-    throw new Error(
-      "No JSON object found in Hermes response"
-    );
+  if (start === -1 || end === -1 || end <= start) {
+    throw new Error("No JSON object found in Hermes response");
   }
 
-  const jsonText =
-    text.slice(
-      start,
-      end + 1
-    );
+  const jsonText = text.slice(start, end + 1);
 
   return JSON.parse(jsonText);
 }
 
-function buildPrompt(
-  job,
-  candidateProfile,
-  instructions
-) {
+function buildPrompt(job, candidateProfile, instructions) {
   return `
 ${instructions}
 
@@ -92,21 +46,13 @@ ${instructions}
 
 ## Candidate Profile JSON
 
-${JSON.stringify(
-  candidateProfile,
-  null,
-  2
-)}
+${JSON.stringify(candidateProfile, null, 2)}
 
 ---
 
 ## Job JSON
 
-${JSON.stringify(
-  job,
-  null,
-  2
-)}
+${JSON.stringify(job, null, 2)}
 
 ---
 
@@ -118,190 +64,115 @@ by the relevance instructions.
 }
 
 function runHermes(prompt) {
-  return new Promise(
-    (resolve, reject) => {
-      const hermesPath =
-        path.join(
-          HERMES_DIR,
-          "hermes"
-        );
+  return new Promise((resolve, reject) => {
+    let runtime;
 
-      const process =
-        spawn(
-          "python",
-          [
-            hermesPath,
-            "--oneshot",
-            prompt,
-          ],
-          {
-            cwd: HERMES_DIR,
-            stdio: [
-              "ignore",
-              "pipe",
-              "pipe",
-            ],
-            shell: false,
-          }
-        );
-
-      let stdout = "";
-      let stderr = "";
-
-      process.stdout.on(
-        "data",
-        (data) => {
-          stdout +=
-            data.toString();
-        }
-      );
-
-      process.stderr.on(
-        "data",
-        (data) => {
-          stderr +=
-            data.toString();
-        }
-      );
-
-      process.on(
-        "error",
-        reject
-      );
-
-      process.on(
-        "close",
-        (code) => {
-          if (code !== 0) {
-            reject(
-              new Error(
-                `Hermes exited with code ${code}\n${stderr}`
-              )
-            );
-
-            return;
-          }
-
-          resolve(
-            stdout.trim()
-          );
-        }
-      );
+    try {
+      runtime = getHermesRuntime();
+    } catch (error) {
+      reject(error);
+      return;
     }
-  );
-}
 
-function saveRawResponse(
-  jobId,
-  response
-) {
-  fs.mkdirSync(
-    RAW_DIR,
-    {
-      recursive: true,
-    }
-  );
-
-  const filePath =
-    path.join(
-      RAW_DIR,
-      `relevance-${jobId}.txt`
+    const child = spawn(
+      runtime.hermesPython,
+      [runtime.hermesScript, "--oneshot", prompt],
+      {
+        cwd: runtime.hermesDir,
+        stdio: ["ignore", "pipe", "pipe"],
+        shell: false,
+        env: {
+          ...process.env,
+        },
+      },
     );
 
-  fs.writeFileSync(
-    filePath,
-    response,
-    "utf8"
-  );
+    let stdout = "";
+    let stderr = "";
+
+    child.stdout.on("data", (data) => {
+      stdout += data.toString();
+    });
+
+    child.stderr.on("data", (data) => {
+      stderr += data.toString();
+    });
+
+    child.on("error", (error) => {
+      reject(new Error(`Failed to start Hermes:\n${error.message}`));
+    });
+
+    child.on("close", (code) => {
+      if (code !== 0) {
+        reject(
+          new Error(
+            [`Hermes exited with code ${code}`, stderr.trim()]
+              .filter(Boolean)
+              .join("\n"),
+          ),
+        );
+
+        return;
+      }
+
+      resolve(stdout.trim());
+    });
+  });
 }
 
-async function analyzeJobs(
-  jobs,
-  candidateProfile,
-  instructions
-) {
+function saveRawResponse(jobId, response) {
+  fs.mkdirSync(RAW_DIR, {
+    recursive: true,
+  });
+
+  const filePath = path.join(RAW_DIR, `relevance-${jobId}.txt`);
+
+  fs.writeFileSync(filePath, response, "utf8");
+}
+
+async function analyzeJobs(jobs, candidateProfile, instructions) {
   const results = [];
 
-  for (
-    const [
-      index,
-      job,
-    ] of jobs.entries()
-  ) {
+  for (const [index, job] of jobs.entries()) {
     console.log(
-      `\n[${index + 1}/${jobs.length}] ${job.title} — ${job.company}`
+      `\n[${index + 1}/${jobs.length}] ${job.title} — ${job.company}`,
     );
 
     try {
-      const prompt =
-        buildPrompt(
-          job,
-          candidateProfile,
-          instructions
-        );
+      const prompt = buildPrompt(job, candidateProfile, instructions);
 
-      const response =
-        await runHermes(
-          prompt
-        );
+      const response = await runHermes(prompt);
 
-      saveRawResponse(
-        job.id,
-        response
-      );
+      saveRawResponse(job.id, response);
 
-      const relevance =
-        extractJsonObject(
-          response
-        );
+      const relevance = extractJsonObject(response);
 
       results.push({
         ...job,
-        relevance:
-          relevance.relevance,
-        relevance_confidence:
-          relevance.confidence,
-        matched_requirements:
-          relevance.matched_requirements,
-        missing_requirements:
-          relevance.missing_requirements,
-        experience_assessment:
-          relevance.experience_assessment,
-        role_assessment:
-          relevance.role_assessment,
-        technology_assessment:
-          relevance.technology_assessment,
-        responsibility_assessment:
-          relevance.responsibility_assessment,
-        relevance_reason:
-          relevance.reason,
+        relevance: relevance.relevance,
+        relevance_confidence: relevance.confidence,
+        matched_requirements: relevance.matched_requirements,
+        missing_requirements: relevance.missing_requirements,
+        experience_assessment: relevance.experience_assessment,
+        role_assessment: relevance.role_assessment,
+        technology_assessment: relevance.technology_assessment,
+        responsibility_assessment: relevance.responsibility_assessment,
+        relevance_reason: relevance.reason,
         status:
-          relevance.relevance ===
-          "relevant"
-            ? "relevant"
-            : "not_relevant",
+          relevance.relevance === "relevant" ? "relevant" : "not_relevant",
       });
 
-      console.log(
-        `Relevance: ${relevance.relevance}`
-      );
+      console.log(`Relevance: ${relevance.relevance}`);
 
-      console.log(
-        `Confidence: ${relevance.confidence}`
-      );
+      console.log(`Confidence: ${relevance.confidence}`);
     } catch (error) {
-      console.error(
-        `Relevance analysis failed for ${job.id}:`
-      );
+      console.error(`Relevance analysis failed for ${job.id}:`);
 
-      console.error(
-        error.message
-      );
+      console.error(error.message);
 
       results.push({
         ...job,
-        relevance:
-          "insufficient_information",
+        relevance: "insufficient_information",
         relevance_confidence: 0,
         matched_requirements: [],
         missing_requirements: [],
@@ -309,10 +180,8 @@ async function analyzeJobs(
         role_assessment: "",
         technology_assessment: "",
         responsibility_assessment: "",
-        relevance_reason:
-          "Relevance analysis failed.",
-        status:
-          "relevance_analysis_failed",
+        relevance_reason: "Relevance analysis failed.",
+        status: "relevance_analysis_failed",
       });
     }
   }
@@ -322,81 +191,37 @@ async function analyzeJobs(
 
 async function main() {
   try {
-    const jobs =
-      readJson(
-        JOBS_PATH
-      );
+    const jobs = readJson(JOBS_PATH);
 
-    const candidateProfile =
-      readJson(
-        PROFILE_PATH
-      );
+    const candidateProfile = readJson(PROFILE_PATH);
 
-    const instructions =
-      readFile(
-        PROMPT_PATH
-      );
+    const instructions = readFile(PROMPT_PATH);
 
     if (!Array.isArray(jobs)) {
-      throw new Error(
-        "validated-jobs.json must contain an array"
-      );
+      throw new Error("validated-jobs.json must contain an array");
     }
 
-    console.log(
-      `Validated jobs to analyze: ${jobs.length}`
+    console.log(`Validated jobs to analyze: ${jobs.length}`);
+
+    const results = await analyzeJobs(jobs, candidateProfile, instructions);
+
+    fs.writeFileSync(OUTPUT_PATH, JSON.stringify(results, null, 2), "utf8");
+
+    const relevant = results.filter((job) => job.relevance === "relevant");
+
+    const notRelevant = results.filter(
+      (job) => job.relevance === "not_relevant",
     );
 
-    const results =
-      await analyzeJobs(
-        jobs,
-        candidateProfile,
-        instructions
-      );
+    console.log(`\nRelevant jobs: ${relevant.length}`);
 
-    fs.writeFileSync(
-      OUTPUT_PATH,
-      JSON.stringify(
-        results,
-        null,
-        2
-      ),
-      "utf8"
-    );
+    console.log(`Not relevant: ${notRelevant.length}`);
 
-    const relevant =
-      results.filter(
-        (job) =>
-          job.relevance ===
-          "relevant"
-      );
-
-    const notRelevant =
-      results.filter(
-        (job) =>
-          job.relevance ===
-          "not_relevant"
-      );
-
-    console.log(
-      `\nRelevant jobs: ${relevant.length}`
-    );
-
-    console.log(
-      `Not relevant: ${notRelevant.length}`
-    );
-
-    console.log(
-      `Results saved to:\n${OUTPUT_PATH}`
-    );
+    console.log(`Results saved to:\n${OUTPUT_PATH}`);
   } catch (error) {
-    console.error(
-      "\nRelevance analysis failed:"
-    );
+    console.error("\nRelevance analysis failed:");
 
-    console.error(
-      error.message
-    );
+    console.error(error.message);
 
     process.exitCode = 1;
   }
