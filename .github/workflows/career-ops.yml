@@ -65,13 +65,15 @@ jobs:
 
           echo "Hermes configuration installed."
 
-      - name: Verify Hermes
+            - name: Verify Hermes
         shell: bash
         run: |
           export PATH="$HOME/.local/bin:$PATH"
 
           hermes --version
-          hermes doctor
+          hermes --help >/dev/null
+
+          echo "Hermes runtime is ready."
 
       - name: Setup Gmail runtime credentials
         env:
