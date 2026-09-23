@@ -1,76 +1,39 @@
-const fs = require("fs");
+const { spawn } = require("child_process");
 const path = require("path");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
-const VALIDATED_PATH = path.join(
+const VALIDATOR_SCRIPT = path.join(
   JOB_AGENT_DIR,
-  "data",
-  "validated-jobs.json"
+  "src",
+  "validate-discovered-jobs.js",
 );
-
-const REJECTED_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "rejected-jobs.json"
-);
-
-function loadJson(filePath) {
-  return JSON.parse(
-    fs.readFileSync(filePath, "utf8")
-  );
-}
 
 function main() {
-  const validatedJobs = loadJson(
-    VALIDATED_PATH
-  );
+  const child = spawn(process.execPath, [VALIDATOR_SCRIPT], {
+    cwd: JOB_AGENT_DIR,
+    stdio: "inherit",
+    env: process.env,
+  });
 
-  const rejectedJobs = loadJson(
-    REJECTED_PATH
-  );
+  child.on("error", (error) => {
+    console.error("Failed to start job validation:");
 
-  console.log("\n========== VALIDATION SUMMARY ==========\n");
+    console.error(error.message);
 
-  console.log(
-    `Validated jobs : ${validatedJobs.length}`
-  );
+    process.exitCode = 1;
+  });
 
-  console.log(
-    `Rejected jobs  : ${rejectedJobs.length}`
-  );
+  child.on("close", (code) => {
+    if (code !== 0) {
+      console.error(`Job validation failed with exit code ${code}`);
 
-  console.log(
-    `Total jobs     : ${
-      validatedJobs.length +
-      rejectedJobs.length
-    }`
-  );
+      process.exitCode = code;
+      return;
+    }
 
-  console.log("\n---------- Rejection Reasons ----------\n");
-
-  const reasons = {};
-
-  for (const job of rejectedJobs) {
-    const reason =
-      job.rejection_reason ||
-      "UNKNOWN";
-
-    reasons[reason] =
-      (reasons[reason] || 0) + 1;
-  }
-
-  for (const [reason, count] of Object.entries(
-    reasons
-  )) {
-    console.log(
-      `${reason}: ${count}`
-    );
-  }
-
-  console.log(
-    "\n========================================\n"
-  );
+    console.log("\nJob validation completed successfully.\n");
+  });
 }
 
 main();
