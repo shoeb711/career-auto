@@ -57,7 +57,7 @@ jobs:
           mkdir -p "$HERMES_HOME"
 
           cp config/hermes-config.yaml \
-             "$HERMES_HOME/config.yaml"
+            "$HERMES_HOME/config.yaml"
 
           cat > "$HERMES_HOME/.env" <<EOF
           OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
@@ -65,7 +65,7 @@ jobs:
 
           echo "Hermes configuration installed."
 
-            - name: Verify Hermes
+      - name: Verify Hermes
         shell: bash
         run: |
           export PATH="$HOME/.local/bin:$PATH"
