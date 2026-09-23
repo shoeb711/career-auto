@@ -13,7 +13,6 @@ const STEPS = [
   ["Referral Outreach Generation", "run-referral-outreach.js"],
   ["Outreach Validation", "validate-outreach.js"],
   ["Gmail Outreach", "run-gmail-outreach.js"],
-  ["Gmail Response Monitoring", "run-response-monitor.js"],
 ];
 
 function runStep(name, script) {
@@ -39,6 +38,7 @@ function runStep(name, script) {
       }
 
       console.log(`\n========== ${name} COMPLETE ==========\n`);
+
       resolve();
     });
   });
