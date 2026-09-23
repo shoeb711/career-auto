@@ -5,28 +5,22 @@ const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
 const credentialsDir = path.join(JOB_AGENT_DIR, "credentials");
 
-fs.mkdirSync(credentialsDir, {
-  recursive: true,
-});
+fs.mkdirSync(credentialsDir, { recursive: true });
 
-if (process.env.GOOGLE_OAUTH_CLIENT_JSON) {
-  fs.writeFileSync(
-    path.join(credentialsDir, "google-oauth-client.json"),
-    process.env.GOOGLE_OAUTH_CLIENT_JSON,
-    "utf8",
-  );
+function writeSecretFile(envName, fileName) {
+  const value = process.env[envName];
 
-  console.log("Google OAuth client credentials created.");
+  if (!value) {
+    throw new Error(`Missing required GitHub Actions secret: ${envName}`);
+  }
+
+  fs.writeFileSync(path.join(credentialsDir, fileName), value, "utf8");
+
+  console.log(`Created runtime credential: ${fileName}`);
 }
 
-if (process.env.GMAIL_TOKEN_JSON) {
-  fs.writeFileSync(
-    path.join(credentialsDir, "gmail-token.json"),
-    process.env.GMAIL_TOKEN_JSON,
-    "utf8",
-  );
+writeSecretFile("GOOGLE_OAUTH_CLIENT_JSON", "google-oauth-client.json");
 
-  console.log("Gmail token created.");
-}
+writeSecretFile("GMAIL_TOKEN_JSON", "gmail-token.json");
 
 console.log("Runtime credentials setup complete.");
