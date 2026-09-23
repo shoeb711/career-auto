@@ -1,0 +1,25 @@
+[
+  {
+    "id": null,
+    "title": "Frontend Engineer",
+    "company": "Test Company",
+    "location": "Remote India",
+    "work_mode": "Remote",
+    "employment_type": "Full-time",
+    "experience_required": "5+ years",
+    "description": "Frontend Engineer working with React and TypeScript.",
+    "skills": [
+      "React",
+      "TypeScript"
+    ],
+    "posted_date": "2026-09-22",
+    "posted_time": null,
+    "posted_at": null,
+    "posting_date_verified": true,
+    "posting_time_verified": false,
+    "posting_source_evidence": "Test source explicitly shows posted date.",
+    "job_url": "https://example.com/jobs/frontend-engineer",
+    "source": "Test",
+    "status": "discovered"
+  }
+]

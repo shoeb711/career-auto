@@ -1,0 +1,56 @@
+{
+  "target_roles": [
+    "Frontend Engineer",
+    "Frontend Developer",
+    "React Developer",
+    "React JS Developer"
+  ],
+  "preferred_locations": [
+    "Mumbai",
+    "Remote"
+  ],
+  "employment_types": [
+    "Full-time",
+    "Permanent"
+  ],
+  "minimum_experience_years": 4,
+  "technologies": [
+    "React",
+    "JavaScript",
+    "TypeScript",
+    "Next.js",
+    "Redux",
+    "Redux Toolkit",
+    "TanStack Query",
+    "TanStack Table",
+    "ECharts",
+    "D3.js",
+    "Vite",
+    "ShadCN UI",
+    "Jest",
+    "React Testing Library",
+    "HTML",
+    "CSS",
+    "Tailwind CSS",
+    "REST APIs",
+    "Performance Optimization",
+    "Virtualization",
+    "Lazy Loading",
+    "Caching",
+    "Responsive Design",
+    "Accessibility"
+  ],
+  "experience": [
+    {
+      "company": "Icogz",
+      "role": "Frontend Developer",
+      "from": "2025-08"
+    },
+    {
+      "company": "Mak {Byte}",
+      "role": "Frontend Engineer",
+      "from": "2022-08",
+      "to": "2025-07"
+    }
+  ]
+}
