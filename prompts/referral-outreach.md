@@ -33,7 +33,9 @@ Create a professional referral request that:
 - asks whether the contact would be comfortable referring the candidate
 - includes the job URL
 - mentions the resume only when a resume is actually available for attachment
-- ends with the candidate's actual name
+- ends with exactly:
+  Thank you,
+  Almaaz Khan
 - sounds like a real person writing a professional networking email
 
 The email must NOT sound automated, robotic, overly formal, or promotional.
@@ -50,8 +52,8 @@ Follow this structure:
 4. Clear referral request
 5. Job link
 6. Resume attachment mention, only when applicable
-7. Polite closing
-8. Candidate's name
+7. Closing: exactly "Thank you,"
+8. Signature name: exactly "Almaaz Khan"
 
 Preferred structure:
 
@@ -68,12 +70,10 @@ Job posting:
 
 I've attached my resume for reference.
 
-Thank you for your time and consideration.
+Thank you,
+Almaaz Khan
 
-Best,
-{{candidateName}}
-
-Adapt the wording naturally when some information is unavailable. Do not output the literal placeholders.
+Adapt the wording naturally when some information is unavailable. Do not invent or substitute a different closing or name.
 
 ---
 
@@ -280,12 +280,18 @@ Prefer simple, natural language.
 
 ## Signature
 
-The email MUST end with the candidate's actual name from the candidate profile.
+The email MUST end with exactly these two lines and nothing after them:
 
-Use exactly:
+Thank you,
+Almaaz Khan
 
-Best,
-{{candidateName}}
+Rules:
+
+- Use the candidate name from the candidate profile (`name` field). It is **Almaaz Khan**.
+- Always write in first person as Almaaz Khan ("I", "my", "me"). Never refer to the sender as "the candidate".
+- Do NOT use any other closing such as Best, Best regards, Regards, Warm regards, Thanks, Cheers, or Sincerely.
+- Do NOT sign with "Candidate", a placeholder, the recruiter/contact name, or any other person's name.
+- Do NOT omit the name line.
 
 Never sign the email as:
 
@@ -299,8 +305,10 @@ Never sign the email as:
 - Assistant
 - Hermes
 - System
+- Candidate
+- the contact/recruiter's name
 
-The sender is the candidate, not the automation system.
+The sender is Almaaz Khan, not the automation system and not the recipient.
 
 ---
 
@@ -416,8 +424,10 @@ Before returning the JSON, verify internally:
 6. No facts were invented.
 7. The referral request is explicit but polite.
 8. The resume is mentioned ONLY if an actual resume attachment is available.
-9. The email ends with the candidate's actual name.
-10. The signature does NOT contain "Referral Agent", "Career Ops", "AI Agent", "Job Agent", or any system identity.
+9. The email ends with exactly:
+   Thank you,
+   Almaaz Khan
+10. The signature is not Best/Best regards/Thanks/etc., not "Candidate", not the recruiter name, and not any system identity.
 11. The email is approximately 80–150 words.
 12. The subject contains the actual job title and company.
 13. The body contains no placeholders.

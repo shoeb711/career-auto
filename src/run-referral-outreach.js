@@ -168,6 +168,71 @@ function hasUsableContactMethod(contact) {
   return Boolean(contact.email || contact.linkedin_url);
 }
 
+const CLOSING_LINE_PATTERN =
+  /^(thank you(?: for (?:your )?(?:time|consideration|considering)(?: and (?:your )?(?:time|consideration))?)?|thanks(?: for (?:your )?(?:time|consideration|considering))?|best(?: regards)?|regards|warm regards|kind regards|sincerely|cheers)\s*[,.]?\s*$/i;
+
+/**
+ * Strip any LLM-generated closing/signature and append a deterministic one.
+ * Ensures every email ends with:
+ *   Thank you,
+ *   Almaaz Khan
+ */
+function ensureCandidateSignature(body, candidateName) {
+  if (!body || typeof body !== "string") {
+    return body;
+  }
+
+  const name = String(candidateName || "").trim();
+
+  if (!name) {
+    return body;
+  }
+
+  const lines = body.replace(/\r\n/g, "\n").trimEnd().split("\n");
+
+  // Remove trailing blank lines and any closing + name / placeholder signature.
+  while (lines.length > 0 && lines[lines.length - 1].trim() === "") {
+    lines.pop();
+  }
+
+  if (lines.length > 0) {
+    const last = lines[lines.length - 1].trim();
+
+    // Drop trailing name / placeholder / contact-looking signature line
+    if (
+      /^candidate$/i.test(last) ||
+      last.toLowerCase() === name.toLowerCase() ||
+      // single-token or short "First Last" style leftover after a closing
+      (/^[A-Za-z][A-Za-z.'\-]*(?:\s+[A-Za-z][A-Za-z.'\-]*){0,3}$/.test(last) &&
+        lines.length >= 2 &&
+        CLOSING_LINE_PATTERN.test(lines[lines.length - 2].trim()))
+    ) {
+      lines.pop();
+    }
+  }
+
+  while (lines.length > 0 && lines[lines.length - 1].trim() === "") {
+    lines.pop();
+  }
+
+  // Remove one or more trailing closing lines (e.g. "Best regards" and
+  // "Thank you for your time." stacked above the signature).
+  while (
+    lines.length > 0 &&
+    CLOSING_LINE_PATTERN.test(lines[lines.length - 1].trim())
+  ) {
+    lines.pop();
+
+    while (lines.length > 0 && lines[lines.length - 1].trim() === "") {
+      lines.pop();
+    }
+  }
+
+  const core = lines.join("\n").trimEnd();
+
+  return `${core}\n\nThank you,\n${name}`;
+}
+
 async function main() {
   try {
     const state = getState();
@@ -252,8 +317,18 @@ async function main() {
 
           const draft = extractJsonObject(response);
 
+          const candidateName =
+            candidateProfile.name || "Almaaz Khan";
+
+          const bodyWithSignature =
+            draft.status === "blocked_no_verified_email"
+              ? draft.body
+              : ensureCandidateSignature(draft.body, candidateName);
+
           const outreach = {
             ...draft,
+
+            body: bodyWithSignature,
 
             id: outreachId,
 

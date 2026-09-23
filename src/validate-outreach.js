@@ -9,6 +9,13 @@ const {
 const JOB_AGENT_DIR =
   path.resolve(__dirname, "..");
 
+const PROFILE_PATH =
+  path.join(
+    JOB_AGENT_DIR,
+    "data",
+    "candidate-profile.json"
+  );
+
 const APPROVED_PATH =
   path.join(
     JOB_AGENT_DIR,
@@ -26,7 +33,66 @@ const REJECTED_PATH =
 const EMAIL_REGEX =
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function validateDraft(draft) {
+const FORBIDDEN_SIGNATURE_NAMES = [
+  "candidate",
+  "referral agent",
+  "career ops",
+  "career ops agent",
+  "ai agent",
+  "job agent",
+  "recruitment agent",
+  "automation",
+  "assistant",
+  "hermes",
+  "system",
+];
+
+function loadCandidateName() {
+  try {
+    const profile = JSON.parse(
+      fs.readFileSync(PROFILE_PATH, "utf8")
+    );
+
+    return String(profile.name || "Almaaz Khan").trim();
+  } catch {
+    return "Almaaz Khan";
+  }
+}
+
+function hasValidSignature(body, candidateName) {
+  if (!body || typeof body !== "string") {
+    return false;
+  }
+
+  const normalized = body.replace(/\r\n/g, "\n").trimEnd();
+  const expected = `Thank you,\n${candidateName}`;
+
+  if (!normalized.endsWith(expected)) {
+    return false;
+  }
+
+  const lines = normalized.split("\n");
+  const nameLine = (lines[lines.length - 1] || "").trim();
+  const closingLine = (lines[lines.length - 2] || "").trim();
+
+  if (closingLine.toLowerCase() !== "thank you,") {
+    return false;
+  }
+
+  if (nameLine.toLowerCase() !== candidateName.toLowerCase()) {
+    return false;
+  }
+
+  if (
+    FORBIDDEN_SIGNATURE_NAMES.includes(nameLine.toLowerCase())
+  ) {
+    return false;
+  }
+
+  return true;
+}
+
+function validateDraft(draft, candidateName) {
   if (!draft.job_id) {
     return {
       valid: false,
@@ -98,6 +164,18 @@ function validateDraft(draft) {
   }
 
   if (
+    !hasValidSignature(
+      draft.body,
+      candidateName
+    )
+  ) {
+    return {
+      valid: false,
+      reason: "INVALID_SIGNATURE",
+    };
+  }
+
+  if (
     !draft.job_url?.trim()
   ) {
     return {
@@ -131,8 +209,15 @@ function main() {
     const drafts =
       state.outreach || [];
 
+    const candidateName =
+      loadCandidateName();
+
     console.log(
       `Outreach drafts available: ${drafts.length}`
+    );
+
+    console.log(
+      `Required signature name: ${candidateName}`
     );
 
     if (
@@ -153,7 +238,8 @@ function main() {
     ) {
       const result =
         validateDraft(
-          draft
+          draft,
+          candidateName
         );
 
       if (
