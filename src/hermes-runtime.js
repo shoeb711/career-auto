@@ -1,4 +1,3 @@
-```js
 const fs = require("fs");
 const path = require("path");
 
@@ -64,4 +63,3 @@ function getHermesRuntime() {
 module.exports = {
   getHermesRuntime,
 };
-```
