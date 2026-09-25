@@ -51,6 +51,26 @@ jobs:
               --skip-setup \
               --non-interactive
 
+      - name: Diagnose Hermes installation
+        shell: bash
+        run: |
+          echo "=== HERMES_HOME ==="
+          echo "$HERMES_HOME"
+
+          echo "=== Hermes files ==="
+          find "$HERMES_HOME" -maxdepth 5 -type f 2>/dev/null | sort | head -200
+
+          echo "=== Hermes executable ==="
+          which hermes || true
+          hermes --version || true
+
+          echo "=== Expected Python runtime ==="
+          ls -la "$HERMES_HOME/hermes-agent/venv/bin/python" 2>/dev/null || true
+
+          echo "=== Python ==="
+          python --version
+          which python
+
       - name: Configure Hermes
         shell: bash
         run: |
@@ -98,6 +118,7 @@ jobs:
           fi
 
           git commit -m "chore: update career ops state"
+
           git fetch origin main
           git rebase origin/main
 
