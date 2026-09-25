@@ -115,18 +115,18 @@ function runHermes(prompt) {
       `Hermes prompt file:\n${HERMES_PROMPT_PATH}\n`,
     );
 
-    const child = spawn(
-      runtime.hermesExecutable,
-      ["-z"],
-      {
-        cwd: JOB_AGENT_DIR,
-        stdio: ["pipe", "pipe", "pipe"],
-        shell: false,
-        env: {
-          ...process.env,
-        },
-      },
-    );
+const child = spawn(
+  runtime.hermesExecutable,
+  ["-z", prompt],
+  {
+    cwd: JOB_AGENT_DIR,
+    stdio: ["ignore", "pipe", "pipe"],
+    shell: false,
+    env: {
+      ...process.env,
+    },
+  },
+);
 
     let stdout = "";
     let stderr = "";
@@ -183,9 +183,6 @@ function runHermes(prompt) {
 
       resolve(response);
     });
-
-    child.stdin.write(prompt);
-    child.stdin.end();
   });
 }
 
