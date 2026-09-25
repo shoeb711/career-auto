@@ -815,15 +815,22 @@ The downstream relevance agent handles this.
 
 Return ONLY valid JSON.
 
+Your entire message must be the JSON array and nothing else.
+
 Do not include:
 
 * Markdown
 * explanations
 * commentary
+* summaries of what you found
 * headings
+* numbered lists of jobs
 * code fences
 * search notes
 * reasoning
+
+Do NOT describe the jobs in prose and then claim the JSON follows.
+Emit the JSON array itself as the full response.
 
 Return a JSON array.
 

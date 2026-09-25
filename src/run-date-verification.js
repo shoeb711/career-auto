@@ -1,8 +1,7 @@
 const fs = require("fs");
 const path = require("path");
-const { spawn } = require("child_process");
 
-const { getHermesRuntime } = require("./hermes-runtime");
+const { invokeHermes } = require("./hermes-runtime");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -76,59 +75,8 @@ by the verification instructions.
 }
 
 function runHermes(prompt) {
-  return new Promise((resolve, reject) => {
-    let runtime;
-
-    try {
-      runtime = getHermesRuntime();
-    } catch (error) {
-      reject(error);
-      return;
-    }
-
-    const child = spawn(
-      runtime.hermesPython,
-      [runtime.hermesScript, "--oneshot", prompt],
-      {
-        cwd: runtime.hermesDir,
-        stdio: ["ignore", "pipe", "pipe"],
-        shell: false,
-        env: {
-          ...process.env,
-        },
-      },
-    );
-
-    let stdout = "";
-    let stderr = "";
-
-    child.stdout.on("data", (data) => {
-      stdout += data.toString();
-    });
-
-    child.stderr.on("data", (data) => {
-      stderr += data.toString();
-    });
-
-    child.on("error", (error) => {
-      reject(new Error(`Failed to start Hermes:\n${error.message}`));
-    });
-
-    child.on("close", (code) => {
-      if (code !== 0) {
-        reject(
-          new Error(
-            [`Hermes exited with code ${code}`, stderr.trim()]
-              .filter(Boolean)
-              .join("\n"),
-          ),
-        );
-
-        return;
-      }
-
-      resolve(stdout.trim());
-    });
+  return invokeHermes(prompt, {
+    cwd: JOB_AGENT_DIR,
   });
 }
 

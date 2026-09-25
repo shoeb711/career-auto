@@ -1,5 +1,4 @@
-const { getHermesRuntime } = require("./hermes-runtime");
-const { spawn } = require("child_process");
+const { getHermesRuntime, invokeHermes } = require("./hermes-runtime");
 const fs = require("fs");
 const path = require("path");
 
@@ -37,6 +36,34 @@ const HERMES_PROMPT_PATH = path.join(
   RAW_DIR,
   "hermes-job-discovery-prompt.txt",
 );
+
+const HERMES_RECOVERY_PROMPT_PATH = path.join(
+  RAW_DIR,
+  "hermes-job-discovery-recovery-prompt.txt",
+);
+
+const JOB_SCHEMA_EXAMPLE = `[
+{
+"id": null,
+"title": "",
+"company": "",
+"location": "",
+"work_mode": "",
+"employment_type": null,
+"experience_required": null,
+"description": "",
+"skills": [],
+"posted_date": null,
+"posted_time": null,
+"posted_at": null,
+"posting_date_verified": false,
+"posting_time_verified": false,
+"posting_source_evidence": null,
+"job_url": "",
+"source": "",
+"status": "discovered"
+}
+]`;
 
 function readFile(filePath) {
   return fs.readFileSync(filePath, "utf8");
@@ -78,115 +105,63 @@ ${candidateProfile}
 
 Using the instructions and runtime context above, perform the job discovery task now.
 
-Return ONLY the JSON array specified by the discovery instructions.
+CRITICAL OUTPUT RULES:
+- Your entire response MUST be a single JSON array.
+- Do NOT write any prose, summary, headings, markdown, or commentary before or after the array.
+- Do NOT wrap the array in code fences.
+- If you found zero valid jobs, return [].
+
+Return ONLY this JSON array shape:
+${JOB_SCHEMA_EXAMPLE}
 `;
 }
 
-function runHermes(prompt) {
-  return new Promise((resolve, reject) => {
-    let runtime;
+function buildJsonRecoveryPrompt(failedResponse) {
+  return `
+You already performed job discovery, but your previous response was NOT a valid JSON array.
 
-    try {
-      runtime = getHermesRuntime();
-    } catch (error) {
-      reject(error);
-      return;
-    }
+The downstream parser could not extract a JSON array from your reply.
 
-    fs.mkdirSync(RAW_DIR, {
-      recursive: true,
-    });
+Your previous response was:
+---
+${failedResponse.slice(0, 12000)}
+---
 
-    fs.writeFileSync(
-      HERMES_PROMPT_PATH,
-      prompt,
-      "utf8",
-    );
+Complete the output step now.
 
-    console.log(
-      `Hermes executable:\n${runtime.hermesExecutable}`,
-    );
+1. Use the jobs you already discovered.
+2. Re-open each individual job page if needed to recover exact fields and job_url values.
+3. Return ONLY a valid JSON array — no prose, no markdown, no headings, no code fences.
 
-    console.log(
-      `Hermes directory:\n${runtime.hermesDir}`,
-    );
+Every object MUST use exactly this structure:
+${JOB_SCHEMA_EXAMPLE}
 
-    console.log(
-      `Hermes prompt file:\n${HERMES_PROMPT_PATH}\n`,
-    );
+If you cannot produce accurate structured jobs, return [].
+`;
+}
 
-const child = spawn(
-  runtime.hermesExecutable,
-  ["-z", prompt],
-  {
+async function runHermes(prompt, promptFile) {
+  const runtime = getHermesRuntime();
+
+  console.log(
+    `Hermes executable:\n${runtime.hermesExecutable}`,
+  );
+
+  console.log(
+    `Hermes directory:\n${runtime.hermesDir}`,
+  );
+
+  console.log(
+    `Hermes prompt file:\n${promptFile}\n`,
+  );
+
+  return invokeHermes(prompt, {
     cwd: JOB_AGENT_DIR,
-    stdio: ["ignore", "pipe", "pipe"],
-    shell: false,
-    env: {
-      ...process.env,
-    },
-  },
-);
-
-    let stdout = "";
-    let stderr = "";
-
-    child.stdout.on("data", (data) => {
-      stdout += data.toString();
-    });
-
-    child.stderr.on("data", (data) => {
-      stderr += data.toString();
-    });
-
-    child.on("error", (error) => {
-      reject(
-        new Error(
-          `Failed to start Hermes:\n${error.message}`,
-        ),
-      );
-    });
-
-    child.on("close", (code) => {
-      if (code !== 0) {
-        reject(
-          new Error(
-            [
-              `Hermes exited with code ${code}`,
-              stderr.trim(),
-              stdout.trim(),
-            ]
-              .filter(Boolean)
-              .join("\n"),
-          ),
-        );
-
-        return;
-      }
-
-      const response = stdout.trim();
-
-      if (!response) {
-        reject(
-          new Error(
-            [
-              "Hermes completed successfully but returned an empty response.",
-              stderr.trim(),
-            ]
-              .filter(Boolean)
-              .join("\n"),
-          ),
-        );
-
-        return;
-      }
-
-      resolve(response);
-    });
+    promptFile,
   });
 }
 
-function saveRawResponse(response) {
+function saveRawResponse(response, label = "discovery") {
   fs.mkdirSync(RAW_DIR, {
     recursive: true,
   });
@@ -197,7 +172,7 @@ function saveRawResponse(response) {
 
   const filePath = path.join(
     RAW_DIR,
-    `discovery-${timestamp}.txt`,
+    `${label}-${timestamp}.txt`,
   );
 
   fs.writeFileSync(
@@ -226,33 +201,62 @@ function saveJobsToState(jobs) {
   }
 }
 
+async function discoverJobsWithJsonFallback() {
+  const prompt = buildPrompt();
+
+  fs.mkdirSync(RAW_DIR, {
+    recursive: true,
+  });
+
+  fs.writeFileSync(
+    path.join(RAW_DIR, "debug-prompt.txt"),
+    prompt,
+    "utf8",
+  );
+
+  const output = await runHermes(prompt, HERMES_PROMPT_PATH);
+
+  const rawFilePath = saveRawResponse(output);
+
+  console.log(
+    `Raw Hermes response saved to:\n${rawFilePath}\n`,
+  );
+
+  try {
+    return extractJsonArray(output);
+  } catch (parseError) {
+    console.warn(
+      "Initial Hermes response was not a JSON array. Retrying JSON recovery...\n",
+    );
+    console.warn(`${parseError.message}\n`);
+
+    const recoveryPrompt = buildJsonRecoveryPrompt(output);
+
+    const recoveryOutput = await runHermes(
+      recoveryPrompt,
+      HERMES_RECOVERY_PROMPT_PATH,
+    );
+
+    const recoveryRawPath = saveRawResponse(
+      recoveryOutput,
+      "discovery-recovery",
+    );
+
+    console.log(
+      `Recovery Hermes response saved to:\n${recoveryRawPath}\n`,
+    );
+
+    return extractJsonArray(recoveryOutput);
+  }
+}
+
 async function main() {
   try {
     console.log(
       "Starting Hermes job discovery...\n",
     );
 
-    const prompt = buildPrompt();
-
-    fs.mkdirSync(RAW_DIR, {
-      recursive: true,
-    });
-
-    fs.writeFileSync(
-      path.join(RAW_DIR, "debug-prompt.txt"),
-      prompt,
-      "utf8",
-    );
-
-    const output = await runHermes(prompt);
-
-    const rawFilePath = saveRawResponse(output);
-
-    console.log(
-      `Raw Hermes response saved to:\n${rawFilePath}\n`,
-    );
-
-    const parsedJobs = extractJsonArray(output);
+    const parsedJobs = await discoverJobsWithJsonFallback();
 
     const jobs = deduplicateJobs(parsedJobs);
 
