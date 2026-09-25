@@ -4,8 +4,10 @@ name: Career Ops Automation
 on:
   workflow_dispatch:
 
+  # GitHub schedules are best-effort (can be delayed/skipped under load).
+  # Avoid minute 0 — that is peak contention. Exact 2h timing is not guaranteed.
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "17 */2 * * *"
 
 concurrency:
   group: career-ops
