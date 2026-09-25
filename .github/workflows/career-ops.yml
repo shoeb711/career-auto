@@ -1,3 +1,4 @@
+
 name: Career Ops Automation
 
 on:
@@ -51,26 +52,6 @@ jobs:
               --skip-setup \
               --non-interactive
 
-      - name: Diagnose Hermes installation
-        shell: bash
-        run: |
-          echo "=== HERMES_HOME ==="
-          echo "$HERMES_HOME"
-
-          echo "=== Hermes files ==="
-          find "$HERMES_HOME" -maxdepth 5 -type f 2>/dev/null | sort | head -200
-
-          echo "=== Hermes executable ==="
-          which hermes || true
-          hermes --version || true
-
-          echo "=== Expected Python runtime ==="
-          ls -la "$HERMES_HOME/hermes-agent/venv/bin/python" 2>/dev/null || true
-
-          echo "=== Python ==="
-          python --version
-          which python
-
       - name: Configure Hermes
         shell: bash
         run: |
@@ -88,10 +69,16 @@ jobs:
       - name: Verify Hermes
         shell: bash
         run: |
-          export PATH="$HOME/.local/bin:$PATH"
+          HERMES_BIN="$HERMES_HOME/hermes-agent/.hermes/bin/hermes"
 
-          hermes --version
-          hermes --help >/dev/null
+          if [ ! -x "$HERMES_BIN" ]; then
+            echo "Hermes launcher not found:"
+            echo "$HERMES_BIN"
+            exit 1
+          fi
+
+          "$HERMES_BIN" --version
+          "$HERMES_BIN" --help >/dev/null
 
           echo "Hermes runtime is ready."
 
@@ -123,3 +110,4 @@ jobs:
           git rebase origin/main
 
           git push origin HEAD:main
+
