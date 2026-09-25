@@ -1,4 +1,3 @@
-
 const { getHermesRuntime } = require("./hermes-runtime");
 const { spawn } = require("child_process");
 const fs = require("fs");
@@ -118,15 +117,10 @@ function runHermes(prompt) {
 
     const child = spawn(
       runtime.hermesExecutable,
-      [
-        "chat",
-        "--query-file",
-        HERMES_PROMPT_PATH,
-        "--oneshot",
-      ],
+      ["-z"],
       {
         cwd: JOB_AGENT_DIR,
-        stdio: ["ignore", "pipe", "pipe"],
+        stdio: ["pipe", "pipe", "pipe"],
         shell: false,
         env: {
           ...process.env,
@@ -175,7 +169,12 @@ function runHermes(prompt) {
       if (!response) {
         reject(
           new Error(
-            "Hermes completed successfully but returned an empty response.",
+            [
+              "Hermes completed successfully but returned an empty response.",
+              stderr.trim(),
+            ]
+              .filter(Boolean)
+              .join("\n"),
           ),
         );
 
@@ -184,6 +183,9 @@ function runHermes(prompt) {
 
       resolve(response);
     });
+
+    child.stdin.write(prompt);
+    child.stdin.end();
   });
 }
 
@@ -284,4 +286,3 @@ async function main() {
 }
 
 main();
-
