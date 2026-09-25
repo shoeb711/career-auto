@@ -1,4 +1,4 @@
-```js
+
 const { getHermesRuntime } = require("./hermes-runtime");
 const { spawn } = require("child_process");
 const fs = require("fs");
@@ -45,7 +45,6 @@ function readFile(filePath) {
 
 function buildPrompt() {
   const candidateProfile = readFile(PROFILE_PATH);
-
   const discoveryPrompt = readFile(PROMPT_PATH);
 
   const currentTime = new Date();
@@ -105,11 +104,17 @@ function runHermes(prompt) {
       "utf8",
     );
 
-    console.log(`Hermes executable:\n${runtime.hermesExecutable}`);
+    console.log(
+      `Hermes executable:\n${runtime.hermesExecutable}`,
+    );
 
-    console.log(`Hermes directory:\n${runtime.hermesDir}`);
+    console.log(
+      `Hermes directory:\n${runtime.hermesDir}`,
+    );
 
-    console.log(`Hermes prompt file:\n${HERMES_PROMPT_PATH}\n`);
+    console.log(
+      `Hermes prompt file:\n${HERMES_PROMPT_PATH}\n`,
+    );
 
     const child = spawn(
       runtime.hermesExecutable,
@@ -273,12 +278,10 @@ async function main() {
     );
   } catch (error) {
     console.error("Job discovery failed:");
-
     console.error(error.message);
-
     process.exitCode = 1;
   }
 }
 
 main();
-```
+
