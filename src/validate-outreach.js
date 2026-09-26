@@ -53,9 +53,9 @@ function loadCandidateName() {
       fs.readFileSync(PROFILE_PATH, "utf8")
     );
 
-    return String(profile.name || "Almaaz Khan").trim();
+    return String(profile.name || "Shoeb Shaikh").trim();
   } catch {
-    return "Almaaz Khan";
+    return "Shoeb Shaikh";
   }
 }
 

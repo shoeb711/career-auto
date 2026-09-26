@@ -123,7 +123,7 @@ const CLOSING_LINE_PATTERN =
  * Strip any LLM-generated closing/signature and append a deterministic one.
  * Ensures every email ends with:
  *   Thank you,
- *   Almaaz Khan
+ *   Shoeb Shaikh
  */
 function ensureCandidateSignature(body, candidateName) {
   if (!body || typeof body !== "string") {
@@ -266,7 +266,7 @@ async function main() {
           const draft = extractJsonObject(response);
 
           const candidateName =
-            candidateProfile.name || "Almaaz Khan";
+            candidateProfile.name || "Shoeb Shaikh";
 
           const bodyWithSignature =
             draft.status === "blocked_no_verified_email"

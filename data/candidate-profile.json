@@ -1,57 +1,109 @@
 {
-  "name": "Almaaz Khan",
-  "target_roles": [
-    "Frontend Engineer",
-    "Frontend Developer",
-    "React Developer",
-    "React JS Developer"
-  ],
-  "preferred_locations": [
-    "Mumbai",
-    "Remote"
-  ],
-  "employment_types": [
-    "Full-time",
-    "Permanent"
-  ],
-  "minimum_experience_years": 4,
-  "technologies": [
-    "React",
-    "JavaScript",
-    "TypeScript",
-    "Next.js",
-    "Redux",
-    "Redux Toolkit",
-    "TanStack Query",
-    "TanStack Table",
-    "ECharts",
-    "D3.js",
-    "Vite",
-    "ShadCN UI",
-    "Jest",
-    "React Testing Library",
-    "HTML",
-    "CSS",
-    "Tailwind CSS",
-    "REST APIs",
-    "Performance Optimization",
-    "Virtualization",
-    "Lazy Loading",
-    "Caching",
-    "Responsive Design",
-    "Accessibility"
-  ],
-  "experience": [
-    {
-      "company": "Icogz",
-      "role": "Frontend Developer",
-      "from": "2025-08"
-    },
-    {
-      "company": "Mak {Byte}",
-      "role": "Frontend Engineer",
-      "from": "2022-08",
-      "to": "2025-07"
-    }
-  ]
+    "name": "Shoeb Shaikh",
+    "target_roles": [
+        "Frontend Engineer",
+        "Frontend Developer",
+        "React Developer",
+        "React JS Developer",
+        "UI Developer",
+        "Frontend Web Developer",
+        "Full Stack Developer",
+        "Software Engineer",
+        "Software Developer",
+        "Web Developer",
+        "UI Engineer",
+        "Frontend heavy Full Stack Developer",
+        "Frontend heavy Full Stack Engineer"
+    ],
+    "preferred_locations": [
+        "UAE",
+        "Saudi Arabia",
+        "Qatar",
+        "Oman",
+        "India",
+        "Dubai",
+        "Abu Dhabi",
+        "Sharjah",
+        "Riyadh",
+        "Jeddah",
+        "Dammam",
+        "Al Khobar",
+        "Doha",
+        "Muscat",
+        "Mumbai",
+        "Remote",
+        "Hybrid",
+        "Onsite"
+    ],
+    "employment_types": ["Full-time", "Permanent"],
+    "minimum_experience_years": 4,
+    "technologies": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "Next.js",
+        "Redux",
+        "Redux Toolkit",
+        "Context API",
+        "TanStack Query",
+        "TanStack Table",
+        "TanStack Routing",
+        "ECharts",
+        "D3.js",
+        "ApexCharts.js",
+        "Vite",
+        "ShadCN UI",
+        "Jest",
+        "React Testing Library",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "Styled Components",
+        "Node.js",
+        "Express.js",
+        "Prisma",
+        "Web3.js",
+        "REST APIs",
+        "Docker",
+        "Azure",
+        "CI/CD",
+        "Redis",
+        "JWT",
+        "i18next",
+        "Jira",
+        "Webpack",
+        "Zod",
+        "React Hook Form",
+        "Formik",
+        "Yup",
+        "Apollo Client",
+        "Browser APIs",
+        "Performance Optimization",
+        "Virtualization",
+        "Lazy Loading",
+        "Caching",
+        "Responsive Design",
+        "Accessibility (WCAG)",
+        "RTL/LTR, Arabic & English Multilingual Support",
+        "Agile methodologies"
+    ],
+    "experience": [
+        {
+            "company": "Masdr ( via Staunch Consultancy )",
+            "role": "Product UI Engineer",
+            "from": "Dec 2024 - present"
+        },
+        {
+            "company": "Vervali Systems",
+            "role": "React Developer",
+            "from": "2023-07",
+            "to": "2024-12"
+        },
+        {
+            "company": "Rapid Innovation",
+            "role": "Associate Software Engineer",
+            "from": "2022-01",
+            "to": "2023-07"
+        }
+    ]
 }

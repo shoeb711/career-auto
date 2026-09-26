@@ -4,9 +4,9 @@ const { getGmailClient } = require("./gmail-client");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
-const RESUME_PATH = path.join(JOB_AGENT_DIR, "assets", "Almaaz_resume.pdf");
+const RESUME_PATH = path.join(JOB_AGENT_DIR, "assets", "Shoeb_Shaikh_resume.pdf");
 
-const RESUME_FILE_NAME = "Almaaz_resume.pdf";
+const RESUME_FILE_NAME = "Shoeb_Shaikh_resume.pdf";
 
 function encodeBase64Url(value) {
   return Buffer.from(value)
