@@ -95,14 +95,13 @@
       "work_mode": "Remote",
       "employment_type": "Full-time",
       "experience_required": null,
-      "description": "Build high-performance React and TypeScript interfaces for a telemetry observability platform, owning complex multi-module workflows, data-heavy UIs, rendering optimization, and user experience at scale.",
+      "description": "Building data-intensive products with React and TypeScript; performance optimization via virtualization, progressive loading, smart caching, and selective rendering. Remote-first, no offices.",
       "skills": [
         "React",
         "TypeScript",
         "Performance Optimization",
-        "REST APIs",
-        "GraphQL",
-        "Responsive Design"
+        "Virtualization",
+        "Caching"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -1815,6 +1814,58 @@
       "posting_source_evidence": null,
       "job_url": "https://moniepoint.com/careers/roles/4587490101",
       "source": "Moniepoint Careers",
+      "status": "discovered"
+    },
+    {
+      "id": "75c51fd8a51ed562",
+      "title": "Frontend Engineer at Supabase",
+      "company": "Supabase",
+      "location": "Remote, Global",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Own tooling for marketing/docs site and Studio product; deep React and TypeScript, modern landscape including SSR, streaming, server components, edge. Fully remote, hire globally.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "SSR"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.ashbyhq.com/supabase/f048dd68-63f8-4f98-9860-3d5a43c09a01",
+      "source": "Ashby",
+      "status": "discovered"
+    },
+    {
+      "id": "9f5f907ac5043798",
+      "title": "React + TypeScript Developer - Remote Work",
+      "company": "BairesDev",
+      "location": "Mumbai Metropolitan Region / Remote",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": "3+ years",
+      "description": "Build responsive UIs, reusable component libraries, state management with Redux/Context API, RESTful API integration. 100% remote from anywhere.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Redux",
+        "Context API",
+        "REST APIs",
+        "Node.js"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://in.linkedin.com/jobs/view/react-%2B-typescript-developer-remote-work-ref%23283130-at-bairesdev-4258063401",
+      "source": "LinkedIn",
       "status": "discovered"
     }
   ],
@@ -15186,6 +15237,22 @@
       "evidence": "Official Moniepoint Careers page lists the Senior Frontend Engineer (React) role (id 4587490101), remote, full-time. Direct application/recruiting channel for this job.",
       "status": "rejected",
       "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "c8f1ebb59faa6f83",
+      "job_id": "59c979fbd12a37a3",
+      "name": "Lingarogroup Recruiting (Lever)",
+      "role": "Official recruiting/contact channel",
+      "company": "Lingarogroup",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://jobs.lever.co/lingarogroup/a208f821-9dd8-4b35-b784-55313784c5db",
+      "source": "Lever - Lingarogroup",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "Job is listed on Lingarogroup's official Lever careers page. No named recruiter, hiring manager, or team lead was identified in the visible posting content; therefore no person-level claim is made. No email was constructed; email is null. Only the company recruiting channel is returned with source evidence.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
     }
   ],
   "outreach": [
@@ -22624,7 +22691,7 @@
       "status": "draft",
       "id": "3c22cd3f40be0f4b:5ea58b67e979f06b",
       "generated_at": "2026-09-28T09:44:56.283Z",
-      "send_status": "sent",
+      "send_status": "approved",
       "validation_reason": null,
       "sent_at": "2026-09-28T09:46:26.420Z",
       "gmail_message_id": "1a0e76897c855ee1",
