@@ -1,5 +1,6 @@
 const { sendEmail } = require("./send-gmail");
 const { getState, saveState } = require("./job-state");
+const { selectResume } = require("./resume-selection");
 
 function createSendKey(draft) {
   return [
@@ -28,6 +29,7 @@ async function main() {
 
     const outreach = state.outreach || [];
     const sent = state.sent || [];
+    const jobs = state.jobs || [];
 
     const approvedDrafts = outreach.filter(
       (draft) => draft.send_status === "approved",
@@ -72,10 +74,15 @@ async function main() {
       );
 
       try {
+        const job = jobs.find((item) => item.id === draft.job_id);
+        const resume = selectResume(job && job.location);
+
         const result = await sendEmail({
           to: draft.recipient_email,
           subject: draft.subject,
           body: draft.body,
+          resumePath: resume.path,
+          resumeFileName: resume.fileName,
         });
 
         const sentAt = new Date().toISOString();

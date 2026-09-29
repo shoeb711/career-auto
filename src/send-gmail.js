@@ -4,9 +4,7 @@ const { getGmailClient } = require("./gmail-client");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
-const RESUME_PATH = path.join(JOB_AGENT_DIR, "assets", "Shoeb_Shaikh_resume.pdf");
-
-const RESUME_FILE_NAME = "Shoeb_Shaikh_resume.pdf";
+const DEFAULT_RESUME_PATH = path.join(JOB_AGENT_DIR, "assets", "Shoeb_Shaikh_resume.pdf");
 
 function encodeBase64Url(value) {
   return Buffer.from(value)
@@ -20,7 +18,7 @@ function encodeBase64(value) {
   return Buffer.from(value).toString("base64");
 }
 
-function createRawEmail({ to, subject, body, resumeBuffer }) {
+function createRawEmail({ to, subject, body, resumeBuffer, resumeFileName }) {
   const boundary = "----CareerOpsBoundary" + Date.now();
 
   const resumeBase64 = encodeBase64(resumeBuffer);
@@ -38,9 +36,9 @@ function createRawEmail({ to, subject, body, resumeBuffer }) {
     body,
     "",
     "--" + boundary,
-    'Content-Type: application/pdf; name="' + RESUME_FILE_NAME + '"',
+    'Content-Type: application/pdf; name="' + resumeFileName + '"',
     "Content-Transfer-Encoding: base64",
-    'Content-Disposition: attachment; filename="' + RESUME_FILE_NAME + '"',
+    'Content-Disposition: attachment; filename="' + resumeFileName + '"',
     "",
     resumeBase64,
     "",
@@ -50,16 +48,19 @@ function createRawEmail({ to, subject, body, resumeBuffer }) {
   return encodeBase64Url(email);
 }
 
-async function sendEmail({ to, subject, body }) {
+async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
   if (!to) {
     throw new Error("Recipient email is required.");
   }
 
-  if (!fs.existsSync(RESUME_PATH)) {
-    throw new Error("Resume file not found:\n" + RESUME_PATH);
+  const attachmentPath = resumePath || DEFAULT_RESUME_PATH;
+  const attachmentFileName = resumeFileName || path.basename(attachmentPath);
+
+  if (!fs.existsSync(attachmentPath)) {
+    throw new Error("Resume file not found:\n" + attachmentPath);
   }
 
-  const resumeBuffer = fs.readFileSync(RESUME_PATH);
+  const resumeBuffer = fs.readFileSync(attachmentPath);
 
   if (resumeBuffer.length === 0) {
     throw new Error("Resume file is empty.");
@@ -69,11 +70,11 @@ async function sendEmail({ to, subject, body }) {
 
   if (pdfHeader !== "%PDF") {
     throw new Error(
-      "Resume file does not appear to be a valid PDF:\n" + RESUME_PATH,
+      "Resume file does not appear to be a valid PDF:\n" + attachmentPath,
     );
   }
 
-  console.log("Attaching resume: " + RESUME_FILE_NAME);
+  console.log("Attaching resume: " + attachmentFileName);
 
   const gmail = getGmailClient();
 
@@ -82,6 +83,7 @@ async function sendEmail({ to, subject, body }) {
     subject,
     body,
     resumeBuffer,
+    resumeFileName: attachmentFileName,
   });
 
   const response = await gmail.users.messages.send({
