@@ -1,6 +1,7 @@
 const { sendEmail } = require("./send-gmail");
 const { getState, saveState } = require("./job-state");
 const { selectResume } = require("./resume-selection");
+const { isGccLocation } = require("./validate-jobs");
 
 function createSendKey(draft) {
   return [
@@ -30,9 +31,17 @@ async function main() {
     const outreach = state.outreach || [];
     const sent = state.sent || [];
     const jobs = state.jobs || [];
+    const jobsById = new Map(jobs.map((job) => [job.id, job]));
 
     const approvedDrafts = outreach.filter(
-      (draft) => draft.send_status === "approved",
+      (draft) => {
+        const job = jobsById.get(draft.job_id);
+        return (
+          draft.send_status === "approved" &&
+          job &&
+          isGccLocation(job.location, job.work_mode)
+        );
+      },
     );
 
     const sentKeys = new Set(sent.map((item) => item.send_key));
@@ -74,8 +83,8 @@ async function main() {
       );
 
       try {
-        const job = jobs.find((item) => item.id === draft.job_id);
-        const resume = selectResume(job && job.location);
+        const job = jobsById.get(draft.job_id);
+        const resume = selectResume(job.location, job.work_mode);
 
         const result = await sendEmail({
           to: draft.recipient_email,

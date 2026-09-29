@@ -34,10 +34,9 @@ A downstream deterministic validator and relevance agent will handle those tasks
 
 ### Preferred Locations
 
-* Mumbai
-* Remote
-* Remote India
-* India-remote
+* GCC countries only: UAE, Saudi Arabia, Qatar, Oman, Kuwait, and the Bahrain
+* GCC cities including Dubai, Abu Dhabi, Sharjah, Ajman, Fujairah, Ras Al Khaimah, Al Ain, Riyadh, Jeddah, Dammam, Al Khobar, Doha, Muscat, Manama, and Kuwait City
+* Remote roles only when the posting explicitly says the role is based in or open to candidates in a GCC country
 
 ### Employment Preference
 
@@ -176,7 +175,7 @@ Do NOT return:
 ### Invalid Examples
 
 ```text
-https://in.indeed.com/q-react-js-developer-l-mumbai-jobs.html
+https://ae.indeed.com/q-react-js-developer-l-dubai-jobs.html
 ```
 
 ```text
@@ -329,30 +328,28 @@ The downstream relevance stage will evaluate experience compatibility.
 
 # Location Handling
 
-Prefer jobs that are:
+Only discover jobs based in one of the six GCC countries: UAE, Saudi Arabia, Qatar, Oman, Kuwait, and Bahrain.
 
-* Remote
-* Remote India
-* India-remote
-* Mumbai
-* Mumbai, India
+Examples of compatible locations include Dubai, Abu Dhabi, Sharjah, Riyadh, Jeddah, Al Khobar, Doha, Muscat, Manama, and Kuwait City.
+
+Remote roles are compatible only when the posting explicitly identifies a GCC country as an eligible location. Generic remote jobs without a country or GCC eligibility are not compatible.
 
 Examples of potentially compatible wording:
 
 ```text
-Remote - India
+Dubai, UAE
 ```
 
 ```text
-Remote within India
+Remote - Saudi Arabia
 ```
 
 ```text
-India - Remote
+Remote within the UAE
 ```
 
 ```text
-Mumbai / Remote
+Remote - GCC
 ```
 
 Be careful with country-specific remote restrictions.
@@ -366,7 +363,7 @@ Remote - United States
 should not be treated as equivalent to:
 
 ```text
-Remote - India
+Remote - UAE
 ```
 
 If a role explicitly requires relocation to another country or incompatible location, do not intentionally include it.

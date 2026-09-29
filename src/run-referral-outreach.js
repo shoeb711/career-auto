@@ -14,6 +14,7 @@ const OUTPUT_PATH = path.join(JOB_AGENT_DIR, "data", "outreach-drafts.json");
 const RAW_DIR = path.join(JOB_AGENT_DIR, "data", "raw");
 
 const { getState, upsertOutreach } = require("./job-state");
+const { isGccLocation } = require("./validate-jobs");
 
 function readFile(filePath) {
   return fs.readFileSync(filePath, "utf8");
@@ -185,7 +186,10 @@ async function main() {
   try {
     const state = getState();
 
-    const jobs = state.jobs || [];
+    const storedJobs = state.jobs || [];
+    const jobs = storedJobs.filter((job) =>
+      isGccLocation(job.location, job.work_mode),
+    );
 
     const contacts = state.contacts || [];
 
@@ -198,7 +202,8 @@ async function main() {
         contact.status === "validated" && hasUsableContactMethod(contact),
     );
 
-    console.log(`Jobs available: ${jobs.length}`);
+    console.log(`Stored jobs: ${storedJobs.length}`);
+    console.log(`GCC jobs available: ${jobs.length}`);
 
     console.log(`Validated contacts available: ${validatedContacts.length}`);
 

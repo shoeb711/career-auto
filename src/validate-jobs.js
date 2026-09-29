@@ -23,13 +23,65 @@ const TARGET_ROLE_TERMS = [
   "ui engineer",
 ];
 
-const PREFERRED_LOCATION_TERMS = [
-  "mumbai",
-  "remote",
-  "remote india",
-  "india / remote",
-  "remote / india",
+const GCC_LOCATION_TERMS = [
+  "gcc",
+  "united arab emirates",
+  "uae",
+  "emirates",
+  "dubai",
+  "abu dhabi",
+  "sharjah",
+  "ajman",
+  "fujairah",
+  "ras al khaimah",
+  "umm al quwain",
+  "al ain",
+  "saudi arabia",
+  "saudi",
+  "ksa",
+  "riyadh",
+  "jeddah",
+  "dammam",
+  "khobar",
+  "makkah",
+  "mecca",
+  "madinah",
+  "medina",
+  "tabuk",
+  "jubail",
+  "yanbu",
+  "abha",
+  "qatar",
+  "doha",
+  "lusail",
+  "oman",
+  "muscat",
+  "salalah",
+  "sohar",
+  "bahrain",
+  "manama",
+  "muharraq",
+  "kuwait",
+  "kuwait city",
 ];
+
+function normalizeLocation(value) {
+  return String(value ?? "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .replace(/\s+/g, " ");
+}
+
+function isGccLocation(location, workMode) {
+  const locationText = normalizeLocation(`${location || ""} ${workMode || ""}`);
+  const paddedLocation = ` ${locationText} `;
+
+  return GCC_LOCATION_TERMS.some((term) => {
+    const normalizedTerm = normalizeLocation(term);
+    return paddedLocation.includes(` ${normalizedTerm} `);
+  });
+}
 
 function normalize(value) {
   return String(value ?? "")
@@ -76,15 +128,7 @@ function isEmploymentTypeValid(employmentType) {
 }
 
 function isLocationValid(location, workMode) {
-  const locationText =
-    `${normalize(location)} ${normalize(workMode)}`;
-
-  const hasPreferredLocation =
-    PREFERRED_LOCATION_TERMS.some((term) =>
-      locationText.includes(term)
-    );
-
-  if (!hasPreferredLocation) {
+  if (!isGccLocation(location, workMode)) {
     return {
       valid: false,
       reason: "LOCATION_NOT_PREFERRED",
@@ -197,5 +241,6 @@ function validateJob(job, windowStart, windowEnd) {
 }
 
 module.exports = {
+  isGccLocation,
   validateJob,
 };

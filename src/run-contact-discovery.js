@@ -6,6 +6,7 @@ const { invokeHermes } = require("./hermes-runtime");
 const { addContactId, deduplicateContacts } = require("./contact-identity");
 
 const { getState, upsertContact } = require("./job-state");
+const { isGccLocation } = require("./validate-jobs");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -91,9 +92,13 @@ async function main() {
 
     const instructions = readFile(PROMPT_PATH);
 
-    const jobs = state.jobs || [];
+    const storedJobs = state.jobs || [];
+    const jobs = storedJobs.filter((job) =>
+      isGccLocation(job.location, job.work_mode),
+    );
 
-    console.log(`Jobs available for contact discovery: ${jobs.length}`);
+    console.log(`Stored jobs: ${storedJobs.length}`);
+    console.log(`GCC jobs for contact discovery: ${jobs.length}`);
 
     if (jobs.length === 0) {
       console.log("No jobs available.");

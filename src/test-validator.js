@@ -12,8 +12,8 @@ const windowStart = new Date(
 const validJob = {
   title: "Frontend Engineer",
   company: "Example Company",
-  location: "Mumbai",
-  work_mode: "Remote",
+  location: "Dubai, UAE",
+  work_mode: "On-site",
   employment_type: "Full-time",
   description:
     "Build React applications.",
@@ -40,7 +40,7 @@ const internshipJob = {
 
 const locationJob = {
   ...validJob,
-  location: "Pune",
+  location: "Dubai, United Arab Emirates",
   work_mode: "On-site",
 };
 
