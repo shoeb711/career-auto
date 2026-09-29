@@ -18,6 +18,7 @@ const STEPS = [
 function runStep(name, script) {
   return new Promise((resolve, reject) => {
     console.log(`\n========== ${name} ==========\n`);
+    const startedAt = Date.now();
 
     const child = spawn(
       process.execPath,
@@ -37,7 +38,16 @@ function runStep(name, script) {
         return;
       }
 
-      console.log(`\n========== ${name} COMPLETE ==========\n`);
+      const elapsedSeconds = Math.round((Date.now() - startedAt) / 1000);
+      const elapsedMinutes = Math.floor(elapsedSeconds / 60);
+      const remainingSeconds = elapsedSeconds % 60;
+      const duration = elapsedMinutes
+        ? `${elapsedMinutes}m ${remainingSeconds}s`
+        : `${remainingSeconds}s`;
+
+      console.log(
+        `\n========== ${name} COMPLETE (${duration}) ==========\n`,
+      );
 
       resolve();
     });

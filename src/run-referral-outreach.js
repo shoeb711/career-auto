@@ -237,6 +237,7 @@ async function main() {
         const existing = (state.outreach || []).find(
           (item) => item.id === outreachId,
         );
+        const contactHasEmail = Boolean(String(contact.email || "").trim());
 
         if (
           existing &&
@@ -245,6 +246,17 @@ async function main() {
             existing.status === "sent")
         ) {
           console.log(`Skipping existing outreach: ${contact.name}`);
+
+          continue;
+        }
+
+        if (
+          existing?.status === "blocked_no_verified_email" &&
+          !contactHasEmail
+        ) {
+          console.log(
+            `Skipping contact without an email address: ${contact.name}`,
+          );
 
           continue;
         }
