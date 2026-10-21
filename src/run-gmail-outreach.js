@@ -2,12 +2,18 @@ const { sendEmail } = require("./send-gmail");
 const { getState, saveState } = require("./job-state");
 const { selectResume } = require("./resume-selection");
 const { isGccLocation } = require("./validate-jobs");
+const {
+  normalizeEmail,
+  getCooldownDays,
+  buildLastSentByEmail,
+  checkRecipientCooldown,
+} = require("./outreach-dedup");
 
 function createSendKey(draft) {
   return [
     draft.job_id,
     draft.contact_id,
-    draft.recipient_email.trim().toLowerCase(),
+    normalizeEmail(draft.recipient_email),
   ].join("|");
 }
 
@@ -46,11 +52,24 @@ async function main() {
 
     const sentKeys = new Set(sent.map((item) => item.send_key));
 
+    // Recipient-level guard: never email the same person again (for any job)
+    // until the cooldown has passed.
+    const cooldownDays = getCooldownDays();
+    const lastSentByEmail = buildLastSentByEmail(sent);
+
     console.log("Outreach records: " + outreach.length);
 
     console.log("Approved drafts: " + approvedDrafts.length);
 
     console.log("Already sent: " + sent.length);
+
+    console.log(
+      "Recipient cooldown: " +
+        cooldownDays +
+        " days (" +
+        lastSentByEmail.size +
+        " recipients already contacted)",
+    );
 
     if (approvedDrafts.length === 0) {
       console.log("\nNo approved outreach available for sending.");
@@ -68,6 +87,28 @@ async function main() {
             "/" +
             approvedDrafts.length +
             "] Already sent - skipping",
+        );
+
+        continue;
+      }
+
+      const cooldown = checkRecipientCooldown(
+        lastSentByEmail,
+        draft.recipient_email,
+        Date.now(),
+        cooldownDays,
+      );
+
+      if (!cooldown.allowed) {
+        console.log(
+          "\n[" +
+            (index + 1) +
+            "/" +
+            approvedDrafts.length +
+            "] Recipient already emailed on " +
+            cooldown.lastSentAt +
+            " - skipping until " +
+            cooldown.nextAllowedAt,
         );
 
         continue;
@@ -126,6 +167,11 @@ async function main() {
         });
 
         sentKeys.add(sendKey);
+
+        lastSentByEmail.set(
+          normalizeEmail(draft.recipient_email),
+          new Date(sentAt).getTime(),
+        );
 
         console.log("Sent successfully.");
 
