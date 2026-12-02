@@ -5,6 +5,7 @@ const path = require("path");
 const { extractJsonArray } = require("./parse-json");
 const { deduplicateJobs } = require("./job-identity");
 const { getState, updateJobs } = require("./job-state");
+const { createJobHistory } = require("./job-history");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -198,12 +199,25 @@ function saveDiscoveredJobs(jobs) {
  * instead of being reset to "discovered", and are not re-analysed.
  */
 function splitNewJobs(jobs) {
-  const knownIds = new Set((getState().jobs || []).map((job) => job.id));
+  // New jobs, plus jobs seen before that nobody was emailed about yet
+  // (they get validated and checked again). Emailed jobs are skipped.
+  const history = createJobHistory(getState());
+  const newJobs = [];
+  let knownCount = 0;
 
-  return {
-    newJobs: jobs.filter((job) => !knownIds.has(job.id)),
-    knownCount: jobs.filter((job) => knownIds.has(job.id)).length,
-  };
+  for (const job of jobs) {
+    const decision = history.decide(job);
+
+    if (decision.action === "skip") {
+      knownCount += 1;
+    } else if (decision.action === "recheck") {
+      newJobs.push({ ...job, id: decision.existing.id, rechecked: true });
+    } else {
+      newJobs.push(job);
+    }
+  }
+
+  return { newJobs, knownCount };
 }
 
 function saveJobsToState(jobs) {
@@ -292,7 +306,7 @@ async function main() {
     );
 
     console.log(
-      `Already known (skipped): ${knownCount}`,
+      `Skipped (already emailed or already in progress): ${knownCount}`,
     );
 
     console.log(

@@ -1,106 +1,188 @@
+/*
+ * Resume tailoring rules (Shoeb's playbook). Rendering checks run only
+ * where Chrome is installed (GitHub Actions has it); the rest always runs.
+ */
 const assert = require("assert");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
 
-const {
-  chooseRole,
-  fileNameForTitle,
-  tailorResume,
-  loadTemplate,
-  buildFrontendResume,
-  buildTailoredResume,
-} = require("./resume-tailor");
+const tailor = require("./resume-tailor");
+const { tailorJob } = require("./run-resume-tailoring");
 
-// --- title / variant per role ----------------------------------------------
-const role = (title, description = "") => chooseRole({ title, description });
+// ---------------------------------------------------------------- rules ---
 
-assert.deepStrictEqual(role("Senior Frontend Engineer"), { variant: "frontend", title: "Frontend Developer" });
-assert.deepStrictEqual(role("React Developer"), { variant: "frontend", title: "Frontend Developer" });
-assert.deepStrictEqual(role("UI Developer"), { variant: "frontend", title: "UI Developer" });
-assert.deepStrictEqual(role("Web Developer"), { variant: "frontend", title: "Web Developer" });
-assert.deepStrictEqual(role("Full-Stack Engineer", "React and Node.js"), { variant: "fullstack", title: "Full Stack Developer" });
-assert.deepStrictEqual(role("Full Stack Developer", "Python and FastAPI"), { variant: "fullstack", title: "Python Full Stack Developer" });
+assert.deepStrictEqual(tailor.titleBlockers({ title: "Senior React Native Developer" }), ["React Native role"]);
+assert.deepStrictEqual(tailor.titleBlockers({ title: "Angular Developer" }), ["Angular role"]);
+assert.deepStrictEqual(tailor.titleBlockers({ title: "Java Spring Boot Engineer" }), ["Java/Spring role"]);
+assert.deepStrictEqual(tailor.titleBlockers({ title: "UI/UX Designer" }), ["Design-only role"]);
+assert.deepStrictEqual(tailor.titleBlockers({ title: "Frontend Developer (React/Angular)" }), []);
+assert.deepStrictEqual(tailor.titleBlockers({ title: "JavaScript Developer" }), []);
 
-assert.strictEqual(fileNameForTitle("Frontend Developer"), "Shoeb_Shaikh_Frontend_Developer.pdf");
-
-// --- content is only reordered, never invented -----------------------------
-const { resume: base } = loadTemplate();
-const frontend = buildFrontendResume(base);
-
-const allBullets = new Set(
-  [base, frontend].flatMap((r) =>
-    r.experience.flatMap((e) => (e.projects || []).flatMap((p) => p.bullets)),
-  ),
+assert.strictEqual(
+  tailor.cleanTitle("Senior React.js Developer (Dubai) - Ref 123", { title: "x", company: "Acme" }),
+  "Senior React.js Developer",
 );
-const splitItems = (v) => v.split(/,(?![^(]*\))/).map((s) => s.trim());
-const allSkills = new Set(
-  [base, frontend].flatMap((r) => r.skills.flatMap(([, v]) => splitItems(v))),
+assert.strictEqual(
+  tailor.fileNameForTitle("Senior React.js Developer"),
+  "Shoeb_Shaikh_Resume_Senior_React.js_Developer.pdf",
 );
+assert.strictEqual(tailor.fileNameForTitle("Frontend Developer"), "Shoeb_Shaikh_Resume_Frontend_Developer.pdf");
 
-const jobs = [
+assert.strictEqual(tailor.locationSentence({ location: "Dubai, UAE" }), "Based in Dubai, available immediately.");
+assert.strictEqual(
+  tailor.locationSentence({ location: "Riyadh, Saudi Arabia" }),
+  "Based in Dubai, available immediately and open to relocating to Riyadh.",
+);
+assert.strictEqual(tailor.locationSentence({ location: "Pune, India" }), "Based in Mumbai.");
+
+const bad = tailor.normalizeSummary(
+  "Frontend Developer with 6+ years of experience in React. Improved load time by 40%.",
+  "Frontend Developer",
+  { location: "Dubai" },
+);
+assert.ok(bad.problems.length >= 2, "wrong years and invented numbers are rejected");
+
+const good = tailor.normalizeSummary(
+  "React Developer with 5 years of experience building React apps. Based in Abu Dhabi.",
+  "Senior React.js Developer",
+  { location: "Dubai" },
+);
+assert.deepStrictEqual(good.problems, []);
+assert.ok(good.summary.startsWith("Senior React.js Developer with 5 years of experience"));
+assert.ok(good.summary.endsWith("Based in Dubai, available immediately."));
+
+const skills = tailor.normalizeSkills(
   {
-    id: "test-fe",
-    title: "Senior Frontend Developer",
-    company: "Talabat",
-    description:
-      "React, TypeScript, Next.js, GraphQL, Webpack, micro frontends, Module Federation, FastAPI, Swagger.",
+    Frontend: "ReactJS, Vue, Next.js, TypeScript",
+    "DevOps & Tools": "Docker, Kubernetes, Git",
+    General: "Angular",
+    Backend: "Node.js",
   },
-  {
-    id: "test-fs",
-    title: "Full Stack Developer",
-    company: "Careem",
-    description: "React, Python, FastAPI, Django, Formik, Apollo Client, Docker.",
+  { title: "Frontend Engineer", description: "React" },
+);
+const flat = skills.rows.flatMap(([, items]) => items.map((i) => i.text));
+assert.ok(flat.includes("ReactJS"), "JD spelling kept");
+assert.ok(flat.includes("Docker (basic)"), "honest qualifier applied");
+assert.ok(flat.includes("Angular (maintenance)"), "honest qualifier applied");
+assert.ok(!flat.includes("Vue") && !flat.includes("Kubernetes"), "skills he doesn't have are dropped");
+assert.ok(!skills.rows.some(([label]) => label === "Backend"), "no Backend line for frontend roles");
+
+// ------------------------------------------------------------ rendering ---
+
+const frontendDraft = {
+  fit: { hard_blockers: [] },
+  title: "Senior React.js Developer (Dubai) - Ref 123",
+  summary:
+    "Senior React.js Developer with 5 years of experience building production web applications with ReactJS, Next.js, TypeScript and Redux Toolkit. " +
+    "Built micro-frontends with Vite Module Federation and screens on a shared Storybook component library. " +
+    "Delivered Arabic/English RTL interfaces and reached 85%+ test coverage with Jest, Vitest and React Testing Library. " +
+    "Cut an API's response time from 7–10 seconds to under 1 second. Based in Dubai.",
+  skills: {
+    Frontend: "ReactJS, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vue, Styled Components, Storybook, Micro Frontends, Module Federation",
+    "State Management": "Redux Toolkit, Zustand, TanStack Query, Context API, React Router",
+    "Forms & APIs": "REST APIs, GraphQL, React Hook Form, Zod, Axios, JWT Auth, Postman",
+    Testing: "Jest, React Testing Library, Vitest, Unit Testing",
+    "DevOps & Tools": "Git, GitHub, CI/CD, Docker, Kubernetes, Jenkins, Vite, Webpack",
+    General: "Performance Optimization, Accessibility (WCAG), RTL/LTR, Agile/Scrum, Code Reviews",
+    Backend: "Node.js",
   },
-];
+};
 
-for (const job of jobs) {
-  const tailored = tailorResume(job, { base, frontend });
+const pythonDraft = {
+  fit: { hard_blockers: [] },
+  title: "Python Full Stack Developer",
+  summary:
+    "Python Full Stack Developer with 5 years of experience across React, Next.js, TypeScript, Python and FastAPI. " +
+    "Built React and ApexCharts dashboards for an AI-powered CX analytics platform and contributed FastAPI endpoints and API contracts. " +
+    "Supported Azure production releases across 11 client environments and built ASP.NET Core APIs.",
+  skills: {
+    Frontend: "React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS",
+    "State Management": "Redux Toolkit, TanStack Query, Context API",
+    "Forms & APIs": "REST APIs, Swagger, Postman, GraphQL",
+    Testing: "Jest, Vitest, React Testing Library",
+    "DevOps & Tools": "Git, CI/CD, Azure, Docker",
+    General: "Agile/Scrum, Code Reviews",
+    Backend: "Python, FastAPI, Django, SQL, MySQL, Node.js",
+  },
+};
 
-  for (const e of tailored.resume.experience) {
-    for (const p of e.projects || []) {
-      for (const b of p.bullets) {
-        assert.ok(allBullets.has(b.text), `invented bullet: ${b.text}`);
-      }
-    }
-  }
-
-  for (const [, value] of tailored.resume.skills) {
-    for (const item of splitItems(value)) {
-      assert.ok(allSkills.has(item), `invented skill: ${item}`);
-    }
-  }
-
-  assert.ok(!tailored.fileName.includes(job.company), "company never in file name");
-  assert.ok(tailored.resume.summary.startsWith(tailored.role.title));
-}
-
-// FastAPI is on the full-stack resume, so a frontend job asking for it gets it.
-const fe = tailorResume(jobs[0], { base, frontend });
-assert.ok(fe.addedSkills.includes("FastAPI Endpoints & API Contracts") || fe.addedSkills.some((s) => /FastAPI/.test(s)));
-
-// --- render (only where Chrome is installed, e.g. GitHub Actions) -----------
 let rendered = false;
 
-try {
-  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), "tailor-test-"));
+(async () => {
+  // Fit check via the AI -> blocked, no resume.
+  const blocked = await tailorJob(
+    { id: "b", title: "Software Engineer", description: "Core stack: Java and Spring Boot" },
+    async () => JSON.stringify({ fit: { hard_blockers: ["Core stack is Java/Spring"] } }),
+  );
+  assert.strictEqual(blocked.blocked, true);
 
-  for (const job of jobs) {
-    const result = buildTailoredResume(job, { outDir });
+  if (tailor.hasChrome()) {
+    const outDir = fs.mkdtempSync(path.join(os.tmpdir(), "tailor-test-"));
 
-    assert.ok(result.pages >= 1 && result.pages <= 2, `pages: ${result.pages}`);
-    assert.strictEqual(path.basename(result.path), result.fileName);
-    assert.strictEqual(fs.readFileSync(result.path).subarray(0, 4).toString(), "%PDF");
+    const fe = tailor.finalizePlan(
+      { id: "fe", title: "Senior React.js Developer", company: "Acme", location: "Dubai, UAE", description: "ReactJS, Next.js, Redux Toolkit" },
+      frontendDraft,
+      { outDir },
+    );
+
+    assert.ok(fe.ok, JSON.stringify(fe.problems));
+    assert.strictEqual(fe.pages, 2);
+    assert.strictEqual(fe.measured.summary, 5);
+    assert.strictEqual(fe.measured.skills.Frontend, 2);
+    assert.strictEqual(fe.measured.skills.General, 2);
+    for (const label of ["State Management", "Forms & APIs", "Testing", "DevOps & Tools"]) {
+      assert.strictEqual(fe.measured.skills[label], 1, label);
+    }
+    assert.strictEqual(fe.measured.skills.Backend, undefined);
+    assert.strictEqual(fe.plan.title, "Senior React.js Developer");
+    assert.strictEqual(fe.plan.fileName, "Shoeb_Shaikh_Resume_Senior_React.js_Developer.pdf");
+    assert.ok(fe.plan.summary.endsWith("Based in Dubai, available immediately."));
+    assert.ok(fe.dropped.includes("Vue") && fe.dropped.includes("Kubernetes"));
+    assert.ok(fs.existsSync(fe.pdfPath));
+
+    const fullResume = tailor.resumeFromPlan(fe.plan);
+    const projects = fullResume.experience.flatMap((e) => e.projects.map((p) => p.name));
+    assert.ok(projects.includes("Farm Management System"), "non-Python role keeps Farm Management");
+
+    const py = tailor.finalizePlan(
+      { id: "py", title: "Python Full Stack Developer", company: "Beta", location: "Riyadh, Saudi Arabia", description: "React, Python, FastAPI, Django" },
+      pythonDraft,
+      { outDir },
+    );
+
+    assert.ok(py.ok, JSON.stringify(py.problems));
+    assert.strictEqual(py.measured.summary, 5);
+    const pyResume = tailor.resumeFromPlan(py.plan);
+    const pyProjects = pyResume.experience.flatMap((e) => e.projects.map((p) => p.name));
+    assert.ok(pyProjects.includes("Operations CRUD Application"), "Python role swaps in the Django CRUD project");
+    assert.ok(!pyProjects.includes("Farm Management System"));
+    assert.ok(py.plan.skills.some(([label, items]) => label === "Backend" && items.includes("Python (Django REST Framework, early career)")));
+    assert.ok(py.plan.summary.endsWith("open to relocating to Riyadh."));
+
+    const india = tailor.finalizePlan(
+      { id: "in", title: "Frontend Developer", company: "Gamma", location: "Mumbai, India", description: "React" },
+      { ...frontendDraft, title: "Frontend Developer" },
+      { outDir },
+    );
+    assert.ok(india.ok, JSON.stringify(india.problems));
+    const indiaResume = tailor.resumeFromPlan(india.plan);
+    assert.deepStrictEqual(indiaResume.contactLines[0], ["Mumbai, India", "+91 9022577562", "shaikhshoeb711@gmail.com"]);
+    assert.ok(india.plan.summary.endsWith("Based in Mumbai."));
+
+    // Saved plan renders again identically (Gmail step).
+    fs.rmSync(fe.pdfPath);
+    const again = tailor.renderPlan({ id: "fe" }, fe.plan, { outDir });
+    assert.ok(fs.existsSync(again.path));
+
+    fs.rmSync(outDir, { recursive: true, force: true });
+    rendered = true;
   }
 
-  fs.rmSync(outDir, { recursive: true, force: true });
-  rendered = true;
-} catch (error) {
-  if (!/Chrome not found/.test(error.message)) {
-    throw error;
-  }
-}
-
-console.log(
-  `All resume tailoring tests passed${rendered ? " (PDFs rendered)" : " (PDF rendering skipped: no Chrome here)"}.`,
-);
+  console.log(
+    `All resume tailoring tests passed${rendered ? " (PDFs rendered and measured)" : " (rendering skipped: no Chrome here)"}.`,
+  );
+})().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

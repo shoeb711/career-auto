@@ -1,17 +1,19 @@
+// Contract and part-time roles are allowed (more interviews).
 const BLOCKED_EMPLOYMENT_TYPES = [
   "internship",
   "intern",
   "apprenticeship",
-  "contract",
-  "contractor",
   "freelance",
-  "part-time",
 ];
 
 const ALLOWED_EMPLOYMENT_TYPES = [
   "full-time",
   "full time",
   "permanent",
+  "contract",
+  "contractor",
+  "part-time",
+  "part time",
 ];
 
 const TARGET_ROLE_TERMS = [

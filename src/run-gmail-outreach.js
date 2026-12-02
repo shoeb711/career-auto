@@ -53,18 +53,19 @@ function resumeForJob(job) {
   const standard = selectResume(job.location, job.work_mode);
   let result = { ...standard, note: "standard resume" };
 
-  if (String(process.env.TAILOR_RESUME || "true").trim().toLowerCase() !== "false") {
+  if (
+    String(process.env.TAILOR_RESUME || "true").trim().toLowerCase() !== "false" &&
+    job.resume_plan
+  ) {
     try {
-      const { buildTailoredResume } = require("./resume-tailor");
-      const tailored = buildTailoredResume(job);
+      // The plan was written and checked by the Resume Tailoring step.
+      const { renderPlan } = require("./resume-tailor");
+      const tailored = renderPlan(job, job.resume_plan);
 
       result = {
         path: tailored.path,
         fileName: tailored.fileName,
-        note:
-          `tailored: ${tailored.title}, ${tailored.pages} pages` +
-          (tailored.addedSkills.length ? `, added skills: ${tailored.addedSkills.join(", ")}` : "") +
-          (tailored.hiddenBullets ? `, ${tailored.hiddenBullets} bullet(s) hidden to fit 2 pages` : ""),
+        note: `tailored for this job: "${tailored.title}"`,
       };
     } catch (error) {
       console.warn(

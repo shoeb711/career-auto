@@ -14,6 +14,7 @@ const path = require("path");
 
 const { parseAlertEmail, ALERT_SENDERS } = require("./alert-parser");
 const { createJobId } = require("./job-identity");
+const { createJobHistory, titleKey: jobTitleKey } = require("./job-history");
 const { getState, saveState, updateJobs } = require("./job-state");
 const {
   isGccLocation,
@@ -242,10 +243,11 @@ async function main() {
   console.log(`New alert emails: ${emails.length}`);
 
   const now = Date.now();
-  const knownIds = new Set((state.jobs || []).map((job) => job.id));
-  const knownTitles = new Set(
-    (state.jobs || []).map((job) => `${normalize(job.company)}|${normalize(job.title)}`),
-  );
+  // A job is skipped only if someone was already emailed about it (or it is
+  // already in the outreach flow); jobs seen before but never emailed are
+  // checked again.
+  const history = createJobHistory(state);
+  let skippedKnown = 0;
 
   const candidates = [];
   const seen = new Set();
@@ -258,14 +260,26 @@ async function main() {
     for (const job of parseAlertEmail(email)) {
       parsed += 1;
 
-      const withId = { ...job, id: createJobId(job) };
-      const titleKey = `${normalize(job.company)}|${normalize(job.title)}`;
+      let withId = { ...job, id: createJobId(job) };
+      const titleKey = jobTitleKey(job);
 
-      if (knownIds.has(withId.id) || knownTitles.has(titleKey) || seen.has(titleKey)) {
-        continue; // already in state, or same job from another alert
+      if (seen.has(titleKey)) {
+        continue; // same job from another alert in this run
       }
 
       seen.add(titleKey);
+
+      const decision = history.decide(withId);
+
+      if (decision.action === "skip") {
+        skippedKnown += 1;
+        continue;
+      }
+
+      if (decision.action === "recheck") {
+        // Keep the stored record's id so it is updated, not duplicated.
+        withId = { ...withId, id: decision.existing.id, rechecked: true };
+      }
 
       if (
         !looksRelevant(job) ||
@@ -282,6 +296,7 @@ async function main() {
   }
 
   console.log(`Jobs in alerts: ${parsed}`);
+  console.log(`Skipped (already emailed or already in progress): ${skippedKnown}`);
   console.log(`Skipped (not a target role / not GCC / older than 72h): ${filtered}`);
   console.log(`New candidate jobs: ${candidates.length}`);
 

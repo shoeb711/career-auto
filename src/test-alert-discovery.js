@@ -22,13 +22,24 @@ const existing = {
   job_url: "https://www.linkedin.com/jobs/view/111/",
 };
 
+// Seen before but never emailed -> must be checked again.
+const notEmailed = {
+  title: "React Developer",
+  company: "Retry Co",
+  job_url: "https://www.linkedin.com/jobs/view/333/",
+};
+
 fs.writeFileSync(
   statePath,
   JSON.stringify({
-    jobs: [{ ...existing, id: createJobId(existing), status: "rejected" }],
+    jobs: [
+      { ...existing, id: createJobId(existing), status: "relevant" },
+      { ...notEmailed, id: "retry-co-id", status: "rejected" },
+    ],
     contacts: [],
     outreach: [],
-    sent: [],
+    // Old Co was already emailed -> skipped.
+    sent: [{ job_id: createJobId(existing), recipient_email: "a@old.co", sent_at: new Date().toISOString() }],
   }),
 );
 
@@ -52,7 +63,8 @@ const emails = {
     from: "LinkedIn Job Alerts <jobalerts-noreply@linkedin.com>",
     html: `
       <a href="https://www.linkedin.com/comm/jobs/view/222/"><p>Frontend Engineer</p><p>India Co · Mumbai (On-site)</p></a>
-      <a href="https://www.linkedin.com/comm/jobs/view/111/"><p>Frontend Engineer</p><p>Old Co · Dubai (On-site)</p></a>`,
+      <a href="https://www.linkedin.com/comm/jobs/view/111/"><p>Frontend Engineer</p><p>Old Co · Dubai (On-site)</p></a>
+      <a href="https://www.linkedin.com/comm/jobs/view/333/"><p>React Developer</p><p>Retry Co · Doha (Hybrid)</p></a>`,
   },
 };
 
@@ -111,14 +123,18 @@ stub("./hermes-runtime", {
     fs.readFileSync(path.join(__dirname, "..", "data", "alert-jobs.json"), "utf8"),
   );
 
-  // Only the React job survives: RN = deal-breaker, Accountant = not a
-  // target role, Mumbai = not GCC, Old Co = already known, Closed = closed.
-  assert.strictEqual(output.length, 1, JSON.stringify(output, null, 2));
+  // Survivors: Acme (new) and Retry Co (seen, never emailed).
+  // RN = deal-breaker, Accountant = not a target role, Mumbai = not GCC,
+  // Old Co = already emailed, Closed Co = posting closed.
+  assert.strictEqual(output.length, 2, JSON.stringify(output, null, 2));
+  output.sort((a, b) => a.company.localeCompare(b.company));
   assert.strictEqual(output[0].company, "Acme LLC");
+  assert.strictEqual(output[1].company, "Retry Co");
+  assert.strictEqual(output[1].id, "retry-co-id", "re-checked job keeps its id");
   assert.strictEqual(output[0].job_url, "https://acme.example/careers/frontend");
   assert.strictEqual(output[0].alert_url, "https://ae.indeed.com/viewjob?jk=aaa");
   assert.strictEqual(output[0].description, "Build React and TypeScript web apps.");
-  assert.strictEqual(hermesCalls, 2, "only GCC target-role jobs are looked up");
+  assert.strictEqual(hermesCalls, 3, "only GCC target-role jobs are looked up");
 
   const windowEnd = new Date(now + 60 * 1000);
   const windowStart = new Date(now - 72 * 60 * 60 * 1000);

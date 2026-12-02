@@ -1,21 +1,26 @@
 /*
- * Per-job resume tailoring.
+ * Per-job resume tailoring (Shoeb's playbook).
  *
- * Builds a PDF from assets/resume-template.html (Shoeb's own HTML resume)
- * for one job. It never writes new content:
- *   - Full Stack roles use the template content as-is (Full Stack resume).
- *   - Frontend / UI / Web roles use the frontend resume content
- *     (assets/resume-frontend.json, taken from the frontend PDF).
- *   - The resume title follows the role (Frontend / Full Stack / Web / UI
- *     Developer) and the file is named after it, never after the company.
- *   - Skills and bullets that match the job are moved first.
- *   - A skill the job asks for is added only if it already appears on one of
- *     Shoeb's two resumes.
- *   - If the result is longer than 2 pages, the least relevant bullets are
- *     hidden until it fits.
+ * The AI (run-resume-tailoring.js) writes three things for a job: the header
+ * title, a 5-line summary and the skills lines. This module checks and fixes
+ * them, applies them to Shoeb's HTML template and renders the PDF:
  *
- * Rendering uses headless Chrome (no npm dependency). Callers fall back to
- * the fixed PDF if anything here fails.
+ *   - Layout, fonts, sections and experience bullets never change.
+ *   - Python roles use the experience with the Django CRUD project;
+ *     all other roles use the experience with the Farm Management project.
+ *   - India roles use the Mumbai header (+91 number) and "Based in Mumbai".
+ *   - Summary: starts "[title] with 5 years of experience", only allowed
+ *     numbers, ends with the location sentence, exactly 5 rendered lines.
+ *   - Skills: fixed lines (Frontend 2 lines, State Management, Forms & APIs,
+ *     Testing, DevOps & Tools, General 2 lines, Backend only for full stack
+ *     / Python roles). Only skills from assets/skills-inventory.json, with
+ *     honest qualifiers. Line counts are measured in Chrome and fixed.
+ *   - Exactly 2 pages, measured from the PDF.
+ *   - File name from the title, never the company:
+ *     Shoeb_Shaikh_Resume_Frontend_Developer.pdf
+ *
+ * Rendering uses headless Chrome. Callers fall back to the standard PDF if
+ * anything here fails.
  */
 const fs = require("fs");
 const os = require("os");
@@ -27,10 +32,50 @@ const { execFileSync } = require("child_process");
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 const TEMPLATE_PATH = path.join(JOB_AGENT_DIR, "assets", "resume-template.html");
 const FRONTEND_PATH = path.join(JOB_AGENT_DIR, "assets", "resume-frontend.json");
+const INVENTORY_PATH = path.join(JOB_AGENT_DIR, "assets", "skills-inventory.json");
 const OUTPUT_DIR = path.join(JOB_AGENT_DIR, "data", "tailored-resumes");
 
-const MAX_PAGES = 2;
-const MAX_ADDED_SKILLS = 6;
+const PLAN_VERSION = 2;
+const PAGES = 2;
+const SUMMARY_LINES = 5;
+
+const SKILL_LABELS = [
+  "Frontend",
+  "State Management",
+  "Forms & APIs",
+  "Testing",
+  "DevOps & Tools",
+  "General",
+  "Backend",
+];
+
+// [min, max] rendered lines per skills line
+const LINE_TARGETS = {
+  Frontend: [2, 2],
+  "State Management": [1, 1],
+  "Forms & APIs": [1, 1],
+  Testing: [1, 1],
+  "DevOps & Tools": [1, 1],
+  General: [2, 2],
+  Backend: [1, 2],
+};
+
+const INDIA_CONTACT = ["Mumbai, India", "+91 9022577562", "shaikhshoeb711@gmail.com"];
+
+// Achievement sentences used to adjust the summary length (facts from
+// Shoeb's own list; numbers unchanged).
+const SUMMARY_POOL = [
+  { key: /7[–-]10 seconds/, text: "Cut an API's response time from 7–10 seconds to under 1 second." },
+  { key: /85%/, text: "Reached 85%+ test coverage with Jest, Vitest and React Testing Library." },
+  { key: /RTL/, text: "Delivered Arabic/English RTL interfaces with i18next." },
+  { key: /Module Federation|micro-frontend/i, text: "Built micro-frontends with Vite Module Federation." },
+  { key: /11 client/, text: "Supported Azure production releases across 11 client environments." },
+  { key: /Paytm|Razorpay/, text: "Integrated Paytm and Razorpay payments on a healthcare platform." },
+  { key: /AI coding tools|Copilot/i, text: "Uses AI coding tools (Claude, Codex, GitHub Copilot) daily." },
+];
+
+// Only these numbers may appear in a summary (from the achievements list).
+const ALLOWED_NUMBERS = new Set(["5", "7", "10", "1", "85", "11", "2"]);
 
 // ------------------------------------------------------------ template ---
 
@@ -47,6 +92,7 @@ function loadTemplate() {
   return { html, resume: JSON.parse(JSON.stringify(RESUME)) };
 }
 
+/** Experience with the Farm Management project (non-Python roles). */
 function buildFrontendResume(base) {
   const frontend = JSON.parse(fs.readFileSync(FRONTEND_PATH, "utf8"));
   const resume = JSON.parse(JSON.stringify(base));
@@ -78,187 +124,260 @@ function buildFrontendResume(base) {
   return resume;
 }
 
-// ------------------------------------------------------- role and title ---
+function buildBaseResume(variant, template = loadTemplate()) {
+  // The template itself holds the Python / full-stack experience (Django
+  // CRUD project, FastAPI bullet).
+  return variant === "python"
+    ? JSON.parse(JSON.stringify(template.resume))
+    : buildFrontendResume(template.resume);
+}
 
-const FULL_STACK = /full[\s-]?stack/i;
-const PYTHON_STACK = /\b(python|django|fastapi)\b/i;
+// ------------------------------------------------------- job features ---
 
-/** Pick the resume variant and the title shown under the name. */
-function chooseRole(job) {
-  const title = String(job.title || "");
-  const text = `${title} ${job.description || ""} ${(job.skills || []).join(" ")}`;
+function jobText(job) {
+  return [job.title, job.description, ...(job.skills || [])].filter(Boolean).join(" \n ");
+}
 
-  if (FULL_STACK.test(title)) {
-    return {
-      variant: "fullstack",
-      title: PYTHON_STACK.test(text) ? "Python Full Stack Developer" : "Full Stack Developer",
-    };
+function isPythonJob(job) {
+  return /\b(python|django|fastapi|flask)\b/i.test(jobText(job));
+}
+
+function isFullStackJob(job) {
+  return /full[\s-]?stack/i.test(job.title || "") || isPythonJob(job);
+}
+
+const INDIA_PLACES =
+  /\b(india|mumbai|bangalore|bengaluru|pune|hyderabad|delhi|noida|gurgaon|gurugram|chennai|kolkata|ahmedabad|navi mumbai|thane)\b/i;
+
+function isIndiaJob(job) {
+  return INDIA_PLACES.test(job.location || "");
+}
+
+const RELOCATION_CITIES = [
+  "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah", "Al Ain",
+  "Riyadh", "Jeddah", "Dammam", "Al Khobar", "Khobar", "Makkah", "Madinah",
+  "Doha", "Lusail", "Muscat", "Manama", "Kuwait City", "Kuwait",
+];
+
+/** The sentence the summary must end with. */
+function locationSentence(job) {
+  if (isIndiaJob(job)) {
+    return "Based in Mumbai.";
   }
 
-  if (/\bui\b|user interface/i.test(title)) {
-    return { variant: "frontend", title: "UI Developer" };
+  const location = String(job.location || "");
+
+  if (!/dubai/i.test(location)) {
+    const city = RELOCATION_CITIES.find((name) =>
+      new RegExp(`\\b${name}\\b`, "i").test(location),
+    );
+
+    if (city) {
+      return `Based in Dubai, available immediately and open to relocating to ${city}.`;
+    }
   }
 
-  if (/\bweb (developer|engineer)\b/i.test(title)) {
-    return { variant: "frontend", title: "Web Developer" };
+  return "Based in Dubai, available immediately.";
+}
+
+/** Deterministic hard-blocker check on the job title (the AI checks the JD). */
+function titleBlockers(job) {
+  const title = String(job.title || "").toLowerCase();
+  const blockers = [];
+
+  if (/react[\s-]?native/.test(title)) blockers.push("React Native role");
+  if (/\bvue/.test(title) && !/react/.test(title)) blockers.push("Vue role");
+  if (/angular/.test(title) && !/react|next/.test(title)) blockers.push("Angular role");
+  if (/\bjava\b|spring/.test(title)) blockers.push("Java/Spring role");
+  if (/salesforce/.test(title)) blockers.push("Salesforce role");
+  if (/laravel/.test(title)) blockers.push("Laravel role");
+  if (/\b(ui\/ux|ux|product|graphic|visual) designer\b|^designer\b/.test(title)) {
+    blockers.push("Design-only role");
   }
 
-  return { variant: "frontend", title: "Frontend Developer" };
+  return blockers;
+}
+
+// ------------------------------------------------------------- title ---
+
+function cleanTitle(rawTitle, job) {
+  let title = String(rawTitle || job.title || "")
+    .replace(/\([^)]*\)|\[[^\]]*\]/g, " ")
+    .split(/\s+[-–|@]\s+|\s+at\s+|,\s*/)[0]
+    .replace(/\b(ref|req|job id)[\s.:#-]*\w+/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  if (job.company) {
+    title = title.replace(new RegExp(escapeRegExp(job.company), "ig"), "").trim();
+  }
+
+  if (!/[a-z]/i.test(title) || title.length > 45) {
+    title = isFullStackJob(job) ? "Full Stack Developer" : "Frontend Developer";
+  }
+
+  return title;
 }
 
 function fileNameForTitle(title) {
-  return `Shoeb_Shaikh_${title.replace(/[^A-Za-z0-9]+/g, "_").replace(/^_|_$/g, "")}.pdf`;
+  const part = title
+    .replace(/[^A-Za-z0-9.+#]+/g, "_")
+    .replace(/^_+|_+$/g, "");
+
+  return `Shoeb_Shaikh_Resume_${part}.pdf`;
 }
 
-/** Swap the role phrase at the start of the summary for the chosen title. */
-function retitleSummary(summary, title) {
-  return summary.replace(
-    /^(Python Full Stack Developer|Full Stack Developer|Frontend Engineer|Frontend Developer)/,
-    title,
-  );
-}
-
-// ------------------------------------------------------------ keywords ---
+// ------------------------------------------------------------ summary ---
 
 function escapeRegExp(text) {
-  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-/** "Git (GitHub, GitLab)" -> ["git", "github", "gitlab"]; "React.js" -> ["react"]. */
-function skillAliases(item) {
-  const inner = (item.match(/\(([^)]*)\)/) || [])[1] || "";
-  const base = item.replace(/\([^)]*\)/g, "").trim();
-
-  return [base, ...inner.split(",")]
-    .map((value) => value.trim().toLowerCase())
-    .filter((value) => value && !/^\d|coverage|basic|familiar|es6/.test(value))
-    .map((value) => value.replace(/\.js$/, ""))
-    .filter((value, index, all) => value.length > 1 && all.indexOf(value) === index);
-}
-
-function mentions(text, alias) {
-  const pattern = new RegExp(
-    `(^|[^a-z0-9+#])${escapeRegExp(alias)}(\\.js)?(?=$|[^a-z0-9+#])`,
-    "i",
-  );
-  return pattern.test(text);
-}
-
-function itemMatches(text, item) {
-  return skillAliases(item).some((alias) => mentions(text, alias));
-}
-
-function splitItems(value) {
-  // split on commas that are not inside parentheses
-  return value.split(/,(?![^(]*\))/).map((item) => item.trim()).filter(Boolean);
-}
-
-function jobText(job) {
-  return [job.title, job.description, ...(job.skills || [])]
-    .filter(Boolean)
-    .join(" \n ");
-}
-
-// ------------------------------------------------------------ tailoring ---
-
-function labelKey(label) {
-  return String(label).toLowerCase().split(/[\s&(]/)[0];
+function splitSentences(text) {
+  return String(text)
+    .replace(/\s+/g, " ")
+    .trim()
+    .split(/(?<=[.!?])\s+(?=[A-Z])/)
+    .filter(Boolean);
 }
 
 /**
- * Returns a new resume object tailored to the job (content only reordered,
- * plus skills already present on one of the two resumes).
+ * Validates / normalises the AI summary. Returns { summary, problems }.
+ * Fixable things are fixed; the rest become problems for an AI retry.
  */
-function tailorResume(job, { base, frontend }) {
-  const role = chooseRole(job);
-  const source = role.variant === "fullstack" ? base : frontend;
-  const other = role.variant === "fullstack" ? frontend : base;
-  const resume = JSON.parse(JSON.stringify(source));
-  const text = jobText(job);
+function normalizeSummary(rawSummary, title, job) {
+  const problems = [];
+  let sentences = splitSentences(rawSummary);
 
-  resume.title = role.title;
-  resume.summary = retitleSummary(resume.summary, role.title);
+  // Drop any location sentence the AI wrote; the exact one is appended.
+  sentences = sentences.filter((sentence) => !/^based in\b/i.test(sentence));
 
-  // --- skills: matching items first, add missing ones from the other resume
-  const present = resume.skills.map(([, value]) => value).join(", ");
-  const additions = new Map();
-  let added = 0;
-
-  for (const [label, value] of other.skills) {
-    for (const item of splitItems(value)) {
-      if (added >= MAX_ADDED_SKILLS) break;
-      if (!itemMatches(text, item) || itemMatches(present, item)) continue;
-
-      const key = labelKey(label);
-      if (!resume.skills.some(([l]) => labelKey(l) === key)) continue;
-
-      additions.set(key, [...(additions.get(key) || []), item]);
-      added += 1;
-    }
+  if (!sentences.length) {
+    return { summary: "", problems: ["The summary is empty."] };
   }
 
-  resume.skills = resume.skills.map(([label, value]) => {
-    const items = [...splitItems(value), ...(additions.get(labelKey(label)) || [])];
-    const matched = items.filter((item) => itemMatches(text, item));
-    const rest = items.filter((item) => !itemMatches(text, item));
+  // Line 1 must start "[title] with 5 years of experience".
+  const first = sentences[0];
+  const at = first.search(/\bwith 5 years of experience\b/i);
 
-    return [label, [...matched, ...rest].join(", ")];
-  });
-
-  // --- bullets: within each project, the most relevant first
-  const allItems = resume.skills.flatMap(([, value]) => splitItems(value));
-  const relevantItems = allItems.filter((item) => itemMatches(text, item));
-
-  const score = (bullet) =>
-    relevantItems.filter((item) => itemMatches(bullet, item)).length;
-
-  for (const experience of resume.experience) {
-    for (const project of experience.projects || []) {
-      // The first bullet of each project is its headline: it stays first.
-      const [first, ...rest] = project.bullets.map((bullet, index) => ({
-        text: bullet,
-        index,
-        score: score(bullet),
-      }));
-
-      project.bullets = [
-        ...(first ? [{ ...first, score: Number.MAX_SAFE_INTEGER }] : []),
-        ...rest.sort((a, b) => b.score - a.score || a.index - b.index),
-      ].map(({ text: bulletText, score: bulletScore }) => ({
-        text: bulletText,
-        score: bulletScore,
-      }));
-    }
+  if (at === -1) {
+    problems.push('The first sentence must contain "with 5 years of experience".');
+  } else {
+    sentences[0] = `${title} ${first.slice(at)}`;
   }
 
-  return {
-    resume,
-    role,
-    fileName: fileNameForTitle(role.title),
-    addedSkills: [...additions.values()].flat(),
-    matchedSkills: relevantItems,
-  };
+  let summary = [...sentences, locationSentence(job)].join(" ");
+
+  if (/\b(4\+|5\+|around 5|approximately|over 5|more than 5|nearly 5)\b|\b(?!5\b)\d+\+?\s*years?\b/i.test(summary)) {
+    problems.push('Always say exactly "5 years" - no other number of years, no "+", "around" or "over".');
+  }
+
+  const badNumbers = (summary.match(/\b\d+\b/g) || []).filter((n) => !ALLOWED_NUMBERS.has(n));
+
+  if (badNumbers.length) {
+    problems.push(
+      `The summary contains numbers that are not in the achievements list (${[
+        ...new Set(badNumbers),
+      ].join(", ")}). Use only the facts given.`,
+    );
+  }
+
+  if (/\b(I|my|me)\b/.test(summary)) {
+    problems.push("Write the summary without first person (no I / my / me).");
+  }
+
+  return { summary, problems };
 }
 
-/** Hide the lowest-scoring visible bullet (keeps at least 2 per project). */
-function hideOneBullet(resume) {
-  let candidate = null;
+// ------------------------------------------------------------- skills ---
 
-  for (const experience of resume.experience) {
-    for (const project of experience.projects || []) {
-      const visible = project.bullets.filter((bullet) => !bullet.hidden);
-      if (visible.length <= 2) continue;
+function normalizeSkill(text) {
+  let value = String(text)
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, "")
+    .replace(/[^a-z0-9#+]/g, "");
 
-      const last = visible[visible.length - 1];
-      if (!candidate || last.score < candidate.score) {
-        candidate = last;
+  if (value.length > 2 && value.endsWith("js") && !value.endsWith("nextjs")) {
+    value = value.slice(0, -2);
+  }
+
+  return value === "nextjs" ? "next" : value;
+}
+
+let inventoryCache = null;
+
+function loadInventory() {
+  if (inventoryCache) return inventoryCache;
+
+  const data = JSON.parse(fs.readFileSync(INVENTORY_PATH, "utf8"));
+  const entries = [];
+  const lookup = new Map();
+
+  for (const category of SKILL_LABELS) {
+    for (const raw of data[category] || []) {
+      const entry = {
+        category,
+        name: raw.name,
+        qualified: /\(/.test(raw.name),
+      };
+
+      entries.push(entry);
+
+      for (const alias of [raw.name, ...(raw.aliases || [])]) {
+        const key = normalizeSkill(alias);
+        if (key && !lookup.has(key)) lookup.set(key, entry);
       }
     }
   }
 
-  if (!candidate) return false;
-  candidate.hidden = true;
-  return true;
+  inventoryCache = { entries, lookup };
+  return inventoryCache;
+}
+
+function splitItems(value) {
+  return String(value || "")
+    .split(/,(?![^(]*\))/)
+    .map((item) => item.trim().replace(/\.$/, ""))
+    .filter(Boolean);
+}
+
+/**
+ * Keeps only real skills, applies honest qualifiers, removes duplicates and
+ * the Backend line for non full-stack roles.
+ * Returns { rows: [[label, [items]]], dropped: [] }.
+ */
+function normalizeSkills(rawSkills, job) {
+  const { lookup } = loadInventory();
+  const used = new Set();
+  const dropped = [];
+  const fullStack = isFullStackJob(job);
+  const rows = [];
+
+  for (const label of SKILL_LABELS) {
+    if (label === "Backend" && !fullStack) continue;
+
+    const items = [];
+
+    for (const item of splitItems((rawSkills || {})[label])) {
+      const entry = lookup.get(normalizeSkill(item));
+
+      if (!entry) {
+        dropped.push(item);
+        continue;
+      }
+
+      if (used.has(entry.name)) continue;
+      used.add(entry.name);
+
+      // Qualified skills are always printed exactly (honest qualifiers);
+      // others keep the JD's spelling.
+      items.push({ text: entry.qualified ? entry.name : item, entry });
+    }
+
+    rows.push([label, items]);
+  }
+
+  return { rows, dropped, used };
 }
 
 // ------------------------------------------------------------ rendering ---
@@ -284,8 +403,31 @@ function findChrome() {
   return chrome;
 }
 
-function injectResume(templateHtml, resume) {
-  // Runs right after the template's RESUME block and before its renderer.
+function hasChrome() {
+  return CHROME_CANDIDATES.some((candidate) => fs.existsSync(candidate));
+}
+
+const MEASURE_SCRIPT = `<script>
+(function () {
+  function lines(el) {
+    var lh = parseFloat(getComputedStyle(el).lineHeight);
+    return Math.round(el.getBoundingClientRect().height / lh);
+  }
+  document.fonts.ready.then(function () {
+    var out = { summary: 0, skills: {} };
+    var s = document.querySelector(".summary");
+    if (s) out.summary = lines(s);
+    document.querySelectorAll(".skills p").forEach(function (p) {
+      var b = p.querySelector("b");
+      var label = b ? b.textContent.replace(/:\\s*$/, "").trim() : "";
+      out.skills[label] = lines(p);
+    });
+    document.body.setAttribute("data-measure", JSON.stringify(out));
+  });
+})();
+</script>`;
+
+function injectResume(templateHtml, resume, withMeasure = false) {
   const injection = `</script>
 <script>
 (function () {
@@ -295,8 +437,6 @@ function injectResume(templateHtml, resume) {
 })();
 </script>`;
 
-  // Insert right after the script that defines RESUME (not the HTML comment
-  // above it, which mentions <script> in plain text).
   const start = templateHtml.search(/<script>\s*const RESUME\s*=/);
   const end = templateHtml.indexOf("</script>", start);
 
@@ -304,7 +444,58 @@ function injectResume(templateHtml, resume) {
     throw new Error("RESUME block not found in resume-template.html");
   }
 
-  return templateHtml.slice(0, end) + injection + templateHtml.slice(end + "</script>".length);
+  let html = templateHtml.slice(0, end) + injection + templateHtml.slice(end + "</script>".length);
+
+  if (withMeasure) {
+    const bodyEnd = html.lastIndexOf("</body>");
+    html = html.slice(0, bodyEnd) + MEASURE_SCRIPT + html.slice(bodyEnd);
+  }
+
+  return html;
+}
+
+function runChrome(args, htmlPath) {
+  return execFileSync(
+    findChrome(),
+    [
+      "--headless=new",
+      "--no-sandbox",
+      "--disable-gpu",
+      "--run-all-compositor-stages-before-draw",
+      "--virtual-time-budget=5000",
+      ...args,
+      pathToFileURL(htmlPath).href,
+    ],
+    { stdio: ["ignore", "pipe", "pipe"], timeout: 60000, maxBuffer: 50 * 1024 * 1024 },
+  );
+}
+
+function withTempHtml(html, fn) {
+  const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "resume-"));
+  const htmlPath = path.join(workDir, "resume.html");
+
+  fs.writeFileSync(htmlPath, html, "utf8");
+
+  try {
+    return fn(htmlPath);
+  } finally {
+    fs.rmSync(workDir, { recursive: true, force: true });
+  }
+}
+
+/** Rendered line counts: { summary, skills: { label: lines } }. */
+function measureResume(templateHtml, resume) {
+  const dom = withTempHtml(injectResume(templateHtml, resume, true), (htmlPath) =>
+    runChrome(["--dump-dom"], htmlPath).toString("utf8"),
+  );
+
+  const match = dom.match(/data-measure="([^"]*)"/);
+
+  if (!match) {
+    throw new Error("Could not measure the resume layout");
+  }
+
+  return JSON.parse(match[1].replace(/&quot;/g, '"').replace(/&amp;/g, "&"));
 }
 
 function countPdfPages(buffer) {
@@ -312,29 +503,9 @@ function countPdfPages(buffer) {
 }
 
 function renderPdf(templateHtml, resume, outPath) {
-  const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "resume-"));
-  const htmlPath = path.join(workDir, "resume.html");
-
-  fs.writeFileSync(htmlPath, injectResume(templateHtml, resume), "utf8");
-
-  try {
-    execFileSync(
-      findChrome(),
-      [
-        "--headless=new",
-        "--no-sandbox",
-        "--disable-gpu",
-        "--no-pdf-header-footer",
-        "--run-all-compositor-stages-before-draw",
-        "--virtual-time-budget=5000",
-        `--print-to-pdf=${outPath}`,
-        pathToFileURL(htmlPath).href,
-      ],
-      { stdio: "pipe", timeout: 60000 },
-    );
-  } finally {
-    fs.rmSync(workDir, { recursive: true, force: true });
-  }
+  withTempHtml(injectResume(templateHtml, resume), (htmlPath) =>
+    runChrome(["--no-pdf-header-footer", `--print-to-pdf=${outPath}`], htmlPath),
+  );
 
   const pdf = fs.readFileSync(outPath);
 
@@ -345,68 +516,206 @@ function renderPdf(templateHtml, resume, outPath) {
   return countPdfPages(pdf);
 }
 
-/** Bullet objects -> what the template renderer expects. */
-function toTemplateResume(resume) {
-  const copy = JSON.parse(JSON.stringify(resume));
+// ------------------------------------------------------- plan -> resume ---
 
-  for (const experience of copy.experience) {
-    for (const project of experience.projects || []) {
-      project.bullets = project.bullets.map((bullet) =>
-        typeof bullet === "string" ? bullet : { text: bullet.text, hidden: Boolean(bullet.hidden) },
-      );
-    }
+function resumeFromPlan(plan, template = loadTemplate()) {
+  const resume = buildBaseResume(plan.variant, template);
+
+  resume.title = plan.title;
+  resume.summary = plan.summary;
+  resume.skills = plan.skills.map(([label, items]) => [label, items.join(", ")]);
+
+  if (plan.india) {
+    resume.contactLines = [INDIA_CONTACT, ...(resume.contactLines || []).slice(1)];
   }
 
-  return copy;
+  return resume;
 }
 
 /**
- * Build the tailored PDF for a job.
- * Returns { path, fileName, title, pages, addedSkills, hiddenBullets }.
+ * Checks the AI's draft, fixes what can be fixed deterministically
+ * (skills line lengths, summary length with real achievement sentences),
+ * measures the layout and renders the PDF.
+ *
+ * Returns { ok, plan, problems, pdfPath, pages, dropped }.
+ * `problems` is feedback for another AI attempt when ok is false.
  */
-function buildTailoredResume(job, options = {}) {
-  const { html, resume: base } = loadTemplate();
-  const frontend = buildFrontendResume(base);
-  const tailored = tailorResume(job, { base, frontend });
+function finalizePlan(job, draft, options = {}) {
+  const template = loadTemplate();
+  const title = cleanTitle(draft.title, job);
+  const { summary, problems } = normalizeSummary(draft.summary, title, job);
+  const { rows, dropped, used } = normalizeSkills(draft.skills, job);
+  const { entries } = loadInventory();
 
-  const outDir = options.outDir || OUTPUT_DIR;
-  const jobDir = path.join(outDir, String(job.id || "job"));
-  fs.mkdirSync(jobDir, { recursive: true });
-
-  // Same file name for every job with this role; one folder per job.
-  const outPath = path.join(jobDir, tailored.fileName);
-
-  let pages = renderPdf(html, toTemplateResume(tailored.resume), outPath);
-  let hiddenBullets = 0;
-
-  while (pages > MAX_PAGES && hiddenBullets < 12 && hideOneBullet(tailored.resume)) {
-    hiddenBullets += 1;
-    pages = renderPdf(html, toTemplateResume(tailored.resume), outPath);
-  }
-
-  if (pages > MAX_PAGES) {
-    throw new Error(`Tailored resume is ${pages} pages (max ${MAX_PAGES})`);
-  }
-
-  return {
-    path: outPath,
-    fileName: tailored.fileName,
-    title: tailored.role.title,
-    variant: tailored.role.variant,
-    pages,
-    addedSkills: tailored.addedSkills,
-    hiddenBullets,
+  const plan = {
+    version: PLAN_VERSION,
+    variant: isPythonJob(job) ? "python" : "frontend",
+    india: isIndiaJob(job),
+    title,
+    summary,
+    skills: rows.map(([label, items]) => [label, items.map((item) => item.text)]),
+    fileName: fileNameForTitle(title),
   };
+
+  if (problems.length) {
+    return { ok: false, plan, problems, dropped };
+  }
+
+  // --- skills lines: fit each to its target number of lines ------------
+  const closed = new Set();
+  let measured = measureResume(template.html, resumeFromPlan(plan, template));
+
+  for (let round = 0; round < 30; round += 1) {
+    let changed = false;
+
+    plan.skills.forEach(([label, items], index) => {
+      const [min, max] = LINE_TARGETS[label];
+      const lines = measured.skills[label] || 0;
+
+      if (lines > max && items.length > 3) {
+        items.pop();
+        closed.add(label); // it was too long: stop growing it
+        changed = true;
+      } else if (lines < min && !closed.has(label)) {
+        // Too short: add more of his real skills from the same category.
+        const next = entries.find(
+          (entry) => entry.category === label && !used.has(entry.name),
+        );
+
+        if (next) {
+          used.add(next.name);
+          items.push(next.name);
+          changed = true;
+        } else {
+          closed.add(label);
+        }
+      }
+
+      plan.skills[index] = [label, items];
+    });
+
+    if (!changed) break;
+    measured = measureResume(template.html, resumeFromPlan(plan, template));
+  }
+
+  // --- summary: exactly 5 lines ----------------------------------------
+  const location = locationSentence(job);
+
+  for (let round = 0; round < 6 && measured.summary !== SUMMARY_LINES; round += 1) {
+    const sentences = splitSentences(plan.summary).filter((s) => s !== location);
+
+    if (measured.summary > SUMMARY_LINES && sentences.length > 2) {
+      sentences.splice(sentences.length - 1, 1); // drop the last achievement
+    } else if (measured.summary < SUMMARY_LINES) {
+      const extra = SUMMARY_POOL.find((item) => !item.key.test(plan.summary));
+      if (!extra) break;
+      sentences.push(extra.text);
+    } else {
+      break;
+    }
+
+    plan.summary = [...sentences, location].join(" ");
+    measured = measureResume(template.html, resumeFromPlan(plan, template));
+  }
+
+  const lineProblems = [];
+
+  if (measured.summary !== SUMMARY_LINES) {
+    lineProblems.push(
+      `The summary renders as ${measured.summary} lines; it must be exactly ${SUMMARY_LINES}. ` +
+        `Write it ${measured.summary > SUMMARY_LINES ? "shorter" : "longer"} (about ${
+          options.summaryChars || 540
+        } characters).`,
+    );
+  }
+
+  for (const [label] of plan.skills) {
+    const [min, max] = LINE_TARGETS[label];
+    const lines = measured.skills[label] || 0;
+
+    if (lines > max) {
+      lineProblems.push(`Skills line "${label}" is ${lines} lines; it must be at most ${max}.`);
+    }
+  }
+
+  if (lineProblems.length) {
+    return { ok: false, plan, problems: lineProblems, dropped, measured };
+  }
+
+  // --- render: exactly 2 pages ------------------------------------------
+  const pdfPath = planPdfPath(job, plan, options.outDir);
+  fs.mkdirSync(path.dirname(pdfPath), { recursive: true });
+
+  const pages = renderPdf(template.html, resumeFromPlan(plan, template), pdfPath);
+
+  if (pages !== PAGES) {
+    return {
+      ok: false,
+      plan,
+      problems: [`The resume is ${pages} pages; it must be exactly ${PAGES}. Keep the summary and skills lines to their exact lengths.`],
+      dropped,
+      measured,
+    };
+  }
+
+  return { ok: true, plan, problems: [], pdfPath, pages, dropped, measured };
 }
 
+function planPdfPath(job, plan, outDir = OUTPUT_DIR) {
+  return path.join(outDir, String(job.id || "job"), plan.fileName);
+}
+
+/** Render a stored plan (re-uses the PDF if it already exists). */
+function renderPlan(job, plan, options = {}) {
+  if (!plan || plan.version !== PLAN_VERSION) {
+    throw new Error("No tailored resume plan for this job");
+  }
+
+  const pdfPath = planPdfPath(job, plan, options.outDir);
+
+  if (!fs.existsSync(pdfPath)) {
+    fs.mkdirSync(path.dirname(pdfPath), { recursive: true });
+
+    const template = loadTemplate();
+    const pages = renderPdf(template.html, resumeFromPlan(plan, template), pdfPath);
+
+    if (pages !== PAGES) {
+      throw new Error(`Tailored resume rendered as ${pages} pages`);
+    }
+  }
+
+  return { path: pdfPath, fileName: plan.fileName, title: plan.title };
+}
+
+/** Text the AI gets about the line lengths (from the real layout). */
+const LENGTH_HINTS = {
+  SUMMARY_CHARS: "540",
+  FRONTEND_CHARS: "200",
+  ONE_LINE_CHARS: "95",
+  GENERAL_CHARS: "200",
+};
+
 module.exports = {
-  chooseRole,
-  fileNameForTitle,
-  skillAliases,
-  itemMatches,
-  tailorResume,
+  PLAN_VERSION,
+  SKILL_LABELS,
+  LENGTH_HINTS,
   loadTemplate,
-  buildFrontendResume,
-  buildTailoredResume,
+  loadInventory,
+  buildBaseResume,
+  isPythonJob,
+  isFullStackJob,
+  isIndiaJob,
+  locationSentence,
+  titleBlockers,
+  cleanTitle,
+  fileNameForTitle,
+  normalizeSummary,
+  normalizeSkills,
+  normalizeSkill,
+  measureResume,
+  finalizePlan,
+  renderPlan,
+  resumeFromPlan,
+  hasChrome,
   countPdfPages,
 };

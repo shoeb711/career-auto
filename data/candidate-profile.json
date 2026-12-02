@@ -57,7 +57,7 @@
         "Manama",
         "Kuwait City"
     ],
-    "employment_types": ["Full-time", "Permanent"],
+    "employment_types": ["Full-time", "Permanent", "Contract", "Part-time"],
     "minimum_experience_years": 4,
     "technologies": [
         "React",
