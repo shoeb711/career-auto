@@ -1,13 +1,63 @@
-const { sendEmail } = require("./send-gmail");
+const fs = require("fs");
+const path = require("path");
+
+const { sendEmail, previewEmail } = require("./send-gmail");
 const { getState, saveState } = require("./job-state");
 const { selectResume } = require("./resume-selection");
-const { isGccLocation } = require("./validate-jobs");
+const { isJobEligibleForOutreach } = require("./job-eligibility");
 const {
   normalizeEmail,
   getCooldownDays,
   buildLastSentByEmail,
   checkRecipientCooldown,
 } = require("./outreach-dedup");
+
+const PREVIEW_PATH = path.join(
+  path.resolve(__dirname, ".."),
+  "data",
+  "outreach-preview.txt",
+);
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+// DRY_RUN=true builds every email exactly as it would be sent (with the
+// resume attachment) and writes it to data/outreach-preview.txt, but sends
+// nothing and records nothing as sent.
+function isDryRun() {
+  return String(process.env.DRY_RUN || "").trim().toLowerCase() === "true";
+}
+
+// Maximum emails per rolling 24 hours (default 10).
+function getDailyLimit() {
+  const value = Number(process.env.MAX_EMAILS_PER_DAY);
+
+  return Number.isFinite(value) && value >= 0 ? Math.floor(value) : 10;
+}
+
+function countSentInLast24h(sent, now = Date.now()) {
+  return sent.filter((item) => {
+    const sentAt = new Date(item.sent_at).getTime();
+    return !Number.isNaN(sentAt) && now - sentAt < DAY_MS;
+  }).length;
+}
+
+function formatPreview(preview, job, index) {
+  return [
+    "=".repeat(72),
+    `EMAIL ${index}`,
+    `Job:        ${job.title} — ${job.company} (${job.location})`,
+    `Job URL:    ${job.job_url}`,
+    `To:         ${preview.to}`,
+    `Reply-To:   ${preview.replyTo || "(none)"}`,
+    `Subject:    ${preview.subject}`,
+    `Attachment: ${preview.attachmentFileName} (${Math.round(
+      preview.attachmentBytes / 1024,
+    )} KB)`,
+    "-".repeat(72),
+    preview.body.replace(/\r\n/g, "\n"),
+    "",
+  ].join("\n");
+}
 
 function createSendKey(draft) {
   return [
@@ -34,7 +84,7 @@ async function main() {
   try {
     const state = getState();
 
-    const outreach = state.outreach || [];
+    let outreach = state.outreach || [];
     const sent = state.sent || [];
     const jobs = state.jobs || [];
     const jobsById = new Map(jobs.map((job) => [job.id, job]));
@@ -44,8 +94,7 @@ async function main() {
         const job = jobsById.get(draft.job_id);
         return (
           draft.send_status === "approved" &&
-          job &&
-          isGccLocation(job.location, job.work_mode)
+          isJobEligibleForOutreach(job)
         );
       },
     );
@@ -63,6 +112,27 @@ async function main() {
 
     console.log("Already sent: " + sent.length);
 
+    const dryRun = isDryRun();
+    const dailyLimit = getDailyLimit();
+    const sentInLast24h = countSentInLast24h(sent);
+    let remainingToday = Math.max(0, dailyLimit - sentInLast24h);
+    const previews = [];
+
+    console.log(
+      "Mode: " +
+        (dryRun ? "DRY RUN (nothing will be sent)" : "LIVE (emails will be sent)"),
+    );
+
+    console.log(
+      "Daily limit: " +
+        dailyLimit +
+        " (sent in last 24h: " +
+        sentInLast24h +
+        ", remaining: " +
+        remainingToday +
+        ")",
+    );
+
     console.log(
       "Recipient cooldown: " +
         cooldownDays +
@@ -73,6 +143,14 @@ async function main() {
 
     if (approvedDrafts.length === 0) {
       console.log("\nNo approved outreach available for sending.");
+
+      if (dryRun) {
+        fs.writeFileSync(
+          PREVIEW_PATH,
+          "No approved outreach available in this run.\n",
+          "utf8",
+        );
+      }
 
       return;
     }
@@ -114,18 +192,48 @@ async function main() {
         continue;
       }
 
+      if (remainingToday <= 0) {
+        console.log(
+          "\nDaily limit of " +
+            dailyLimit +
+            " reached - remaining drafts wait for the next run.",
+        );
+
+        break;
+      }
+
       console.log(
         "\n[" +
           (index + 1) +
           "/" +
           approvedDrafts.length +
-          "] Sending to " +
+          "] " +
+          (dryRun ? "Previewing email to " : "Sending to ") +
           draft.recipient_email,
       );
 
       try {
         const job = jobsById.get(draft.job_id);
         const resume = selectResume(job.location, job.work_mode);
+
+        if (dryRun) {
+          const preview = previewEmail({
+            to: draft.recipient_email,
+            subject: draft.subject,
+            body: draft.body,
+            resumePath: resume.path,
+            resumeFileName: resume.fileName,
+          });
+
+          previews.push(formatPreview(preview, job, previews.length + 1));
+
+          // Treat as "sent" within this run only, so the preview shows the
+          // same cooldown/limit behaviour as a live run.
+          lastSentByEmail.set(normalizeEmail(draft.recipient_email), Date.now());
+          remainingToday -= 1;
+
+          continue;
+        }
 
         const result = await sendEmail({
           to: draft.recipient_email,
@@ -153,7 +261,7 @@ async function main() {
 
         sent.push(record);
 
-        const updatedOutreach = updateOutreachStatus(outreach, draft.id, {
+        outreach = updateOutreachStatus(outreach, draft.id, {
           send_status: "sent",
           sent_at: sentAt,
           gmail_message_id: result.id || null,
@@ -162,11 +270,13 @@ async function main() {
 
         saveState({
           ...state,
-          outreach: updatedOutreach,
+          outreach,
           sent,
         });
 
         sentKeys.add(sendKey);
+
+        remainingToday -= 1;
 
         lastSentByEmail.set(
           normalizeEmail(draft.recipient_email),
@@ -179,6 +289,21 @@ async function main() {
       } catch (error) {
         console.error("Send failed: " + error.message);
       }
+    }
+
+    if (dryRun) {
+      fs.writeFileSync(
+        PREVIEW_PATH,
+        previews.length
+          ? previews.join("\n")
+          : "No emails would be sent in this run (limits/cooldown).\n",
+        "utf8",
+      );
+
+      console.log("\nDry run: " + previews.length + " email(s) previewed.");
+      console.log("Preview saved to:\n" + PREVIEW_PATH);
+
+      return;
     }
 
     console.log("\nTotal sent records: " + sent.length);

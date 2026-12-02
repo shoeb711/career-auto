@@ -3,11 +3,16 @@ name: Career Ops Automation
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: build emails into a preview artifact, send nothing"
+        type: boolean
+        default: true
 
-  # GitHub schedules are best-effort (can be delayed/skipped under load).
-  # Avoid minute 0 — that is peak contention. Exact 2h timing is not guaranteed.
+  # Twice a day: 08:23 and 16:23 Dubai time (04:23 / 12:23 UTC).
+  # GitHub schedules are best-effort; avoid minute 0 (peak contention).
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "23 4,12 * * *"
 
 concurrency:
   group: career-ops
@@ -20,9 +25,18 @@ jobs:
   career-ops:
     runs-on: ubuntu-latest
 
+    # Hard stop so a stuck run can't eat the monthly Actions minutes.
+    timeout-minutes: 45
+
     env:
       HERMES_HOME: ${{ github.workspace }}/.hermes
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      # Manual runs: the dry_run checkbox (default on).
+      # Scheduled runs: repository variable CAREER_OPS_DRY_RUN, which defaults
+      # to "true" until you set it to "false" to start sending for real.
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.CAREER_OPS_DRY_RUN || 'true' }}
+      MAX_EMAILS_PER_DAY: ${{ vars.MAX_EMAILS_PER_DAY || '10' }}
+      OUTREACH_COOLDOWN_DAYS: ${{ vars.OUTREACH_COOLDOWN_DAYS || '365' }}
 
     steps:
       - name: Checkout repository
@@ -44,9 +58,32 @@ jobs:
       - name: Install Node dependencies
         run: npm ci
 
+      - name: Compute Hermes cache key
+        id: hermes-key
+        shell: bash
+        # Refresh the cached Hermes install once a month.
+        run: echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+
+      - name: Restore Hermes install from cache
+        id: hermes-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.HERMES_HOME }}/hermes-agent
+          key: hermes-${{ runner.os }}-${{ steps.hermes-key.outputs.month }}
+
       - name: Install Hermes Agent
         shell: bash
         run: |
+          # Skip the install when the cached copy works; reinstall otherwise.
+          HERMES_BIN="$HERMES_HOME/hermes-agent/.hermes/bin/hermes"
+
+          if [ -x "$HERMES_BIN" ] && "$HERMES_BIN" --version >/dev/null 2>&1; then
+            echo "Using cached Hermes install."
+            exit 0
+          fi
+
+          rm -rf "$HERMES_HOME/hermes-agent"
+
           curl -fsSL https://hermes-agent.nousresearch.com/install.sh \
             | bash -s -- \
               --branch main \
@@ -91,9 +128,22 @@ jobs:
         run: node src/setup-runtime.js
 
       - name: Run Career Ops
+        id: career-ops
         run: node src/run-all.js
 
+      - name: Upload email preview (dry run)
+        if: always() && env.DRY_RUN == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: outreach-preview
+          path: data/outreach-preview.txt
+          if-no-files-found: ignore
+          retention-days: 7
+
+      # Runs even if the pipeline failed part-way, so emails that were already
+      # sent are always recorded and never sent again.
       - name: Persist automation state
+        if: always() && steps.career-ops.outcome != 'skipped'
         shell: bash
         run: |
           git config user.name "career-ops-bot"

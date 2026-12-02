@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const { getGmailClient } = require("./gmail-client");
+const { getReplyToEmail } = require("./candidate-signature");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -18,14 +19,42 @@ function encodeBase64(value) {
   return Buffer.from(value).toString("base64");
 }
 
-function createRawEmail({ to, subject, body, resumeBuffer, resumeFileName }) {
+/**
+ * RFC 2047 encode a header value when it contains non-ASCII characters
+ * (e.g. an en dash in a job title), so it is not garbled in the inbox.
+ */
+function encodeHeader(value) {
+  const text = String(value ?? "").replace(/[\r\n]+/g, " ");
+
+  if (/^[\x20-\x7e]*$/.test(text)) {
+    return text;
+  }
+
+  return "=?UTF-8?B?" + Buffer.from(text, "utf8").toString("base64") + "?=";
+}
+
+function createMimeEmail({
+  to,
+  subject,
+  body,
+  resumeBuffer,
+  resumeFileName,
+  replyTo,
+}) {
   const boundary = "----CareerOpsBoundary" + Date.now();
 
-  const resumeBase64 = encodeBase64(resumeBuffer);
+  const resumeBase64 = encodeBase64(resumeBuffer).replace(/.{76}/g, "$&\r\n");
+
+  const headers = ["To: " + to];
+
+  // Replies go to the primary Gmail, even though we send from the secondary.
+  if (replyTo) {
+    headers.push("Reply-To: " + replyTo);
+  }
 
   const email = [
-    "To: " + to,
-    "Subject: " + subject,
+    ...headers,
+    "Subject: " + encodeHeader(subject),
     "MIME-Version: 1.0",
     'Content-Type: multipart/mixed; boundary="' + boundary + '"',
     "",
@@ -45,14 +74,14 @@ function createRawEmail({ to, subject, body, resumeBuffer, resumeFileName }) {
     "--" + boundary + "--",
   ].join("\r\n");
 
-  return encodeBase64Url(email);
+  return email;
 }
 
-async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
-  if (!to) {
-    throw new Error("Recipient email is required.");
-  }
+function createRawEmail(options) {
+  return encodeBase64Url(createMimeEmail(options));
+}
 
+function loadResume(resumePath, resumeFileName) {
   const attachmentPath = resumePath || DEFAULT_RESUME_PATH;
   const attachmentFileName = resumeFileName || path.basename(attachmentPath);
 
@@ -66,13 +95,57 @@ async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
     throw new Error("Resume file is empty.");
   }
 
-  const pdfHeader = resumeBuffer.subarray(0, 4).toString("ascii");
-
-  if (pdfHeader !== "%PDF") {
+  if (resumeBuffer.subarray(0, 4).toString("ascii") !== "%PDF") {
     throw new Error(
       "Resume file does not appear to be a valid PDF:\n" + attachmentPath,
     );
   }
+
+  return { resumeBuffer, attachmentFileName };
+}
+
+/**
+ * Build the exact email that would be sent, without sending it (dry run).
+ */
+function previewEmail({ to, subject, body, resumePath, resumeFileName }) {
+  if (!to) {
+    throw new Error("Recipient email is required.");
+  }
+
+  const { resumeBuffer, attachmentFileName } = loadResume(
+    resumePath,
+    resumeFileName,
+  );
+
+  const replyTo = getReplyToEmail();
+
+  return {
+    to,
+    replyTo,
+    subject,
+    body: String(body).replace(/\r?\n/g, "\r\n"),
+    attachmentFileName,
+    attachmentBytes: resumeBuffer.length,
+    mime: createMimeEmail({
+      to,
+      subject,
+      body: String(body).replace(/\r?\n/g, "\r\n"),
+      resumeBuffer,
+      resumeFileName: attachmentFileName,
+      replyTo,
+    }),
+  };
+}
+
+async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
+  if (!to) {
+    throw new Error("Recipient email is required.");
+  }
+
+  const { resumeBuffer, attachmentFileName } = loadResume(
+    resumePath,
+    resumeFileName,
+  );
 
   console.log("Attaching resume: " + attachmentFileName);
 
@@ -81,9 +154,10 @@ async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
   const raw = createRawEmail({
     to,
     subject,
-    body,
+    body: String(body).replace(/\r?\n/g, "\r\n"),
     resumeBuffer,
     resumeFileName: attachmentFileName,
+    replyTo: getReplyToEmail(),
   });
 
   const response = await gmail.users.messages.send({
@@ -98,4 +172,7 @@ async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
 
 module.exports = {
   sendEmail,
+  previewEmail,
+  createMimeEmail,
+  encodeHeader,
 };

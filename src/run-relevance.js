@@ -2,6 +2,7 @@ const fs = require("fs");
 const path = require("path");
 
 const { invokeHermes } = require("./hermes-runtime");
+const { updateJobs } = require("./job-state");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -154,6 +155,23 @@ async function main() {
     const results = await analyzeJobs(jobs, candidateProfile, instructions);
 
     fs.writeFileSync(OUTPUT_PATH, JSON.stringify(results, null, 2), "utf8");
+
+    // Persist relevance so contact discovery, outreach and sending only
+    // work on jobs marked "relevant".
+    const analysedAt = new Date().toISOString();
+
+    updateJobs(
+      results.map((job) => ({
+        id: job.id,
+        status: job.status,
+        relevance: job.relevance,
+        relevance_confidence: job.relevance_confidence,
+        matched_requirements: job.matched_requirements,
+        missing_requirements: job.missing_requirements,
+        relevance_reason: job.relevance_reason,
+        relevance_analysed_at: analysedAt,
+      })),
+    );
 
     const relevant = results.filter((job) => job.relevance === "relevant");
 

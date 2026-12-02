@@ -4,7 +4,7 @@ const path = require("path");
 
 const { extractJsonArray } = require("./parse-json");
 const { deduplicateJobs } = require("./job-identity");
-const { upsertJob } = require("./job-state");
+const { getState, updateJobs } = require("./job-state");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -192,13 +192,30 @@ function saveDiscoveredJobs(jobs) {
   );
 }
 
+/**
+ * Only jobs that are not already in job-state.json are passed downstream.
+ * Re-discovered jobs keep their existing status (validated, relevant, ...)
+ * instead of being reset to "discovered", and are not re-analysed.
+ */
+function splitNewJobs(jobs) {
+  const knownIds = new Set((getState().jobs || []).map((job) => job.id));
+
+  return {
+    newJobs: jobs.filter((job) => !knownIds.has(job.id)),
+    knownCount: jobs.filter((job) => knownIds.has(job.id)).length,
+  };
+}
+
 function saveJobsToState(jobs) {
-  for (const job of jobs) {
-    upsertJob({
+  const discoveredAt = new Date().toISOString();
+
+  updateJobs(
+    jobs.map((job) => ({
       ...job,
       status: "discovered",
-    });
-  }
+      discovered_at: discoveredAt,
+    })),
+  );
 }
 
 async function discoverJobsWithJsonFallback() {
@@ -258,7 +275,9 @@ async function main() {
 
     const parsedJobs = await discoverJobsWithJsonFallback();
 
-    const jobs = deduplicateJobs(parsedJobs);
+    const uniqueJobs = deduplicateJobs(parsedJobs);
+
+    const { newJobs: jobs, knownCount } = splitNewJobs(uniqueJobs);
 
     saveDiscoveredJobs(jobs);
 
@@ -269,11 +288,15 @@ async function main() {
     );
 
     console.log(
-      `Unique jobs: ${jobs.length}`,
+      `Unique jobs: ${uniqueJobs.length}`,
     );
 
     console.log(
-      `Jobs persisted to job-state.json: ${jobs.length}`,
+      `Already known (skipped): ${knownCount}`,
+    );
+
+    console.log(
+      `New jobs persisted to job-state.json: ${jobs.length}`,
     );
 
     console.log(

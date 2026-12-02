@@ -5,8 +5,8 @@ const { invokeHermes } = require("./hermes-runtime");
 
 const { addContactId, deduplicateContacts } = require("./contact-identity");
 
-const { getState, upsertContact } = require("./job-state");
-const { isGccLocation } = require("./validate-jobs");
+const { getState, upsertContact, updateJobs } = require("./job-state");
+const { isJobEligibleForOutreach } = require("./job-eligibility");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -93,12 +93,15 @@ async function main() {
     const instructions = readFile(PROMPT_PATH);
 
     const storedJobs = state.jobs || [];
-    const jobs = storedJobs.filter((job) =>
-      isGccLocation(job.location, job.work_mode),
-    );
+    // Only relevant GCC jobs, and only once per job. Previously every stored
+    // job was re-processed every run, which burned Actions minutes and
+    // created duplicate contacts.
+    const eligibleJobs = storedJobs.filter(isJobEligibleForOutreach);
+    const jobs = eligibleJobs.filter((job) => !job.contacts_discovered_at);
 
     console.log(`Stored jobs: ${storedJobs.length}`);
-    console.log(`GCC jobs for contact discovery: ${jobs.length}`);
+    console.log(`Relevant GCC jobs: ${eligibleJobs.length}`);
+    console.log(`Jobs needing contact discovery: ${jobs.length}`);
 
     if (jobs.length === 0) {
       console.log("No jobs available.");
@@ -141,6 +144,14 @@ async function main() {
         for (const contact of normalizedContacts) {
           upsertContact(contact);
         }
+
+        updateJobs([
+          {
+            id: job.id,
+            contacts_discovered_at: new Date().toISOString(),
+            contacts_found: normalizedContacts.length,
+          },
+        ]);
       } catch (error) {
         console.error(`Contact discovery failed for ${job.id}:`);
 

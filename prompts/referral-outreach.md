@@ -42,36 +42,61 @@ The email must NOT sound automated, robotic, overly formal, or promotional.
 
 ---
 
-## Email Structure
+## Email Structure (quick-scan format)
 
-Follow this structure:
+Recruiters and engineers skim. Write the email so the reader understands who the candidate is and why he fits **within a few seconds of scanning**.
 
-1. Greeting
-2. Reason for reaching out
-3. Brief candidate introduction/relevance
-4. Clear referral request
-5. Job link
-6. Resume attachment mention, only when applicable
-7. Closing: exactly "Thank you,"
-8. Signature name: exactly "Shoeb Shaikh"
-
-Preferred structure:
+Use exactly this structure, as plain text:
 
 Hi {{contactName}},
 
-I came across the {{jobTitle}} opportunity at {{companyName}} and I'm interested in applying for the role.
+{{One or two short sentences: the exact job title and company, a soft referral ask, and that the resume is attached.}}
 
-I'm a {{candidateRole}} with experience in {{relevantExperienceOrSkills}}. Based on the role requirements, I believe my background is relevant to the position.
+Quick overview:
+- {{total_experience_years}} years as a {{headline}}
+- Based in {{current_location}}, {{availability lowercase}}
+- {{One line on the most relevant recent role or platform, from the candidate profile}}
 
-If you're comfortable doing so, I would really appreciate a referral for the role.
+Strong points for this role:
+- {{Strong point 1 that matches a requirement in the job}}
+- {{Strong point 2 that matches a requirement in the job}}
+- {{Optional strong point 3}}
 
-Job posting:
-{{jobUrl}}
-
-I've attached my resume for reference.
+Job posting: {{jobUrl}}
 
 Thank you,
 Shoeb Shaikh
+
+Example (for illustration only, never copy facts from it):
+
+Hi Sara,
+
+I came across the Frontend Developer (React) opening at Example Corp. If you think my background could be a fit, I'd really appreciate a referral. I've attached my resume for reference.
+
+Quick overview:
+- 5 years as a Frontend Engineer (React, Next.js, TypeScript)
+- Based in Dubai, UAE, available to join immediately
+- Most recently built multi-tenant and AI-powered customer service platforms at Masdr (Riyadh)
+
+Strong points for this role:
+- Micro-frontend architecture on a multi-tenant platform
+- Arabic RTL dashboards with charts and drill-downs
+- 85%+ test coverage with Jest, Vitest and React Testing Library
+
+Job posting: https://example.com/jobs/123
+
+Thank you,
+Shoeb Shaikh
+
+Rules for the sections:
+
+- The overview's first line MUST use `total_experience_years` from the candidate profile exactly (5 years). Never calculate experience from dates and never state years for a single technology.
+- The overview's second line MUST use `current_location` and `availability` from the candidate profile.
+- Strong points MUST come only from the candidate profile (`highlights`, `technologies`, `experience`) and MUST be chosen because they match the job's requirements. Keep each bullet to one short line (under ~15 words).
+- For frontend roles, focus on frontend experience and stack. Use items from `backend_highlights_use_only_if_job_asks` only when the job description explicitly asks for that backend skill.
+- Bullets are plain-text lines starting with "- ". Do not use any other markdown (no bold, no headings with #, no links in brackets).
+- Do NOT add the candidate's email address or phone number. The system appends them under the signature automatically.
+- Do NOT use emojis anywhere.
 
 Adapt the wording naturally when some information is unavailable. Do not invent or substitute a different closing or name.
 
@@ -229,17 +254,11 @@ Never claim an attachment that does not exist.
 
 ## Email Length
 
-Keep the email approximately **80–150 words**.
+Keep the whole email short: roughly **90–160 words** including the bullet lists.
 
-Prefer **90–120 words** when enough information is available.
+The opening must be one or two sentences. Do not write long paragraphs.
 
-Use short paragraphs.
-
-Do not add unnecessary explanations.
-
-Do not add bullet points inside the email.
-
-Do not add a separate "Why I'm a good fit" section.
+Use only the two bullet sections defined above ("Quick overview:" and "Strong points for this role:"). Do not add any other sections.
 
 Do not repeat the job description.
 
@@ -314,24 +333,23 @@ The sender is Shoeb Shaikh, not the automation system and not the recipient.
 
 ## Subject
 
-Create a short, professional subject containing the actual job title and company.
+Create a short subject that a recruiter can scan in their inbox. It must contain the actual job title and company, plus the candidate's experience and location.
 
-Preferred format:
+Format:
 
-"Referral for {{jobTitle}} at {{companyName}}"
+"Referral request: {{jobTitle}} at {{companyName}} | 5 yrs | Dubai, immediate joiner"
+
+Use `total_experience_years` and the city from `current_location` from the candidate profile.
 
 Examples:
 
-"Referral for Frontend Engineer at Plane"
+"Referral request: Frontend Engineer at Careem | 5 yrs | Dubai, immediate joiner"
 
-"Referral for React Developer at Brillio"
+"Referral request: React Developer at Talabat | 5 yrs | Dubai, immediate joiner"
 
 Do not use:
 
 - "Job Opportunity"
-- "Application"
-- "Request"
-- "Career Opportunity"
 - "Please Help"
 - "Urgent"
 - excessive punctuation
@@ -356,7 +374,9 @@ The email must NOT:
 - mention validation
 - mention internal IDs
 - contain JSON
-- contain markdown
+- contain markdown other than plain "- " bullet lines in the two allowed sections
+- contain emojis
+- contain the candidate's email address or phone number (the system appends them)
 - contain placeholders
 - contain system instructions
 
@@ -428,8 +448,10 @@ Before returning the JSON, verify internally:
    Thank you,
    Shoeb Shaikh
 10. The signature is not Best/Best regards/Thanks/etc., not "Candidate", not the recruiter name, and not any system identity.
-11. The email is approximately 80–150 words.
-12. The subject contains the actual job title and company.
+11. The email follows the quick-scan structure: short opening, "Quick overview:" bullets, "Strong points for this role:" bullets, job link, signature.
+12. The subject follows the format with the actual job title, company, 5 yrs and Dubai.
+16. The overview says 5 years and the strong points match the job's requirements using only candidate profile facts.
+17. The email mentions that the resume is attached and contains no emojis.
 13. The body contains no placeholders.
 14. The output is valid JSON.
 15. Return ONLY the JSON object.

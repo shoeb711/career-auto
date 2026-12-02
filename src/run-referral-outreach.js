@@ -14,7 +14,12 @@ const OUTPUT_PATH = path.join(JOB_AGENT_DIR, "data", "outreach-drafts.json");
 const RAW_DIR = path.join(JOB_AGENT_DIR, "data", "raw");
 
 const { getState, upsertOutreach } = require("./job-state");
-const { isGccLocation } = require("./validate-jobs");
+const { isJobEligibleForOutreach } = require("./job-eligibility");
+const { buildSignatureBlock } = require("./candidate-signature");
+
+// Trailing lines that look like contact details (email / phone), e.g. when
+// the model adds its own contact line under the name.
+const CONTACT_LINE_PATTERN = /@|\+?\d[\d\s()-]{7,}\d/;
 
 function readFile(filePath) {
   return fs.readFileSync(filePath, "utf8");
@@ -103,6 +108,12 @@ ${JSON.stringify(contact, null, 2)}
 
 ---
 
+## Resume Attachment
+
+A resume PDF WILL be attached to this email by the sending system.
+
+---
+
 Generate the referral outreach email.
 
 Return ONLY the JSON object requested by the instructions.
@@ -125,8 +136,9 @@ const CLOSING_LINE_PATTERN =
  * Ensures every email ends with:
  *   Thank you,
  *   Shoeb Shaikh
+ *   <primary email> | <UAE number>
  */
-function ensureCandidateSignature(body, candidateName) {
+function ensureCandidateSignature(body, candidateName, profile) {
   if (!body || typeof body !== "string") {
     return body;
   }
@@ -142,6 +154,18 @@ function ensureCandidateSignature(body, candidateName) {
   // Remove trailing blank lines and any closing + name / placeholder signature.
   while (lines.length > 0 && lines[lines.length - 1].trim() === "") {
     lines.pop();
+  }
+
+  // Remove contact-detail lines the model may have added after the name.
+  while (
+    lines.length > 0 &&
+    CONTACT_LINE_PATTERN.test(lines[lines.length - 1].trim())
+  ) {
+    lines.pop();
+
+    while (lines.length > 0 && lines[lines.length - 1].trim() === "") {
+      lines.pop();
+    }
   }
 
   if (lines.length > 0) {
@@ -179,7 +203,7 @@ function ensureCandidateSignature(body, candidateName) {
 
   const core = lines.join("\n").trimEnd();
 
-  return `${core}\n\nThank you,\n${name}`;
+  return `${core}\n\n${buildSignatureBlock(profile)}`;
 }
 
 async function main() {
@@ -187,9 +211,7 @@ async function main() {
     const state = getState();
 
     const storedJobs = state.jobs || [];
-    const jobs = storedJobs.filter((job) =>
-      isGccLocation(job.location, job.work_mode),
-    );
+    const jobs = storedJobs.filter(isJobEligibleForOutreach);
 
     const contacts = state.contacts || [];
 
@@ -203,7 +225,7 @@ async function main() {
     );
 
     console.log(`Stored jobs: ${storedJobs.length}`);
-    console.log(`GCC jobs available: ${jobs.length}`);
+    console.log(`Relevant GCC jobs available: ${jobs.length}`);
 
     console.log(`Validated contacts available: ${validatedContacts.length}`);
 
@@ -288,7 +310,11 @@ async function main() {
           const bodyWithSignature =
             draft.status === "blocked_no_verified_email"
               ? draft.body
-              : ensureCandidateSignature(draft.body, candidateName);
+              : ensureCandidateSignature(
+                  draft.body,
+                  candidateName,
+                  candidateProfile,
+                );
 
           const outreach = {
             ...draft,
@@ -335,4 +361,10 @@ async function main() {
   }
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = {
+  ensureCandidateSignature,
+};

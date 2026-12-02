@@ -9,7 +9,9 @@ const STEPS = [
   ["Job Relevance", "run-relevance.js"],
   ["Contact Discovery", "run-contact-discovery.js"],
   ["Contact Validation", "run-contact-validation.js"],
-  ["Resume Tailoring", "run-resume-tailoring.js"],
+  // Resume Tailoring is disabled: it ran an AI call for every discovered job,
+  // but its output was never used (the email always attaches the fixed PDF).
+  // ["Resume Tailoring", "run-resume-tailoring.js"],
   ["Referral Outreach Generation", "run-referral-outreach.js"],
   ["Outreach Validation", "validate-outreach.js"],
   ["Gmail Outreach", "run-gmail-outreach.js"],
