@@ -3,6 +3,10 @@ const path = require("path");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
+// Steps marked optional: if they fail, the run continues (e.g. the AI web
+// search failing must not stop job alerts, resumes and emails).
+const OPTIONAL_STEPS = new Set(["Job Discovery"]);
+
 const STEPS = [
   ["Job Discovery", "run-hermes.js"],
   // Reads job-alert emails forwarded to the secondary Gmail. Never fails.
@@ -64,7 +68,15 @@ async function main() {
   console.log("========================================\n");
 
   for (const [name, script] of STEPS) {
-    await runStep(name, script);
+    try {
+      await runStep(name, script);
+    } catch (error) {
+      if (!OPTIONAL_STEPS.has(name)) {
+        throw error;
+      }
+
+      console.warn(`\n${error.message} - continuing with the other steps.\n`);
+    }
   }
 
   console.log("\n========================================");
