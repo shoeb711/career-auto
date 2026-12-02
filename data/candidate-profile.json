@@ -1,5 +1,24 @@
 {
     "name": "Shoeb Shaikh",
+    "headline": "Frontend Engineer (React, Next.js, TypeScript)",
+    "total_experience_years": 5,
+    "current_location": "Dubai, UAE",
+    "availability": "Available to join immediately",
+    "contact": {
+        "email": "shaikhshoeb711@gmail.com",
+        "phone": "+971 58 142 0380"
+    },
+    "highlights": [
+        "Built frontends at Masdr (Masdr Data Solutions, a GOSI subsidiary, Riyadh) for a multi-tenant platform using micro-frontends and for an AI-powered customer service platform",
+        "Built the CX Performance Dashboard UI at Masdr: charts, drill-down to individual calls, an insights sidebar and Arabic RTL support",
+        "Reached 85%+ test coverage across a codebase (Jest, Vitest, React Testing Library), with code reviews, ESLint and SonarQube quality gates",
+        "Guided two junior developers at Vervali Systems (Neuberg Diagnostics project), including reviewing their code",
+        "Measured and improved front-end performance with Lighthouse and Web Vitals",
+        "Built a Web3 NFT marketplace (Pixel Park) with Web3.js and wallet integrations"
+    ],
+    "backend_highlights_use_only_if_job_asks": [
+        "ASP.NET Core (.NET C#) backend work and Azure production support on Masdr's Endak Virtual Visit platform (Microsoft Teams integration)"
+    ],
     "target_roles": [
         "Frontend Engineer",
         "Frontend Developer",
@@ -38,7 +57,7 @@
         "Manama",
         "Kuwait City"
     ],
-    "employment_types": ["Full-time", "Permanent"],
+    "employment_types": ["Full-time", "Permanent", "Contract", "Part-time"],
     "minimum_experience_years": 4,
     "technologies": [
         "React",
@@ -94,7 +113,8 @@
         {
             "company": "Masdr ( via Staunch Consultancy )",
             "role": "Product UI Engineer",
-            "from": "Dec 2024 - present"
+            "from": "2024-12",
+            "to": "2026-07"
         },
         {
             "company": "Vervali Systems",

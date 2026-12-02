@@ -30,6 +30,14 @@ const REJECTED_PATH =
     "rejected-outreach.json"
   );
 
+const {
+  buildSignatureBlock,
+  getContactLine,
+} = require("./candidate-signature");
+
+// Any emoji / pictograph. Outreach emails must not contain emojis.
+const EMOJI_REGEX = /\p{Extended_Pictographic}/u;
+
 const EMAIL_REGEX =
   /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -65,15 +73,17 @@ function hasValidSignature(body, candidateName) {
   }
 
   const normalized = body.replace(/\r\n/g, "\n").trimEnd();
-  const expected = `Thank you,\n${candidateName}`;
 
-  if (!normalized.endsWith(expected)) {
+  // Must end with: Thank you, / name / primary email | UAE number
+  if (!normalized.endsWith(buildSignatureBlock())) {
     return false;
   }
 
+  const contactLine = getContactLine();
   const lines = normalized.split("\n");
-  const nameLine = (lines[lines.length - 1] || "").trim();
-  const closingLine = (lines[lines.length - 2] || "").trim();
+  const offset = contactLine ? 1 : 0;
+  const nameLine = (lines[lines.length - 1 - offset] || "").trim();
+  const closingLine = (lines[lines.length - 2 - offset] || "").trim();
 
   if (closingLine.toLowerCase() !== "thank you,") {
     return false;
@@ -172,6 +182,24 @@ function validateDraft(draft, candidateName) {
     return {
       valid: false,
       reason: "INVALID_SIGNATURE",
+    };
+  }
+
+  if (
+    EMOJI_REGEX.test(draft.subject) ||
+    EMOJI_REGEX.test(draft.body)
+  ) {
+    return {
+      valid: false,
+      reason: "CONTAINS_EMOJI",
+    };
+  }
+
+  // The resume is always attached, so the email must say so.
+  if (!/attached/i.test(draft.body)) {
+    return {
+      valid: false,
+      reason: "RESUME_ATTACHMENT_NOT_MENTIONED",
     };
   }
 

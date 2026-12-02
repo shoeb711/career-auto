@@ -5,11 +5,15 @@ const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
 const STEPS = [
   ["Job Discovery", "run-hermes.js"],
+  // Reads job-alert emails forwarded to the secondary Gmail. Never fails.
+  ["Job Alerts", "run-alert-discovery.js"],
   ["Job Validation", "run-validation.js"],
   ["Job Relevance", "run-relevance.js"],
+  // Fit check + tailored resume per relevant job (before contacts, so
+  // blocked jobs don't use contact searches). Never fails.
+  ["Resume Tailoring", "run-resume-tailoring.js"],
   ["Contact Discovery", "run-contact-discovery.js"],
   ["Contact Validation", "run-contact-validation.js"],
-  ["Resume Tailoring", "run-resume-tailoring.js"],
   ["Referral Outreach Generation", "run-referral-outreach.js"],
   ["Outreach Validation", "validate-outreach.js"],
   ["Gmail Outreach", "run-gmail-outreach.js"],

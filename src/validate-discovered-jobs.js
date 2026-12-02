@@ -2,10 +2,14 @@ const fs = require("fs");
 const path = require("path");
 
 const { validateJob } = require("./validate-jobs");
+const { updateJobs } = require("./job-state");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
 const INPUT_PATH = path.join(JOB_AGENT_DIR, "data", "discovered-jobs.json");
+
+// New jobs found in job-alert emails (written by run-alert-discovery.js).
+const ALERT_INPUT_PATH = path.join(JOB_AGENT_DIR, "data", "alert-jobs.json");
 
 const VALIDATED_PATH = path.join(JOB_AGENT_DIR, "data", "validated-jobs.json");
 
@@ -20,7 +24,20 @@ function loadJobs() {
     throw new Error("discovered-jobs.json must contain an array");
   }
 
-  return jobs;
+  let alertJobs = [];
+
+  if (fs.existsSync(ALERT_INPUT_PATH)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(ALERT_INPUT_PATH, "utf8"));
+      alertJobs = Array.isArray(parsed) ? parsed : [];
+    } catch (error) {
+      console.warn(`Ignoring unreadable alert-jobs.json: ${error.message}`);
+    }
+  }
+
+  const ids = new Set(jobs.map((job) => job.id));
+
+  return [...jobs, ...alertJobs.filter((job) => !ids.has(job.id))];
 }
 
 function getWindow() {
@@ -87,6 +104,24 @@ function main() {
       validateJobs(jobs);
 
     saveResults(validatedJobs, rejectedJobs);
+
+    // Persist the outcome so later steps can rely on job status.
+    const validatedAt = new Date().toISOString();
+
+    updateJobs([
+      ...validatedJobs.map((job) => ({
+        id: job.id,
+        status: "validated",
+        rejection_reason: null,
+        validated_at: validatedAt,
+      })),
+      ...rejectedJobs.map((job) => ({
+        id: job.id,
+        status: "rejected",
+        rejection_reason: job.rejection_reason,
+        validated_at: validatedAt,
+      })),
+    ]);
 
     console.log(`Validation window:`);
 

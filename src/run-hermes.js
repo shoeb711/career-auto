@@ -4,7 +4,8 @@ const path = require("path");
 
 const { extractJsonArray } = require("./parse-json");
 const { deduplicateJobs } = require("./job-identity");
-const { upsertJob } = require("./job-state");
+const { getState, updateJobs } = require("./job-state");
+const { createJobHistory } = require("./job-history");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -192,13 +193,43 @@ function saveDiscoveredJobs(jobs) {
   );
 }
 
-function saveJobsToState(jobs) {
+/**
+ * Only jobs that are not already in job-state.json are passed downstream.
+ * Re-discovered jobs keep their existing status (validated, relevant, ...)
+ * instead of being reset to "discovered", and are not re-analysed.
+ */
+function splitNewJobs(jobs) {
+  // New jobs, plus jobs seen before that nobody was emailed about yet
+  // (they get validated and checked again). Emailed jobs are skipped.
+  const history = createJobHistory(getState());
+  const newJobs = [];
+  let knownCount = 0;
+
   for (const job of jobs) {
-    upsertJob({
+    const decision = history.decide(job);
+
+    if (decision.action === "skip") {
+      knownCount += 1;
+    } else if (decision.action === "recheck") {
+      newJobs.push({ ...job, id: decision.existing.id, rechecked: true });
+    } else {
+      newJobs.push(job);
+    }
+  }
+
+  return { newJobs, knownCount };
+}
+
+function saveJobsToState(jobs) {
+  const discoveredAt = new Date().toISOString();
+
+  updateJobs(
+    jobs.map((job) => ({
       ...job,
       status: "discovered",
-    });
-  }
+      discovered_at: discoveredAt,
+    })),
+  );
 }
 
 async function discoverJobsWithJsonFallback() {
@@ -258,7 +289,9 @@ async function main() {
 
     const parsedJobs = await discoverJobsWithJsonFallback();
 
-    const jobs = deduplicateJobs(parsedJobs);
+    const uniqueJobs = deduplicateJobs(parsedJobs);
+
+    const { newJobs: jobs, knownCount } = splitNewJobs(uniqueJobs);
 
     saveDiscoveredJobs(jobs);
 
@@ -269,11 +302,15 @@ async function main() {
     );
 
     console.log(
-      `Unique jobs: ${jobs.length}`,
+      `Unique jobs: ${uniqueJobs.length}`,
     );
 
     console.log(
-      `Jobs persisted to job-state.json: ${jobs.length}`,
+      `Skipped (already emailed or already in progress): ${knownCount}`,
+    );
+
+    console.log(
+      `New jobs persisted to job-state.json: ${jobs.length}`,
     );
 
     console.log(

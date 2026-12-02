@@ -6,11 +6,14 @@ const JOB_AGENT_DIR = path.resolve(
   ".."
 );
 
-const STATE_PATH = path.join(
-  JOB_AGENT_DIR,
-  "data",
-  "job-state.json"
-);
+// CAREER_OPS_STATE_PATH lets tests/dry runs point at a copy of the state.
+const STATE_PATH =
+  process.env.CAREER_OPS_STATE_PATH ||
+  path.join(
+    JOB_AGENT_DIR,
+    "data",
+    "job-state.json"
+  );
 
 function loadState() {
   if (!fs.existsSync(STATE_PATH)) {
@@ -99,6 +102,23 @@ function upsertOutreach(outreach) {
   return state;
 }
 
+/**
+ * Merge field updates into existing jobs in one read/write.
+ * `updates` is an array of objects that each include the job `id`.
+ * Jobs that are not in the state yet are added.
+ */
+function updateJobs(updates) {
+  const state = loadState();
+
+  for (const update of updates) {
+    upsertById(state.jobs, update);
+  }
+
+  saveState(state);
+
+  return state;
+}
+
 function getState() {
   return loadState();
 }
@@ -109,5 +129,6 @@ module.exports = {
   upsertJob,
   upsertContact,
   upsertOutreach,
+  updateJobs,
   getState,
 };

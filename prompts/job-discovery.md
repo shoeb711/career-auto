@@ -42,10 +42,12 @@ A downstream deterministic validator and relevance agent will handle those tasks
 
 * Full-time
 * Permanent
+* Contract
+* Part-time
 
 ### Candidate Experience
 
-Approximately 4+ years of frontend experience.
+5 years of frontend experience.
 
 Do NOT automatically reject a role because it asks for more than 4 years of experience.
 
@@ -305,10 +307,7 @@ Do not intentionally discover roles that are clearly:
 * intern positions
 * apprenticeships
 * temporary roles
-* contract-only roles
-* contractor-only roles
 * freelance roles
-* part-time roles
 
 Do not intentionally include jobs that explicitly require relocation to a location incompatible with the candidate's preferences.
 
@@ -376,18 +375,18 @@ Do not invent a location.
 
 # Employment Type
 
-Prefer:
+Include:
 
 * Full-time
 * Permanent
+* Contract
+* Part-time
 
 Do not intentionally discover:
 
 * Internship
 * Apprenticeship
-* Contract
 * Freelance
-* Part-time
 * Temporary
 
 If employment type is not explicitly stated:

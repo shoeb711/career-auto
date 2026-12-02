@@ -5,8 +5,31 @@ const { invokeHermes } = require("./hermes-runtime");
 
 const { addContactId, deduplicateContacts } = require("./contact-identity");
 
-const { getState, upsertContact } = require("./job-state");
-const { isGccLocation } = require("./validate-jobs");
+const { getState, upsertContact, updateJobs } = require("./job-state");
+const { isJobEligibleForOutreach } = require("./job-eligibility");
+const { emailedJobIds } = require("./job-history");
+
+// A relevant job that nobody has been emailed about yet gets another contact
+// search after RETRY_HOURS, up to MAX_ATTEMPTS searches in total.
+const RETRY_HOURS = 48;
+const MAX_ATTEMPTS = 3;
+
+function needsContactDiscovery(job, contacts, now) {
+  if (!job.contacts_discovered_at) {
+    return true;
+  }
+
+  const attempts = job.contact_discovery_attempts || 1;
+  const hoursSince = (now - new Date(job.contacts_discovered_at).getTime()) / 36e5;
+  const hasEmailContact = contacts.some(
+    (contact) =>
+      contact.job_id === job.id &&
+      contact.status === "validated" &&
+      String(contact.email || "").trim(),
+  );
+
+  return !hasEmailContact && attempts < MAX_ATTEMPTS && hoursSince >= RETRY_HOURS;
+}
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -93,12 +116,21 @@ async function main() {
     const instructions = readFile(PROMPT_PATH);
 
     const storedJobs = state.jobs || [];
-    const jobs = storedJobs.filter((job) =>
-      isGccLocation(job.location, job.work_mode),
+    // Only relevant GCC jobs, and only once per job. Previously every stored
+    // job was re-processed every run, which burned Actions minutes and
+    // created duplicate contacts.
+    const eligibleJobs = storedJobs.filter(isJobEligibleForOutreach);
+    const emailed = emailedJobIds(state);
+    const now = Date.now();
+    const jobs = eligibleJobs.filter(
+      (job) =>
+        !emailed.has(job.id) &&
+        needsContactDiscovery(job, state.contacts || [], now),
     );
 
     console.log(`Stored jobs: ${storedJobs.length}`);
-    console.log(`GCC jobs for contact discovery: ${jobs.length}`);
+    console.log(`Relevant GCC jobs: ${eligibleJobs.length}`);
+    console.log(`Jobs needing contact discovery: ${jobs.length}`);
 
     if (jobs.length === 0) {
       console.log("No jobs available.");
@@ -141,6 +173,15 @@ async function main() {
         for (const contact of normalizedContacts) {
           upsertContact(contact);
         }
+
+        updateJobs([
+          {
+            id: job.id,
+            contacts_discovered_at: new Date().toISOString(),
+            contacts_found: normalizedContacts.length,
+            contact_discovery_attempts: (job.contact_discovery_attempts || 0) + 1,
+          },
+        ]);
       } catch (error) {
         console.error(`Contact discovery failed for ${job.id}:`);
 
