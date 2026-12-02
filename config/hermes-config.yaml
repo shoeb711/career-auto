@@ -4,17 +4,19 @@ database:
 runtime:
   nofile_soft_limit: 4096
 
-# Primary: Groq (free tier, fast). Key comes from GROQ_API_KEY.
+# Primary: OpenRouter free models. (Groq's free tier rejects requests over
+# ~8k tokens, and the agent's job-search prompt is larger than that.)
 model:
-  default: openai/gpt-oss-120b
-  provider: custom
-  base_url: https://api.groq.com/openai/v1
-  key_env: GROQ_API_KEY
+  default: openrouter/free
+  provider: openrouter
+  base_url: https://openrouter.ai/api/v1
 
-# Used when Groq rate-limits (429 after retries), errors or is unreachable.
+# Used when OpenRouter rate-limits (e.g. its free daily cap) or errors.
 fallback_providers:
-  - provider: openrouter
-    model: openrouter/free
+  - provider: custom
+    model: openai/gpt-oss-120b
+    base_url: https://api.groq.com/openai/v1
+    key_env: GROQ_API_KEY
 
 kanban:
   review_dispatch: true

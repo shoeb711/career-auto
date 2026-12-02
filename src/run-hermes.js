@@ -282,6 +282,10 @@ async function discoverJobsWithJsonFallback() {
 }
 
 async function main() {
+  // Start with an empty list so a failed search never leaves a stale file
+  // for the validation step.
+  saveDiscoveredJobs([]);
+
   try {
     console.log(
       "Starting Hermes job discovery...\n",
