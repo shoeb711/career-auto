@@ -1,0 +1,39 @@
+{
+  "_note": "Frontend version of the resume. Taken word for word from Shoeb_Shaikh_resume.pdf (Frontend Engineer). Everything not listed here comes from resume-template.html.",
+  "title": "Frontend Engineer",
+  "summary": "Frontend Engineer with 5 years of experience building production web applications using React.js, Next.js, TypeScript and modern frontend technologies across healthcare, customer-experience analytics, SaaS and Web3 domains. Strong in frontend architecture, complex forms, data-heavy dashboards, Arabic/English (i18n, RTL) localization and component testing with Vitest, Jest and React Testing Library (85%+ coverage). Comfortable working across the API boundary, from REST and GraphQL integration to tracing and fixing backend performance issues.",
+  "skills": [
+    ["Frontend", "React.js, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, Styled Components, CSS Modules, React Bootstrap, Headless UI, ApexCharts, React Table, Storybook"],
+    ["State Management", "Redux Toolkit, Redux-Thunk, Context API, TanStack Query, React Router, Zustand"],
+    ["Forms & APIs", "React Hook Form, Zod, Formik, Yup, REST APIs, GraphQL, Apollo Client, Web3.js, JWT, Postman"],
+    ["Testing", "Vitest, Jest, React Testing Library"],
+    ["DevOps & Tools", "Git (GitHub, GitLab), Docker (basic), Jenkins, SonarQube, Azure Pipelines, CI/CD, Vite, Webpack, Module Federation"],
+    ["General", "Responsive Design, Accessibility (WCAG), RTL/LTR, Arabic & English Multilingual Support, Performance Optimization, Agile methodologies"],
+    ["Backend (familiar)", "Node.js, Express.js, .NET (C#), Python (Django REST Framework)"]
+  ],
+  "replaceBullets": [
+    {
+      "project": "Performance Dashboard",
+      "startsWith": "Built **React and ApexCharts** dashboards",
+      "text": "Built **React and ApexCharts** dashboards on **AI-powered call analysis,** surfacing **sentiment** alongside customer satisfaction, service efficiency, response quality, ratings, call and queue duration, abandonment, resolution rate and compliance score."
+    }
+  ],
+  "replaceProjects": [
+    {
+      "company": "Vervali Systems",
+      "remove": "Operations CRUD Application",
+      "add": {
+        "name": "Farm Management System",
+        "subtitle": "Farm Operations Management System",
+        "tech": "React.js, Tailwind CSS, Headless UI, React Table, Formik, Yup, ApexCharts, Node.js, Express.js",
+        "bullets": [
+          "Delivered the frontend and contributed to the **Node.js/Express** REST APIs for a time-critical project, taking it from development to delivery in 2–3 weeks.",
+          "Built complex dynamic forms with **Formik**, **Yup** and FieldArray, and the matching CRUD endpoints for clients, orders, plant models, pricing and seeding requests.",
+          "Implemented sortable, searchable and paginated data tables with **React Table**, and **7 operational reports** (seeding, harvesting, packaging, logistics, production, revenue) with CSV export.",
+          "Built a reusable **Tailwind + Headless UI** kit (dialogs, comboboxes, pagination, loaders) used across 15 pages.",
+          "Integrated token-based auth, protected routes and **role-based dashboards** for Admin, Super Admin and Operator users."
+        ]
+      }
+    }
+  ]
+}

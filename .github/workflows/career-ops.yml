@@ -36,6 +36,9 @@ jobs:
       # to "true" until you set it to "false" to start sending for real.
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || vars.CAREER_OPS_DRY_RUN || 'true' }}
       MAX_EMAILS_PER_DAY: ${{ vars.MAX_EMAILS_PER_DAY || '10' }}
+      # Per-job tailored resume PDF (set the variable to "false" to always
+      # attach the standard resume). Uses the runner's Google Chrome.
+      TAILOR_RESUME: ${{ vars.TAILOR_RESUME || 'true' }}
       OUTREACH_COOLDOWN_DAYS: ${{ vars.OUTREACH_COOLDOWN_DAYS || '365' }}
 
     steps:
@@ -136,7 +139,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: outreach-preview
-          path: data/outreach-preview.txt
+          # The email preview plus the tailored resume PDFs it would attach.
+          path: |
+            data/outreach-preview.txt
+            data/tailored-resumes/
           if-no-files-found: ignore
           retention-days: 7
 

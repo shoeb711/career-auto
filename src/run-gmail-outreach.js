@@ -41,7 +41,45 @@ function countSentInLast24h(sent, now = Date.now()) {
   }).length;
 }
 
-function formatPreview(preview, job, index) {
+// Tailored resume per job (built once per job per run). Falls back to the
+// standard PDF if tailoring is switched off or fails for any reason.
+const resumeCache = new Map();
+
+function resumeForJob(job) {
+  if (resumeCache.has(job.id)) {
+    return resumeCache.get(job.id);
+  }
+
+  const standard = selectResume(job.location, job.work_mode);
+  let result = { ...standard, note: "standard resume" };
+
+  if (String(process.env.TAILOR_RESUME || "true").trim().toLowerCase() !== "false") {
+    try {
+      const { buildTailoredResume } = require("./resume-tailor");
+      const tailored = buildTailoredResume(job);
+
+      result = {
+        path: tailored.path,
+        fileName: tailored.fileName,
+        note:
+          `tailored: ${tailored.title}, ${tailored.pages} pages` +
+          (tailored.addedSkills.length ? `, added skills: ${tailored.addedSkills.join(", ")}` : "") +
+          (tailored.hiddenBullets ? `, ${tailored.hiddenBullets} bullet(s) hidden to fit 2 pages` : ""),
+      };
+    } catch (error) {
+      console.warn(
+        `Resume tailoring failed for ${job.title} (${error.message}) - attaching the standard resume.`,
+      );
+    }
+  }
+
+  console.log(`Resume: ${result.fileName} (${result.note})`);
+  resumeCache.set(job.id, result);
+
+  return result;
+}
+
+function formatPreview(preview, job, index, resumeNote) {
   return [
     "=".repeat(72),
     `EMAIL ${index}`,
@@ -53,6 +91,7 @@ function formatPreview(preview, job, index) {
     `Attachment: ${preview.attachmentFileName} (${Math.round(
       preview.attachmentBytes / 1024,
     )} KB)`,
+    `Resume:     ${resumeNote || "standard resume"}`,
     "-".repeat(72),
     preview.body.replace(/\r\n/g, "\n"),
     "",
@@ -214,7 +253,7 @@ async function main() {
 
       try {
         const job = jobsById.get(draft.job_id);
-        const resume = selectResume(job.location, job.work_mode);
+        const resume = resumeForJob(job);
 
         if (dryRun) {
           const preview = previewEmail({
@@ -225,7 +264,9 @@ async function main() {
             resumeFileName: resume.fileName,
           });
 
-          previews.push(formatPreview(preview, job, previews.length + 1));
+          previews.push(
+            formatPreview(preview, job, previews.length + 1, resume.note),
+          );
 
           // Treat as "sent" within this run only, so the preview shows the
           // same cooldown/limit behaviour as a live run.

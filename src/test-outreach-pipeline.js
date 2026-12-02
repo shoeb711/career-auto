@@ -120,6 +120,8 @@ const env = {
   DRY_RUN: "true",
   MAX_EMAILS_PER_DAY: "10",
   OUTREACH_COOLDOWN_DAYS: "365",
+  // This test checks the standard-resume path; tailoring has its own test.
+  TAILOR_RESUME: "false",
 };
 
 execFileSync(process.execPath, [path.join(__dirname, "validate-outreach.js")], {
