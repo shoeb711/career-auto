@@ -33,11 +33,13 @@ Use the JD's own role title, cleaned up: no company name, no location, no refere
 
 ## 3. Professional summary (exactly 5 lines, about {{SUMMARY_CHARS}} characters)
 
-- Line 1 starts exactly with: "[title] with 5 years of experience" and continues with the JD's core stack, in the JD's own wording (only skills he has).
-- Then the 2-3 most relevant real achievements for THIS JD, chosen ONLY from the "Achievements" list below. Do not change their facts or numbers.
+- Sentence 1 starts exactly with: "[title] with 5 years of experience" and continues with the JD's core stack, in the JD's own wording (only skills he has).
+- Sentence 2 is the STRONGEST REAL PROOF for the JD's main requirement, taken from his experience bullets. Example: for an AI-focused frontend role, lead with the AI-powered customer-experience analytics dashboards he built the frontend for.
+- Then 1-2 more relevant achievements, also from his experience bullets.
 - End with the location sentence given in "Location sentence" below, word for word.
+- EVERY claim in the summary must also appear in his experience bullets below. Never copy domain, industry, product or company claims from the job description into the summary (e.g. if the JD is about fintech, don't say he has fintech experience unless a bullet says so).
 - Always say "5 years". Never "around", "4+", "5+", "over 5" or any other number of years.
-- No first person ("I"), no buzzword filler, no claims beyond the facts below.
+- No first person ("I"), no buzzword filler.
 - For frontend roles keep it frontend-focused; mention backend work only if the JD asks for it.
 
 ---
@@ -60,24 +62,13 @@ Rules:
 - In each line, put the JD's exact keywords FIRST, spelled the way the JD spells them (e.g. "ReactJS" if the JD says ReactJS), then the rest of his relevant skills.
 - ONLY use skills from the "Skills inventory" below (an alias of an inventory item is fine). Never add a skill he does not have, even if the JD asks for it.
 - Keep honest qualifiers exactly: "Docker (basic)", "Angular (maintenance)", "Python (Django REST Framework, early career)", "FastAPI (contributed at Masdr)".
-- Put each skill in its own category line; don't repeat a skill in two lines.
+- Each skill belongs to ONE fixed category line, exactly as grouped in the "Skills inventory" (Frontend, State Management, Forms & APIs, Testing, DevOps & Tools, General, Backend). Reorder skills within a line, but never move a skill to another line. Don't repeat a skill.
 
 ---
 
-## Achievements (the only facts the summary may use)
+## Facts the summary may use
 
-- Cut an appointment-registration API's response time from 7–10 seconds to under 1 second (PHP/MySQL booking engine at Masdr)
-- Built the frontend of AI-powered CX analytics dashboards (React and ApexCharts) and contributed FastAPI endpoints, API contracts and fixes; did NOT build the AI models
-- Healthcare platforms: Neuberg Diagnostics (led the frontend, guided two developers) and an appointment booking system (Next.js, Microsoft Teams meetings)
-- Payments with Paytm and Razorpay
-- Arabic/English RTL interfaces (i18next)
-- Micro-frontends with Vite Module Federation; built screens on a shared Storybook library (did NOT build the library)
-- 85%+ test coverage (Jest, Vitest, React Testing Library)
-- Azure production support across 11 client environments
-- ASP.NET Core (C#) APIs: Report API and Calling Bot for Endak Virtual Visit (Microsoft Teams)
-- Web3 NFT marketplace (Pixel Park, Web3.js) and an NFT/wearables admin portal (GraphQL, Apollo)
-- Uses AI coding tools daily (Claude, Codex, GitHub Copilot); built the Hermes AI agent side project
-- Early career: Django REST Framework APIs (Python)
+Only facts that appear in "His experience" below (the bullets). Nothing from the job description, nothing invented, numbers unchanged. He built the frontend of the AI-powered dashboards; he did NOT build the AI models. He built screens on a shared Storybook library; he did NOT build the library.
 
 ---
 

@@ -66,7 +66,11 @@ function experienceText(job) {
       (e) =>
         `${e.role} | ${e.company} | ${e.dates}\n` +
         (e.projects || [])
-          .map((p) => `  Project: ${p.name} (${p.subtitle}) - ${p.tech}`)
+          .map(
+            (p) =>
+              `  Project: ${p.name} (${p.subtitle}) - ${p.tech}\n` +
+              p.bullets.map((b) => `    - ${String(b).replace(/\*\*/g, "")}`).join("\n"),
+          )
           .join("\n"),
     )
     .join("\n");

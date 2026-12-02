@@ -35,7 +35,7 @@ const FRONTEND_PATH = path.join(JOB_AGENT_DIR, "assets", "resume-frontend.json")
 const INVENTORY_PATH = path.join(JOB_AGENT_DIR, "assets", "skills-inventory.json");
 const OUTPUT_DIR = path.join(JOB_AGENT_DIR, "data", "tailored-resumes");
 
-const PLAN_VERSION = 2;
+const PLAN_VERSION = 3;
 const PAGES = 2;
 const SUMMARY_LINES = 5;
 
@@ -62,17 +62,58 @@ const LINE_TARGETS = {
 
 const INDIA_CONTACT = ["Mumbai, India", "+91 9022577562", "shaikhshoeb711@gmail.com"];
 
-// Achievement sentences used to adjust the summary length (facts from
-// Shoeb's own list; numbers unchanged).
+// Achievement sentences used to adjust the summary length. Each one is
+// used only if its fact also appears in the experience bullets (`proof`).
 const SUMMARY_POOL = [
-  { key: /7[–-]10 seconds/, text: "Cut an API's response time from 7–10 seconds to under 1 second." },
-  { key: /85%/, text: "Reached 85%+ test coverage with Jest, Vitest and React Testing Library." },
-  { key: /RTL/, text: "Delivered Arabic/English RTL interfaces with i18next." },
-  { key: /Module Federation|micro-frontend/i, text: "Built micro-frontends with Vite Module Federation." },
-  { key: /11 client/, text: "Supported Azure production releases across 11 client environments." },
-  { key: /Paytm|Razorpay/, text: "Integrated Paytm and Razorpay payments on a healthcare platform." },
-  { key: /AI coding tools|Copilot/i, text: "Uses AI coding tools (Claude, Codex, GitHub Copilot) daily." },
+  { key: /AI-powered/i, proof: /AI-powered/i, text: "Built the frontend of AI-powered customer-experience analytics dashboards." },
+  { key: /7[–-]10 seconds/, proof: /7[–-]10 seconds/, text: "Cut an API's response time from 7–10 seconds to under 1 second." },
+  { key: /RTL/, proof: /RTL/, text: "Delivered Arabic/English RTL interfaces." },
+  { key: /Module Federation|micro-frontend/i, proof: /Module Federation/i, text: "Built micro-frontends with Vite Module Federation." },
+  { key: /11 client/, proof: /11 client/, text: "Supported Azure production releases across 11 client environments." },
+  { key: /Paytm|Razorpay/, proof: /Paytm|Razorpay/, text: "Integrated Paytm and Razorpay payments on a healthcare platform." },
 ];
+
+function bulletText(resume) {
+  return resume.experience
+    .flatMap((e) => (e.projects || []).flatMap((p) => [p.name, p.subtitle, p.tech, ...p.bullets]))
+    .join(" \n ")
+    .replace(/\*\*/g, "");
+}
+
+const STOP_CAPS = new Set(["Based", "Built", "Delivered", "Cut", "Supported", "Integrated", "Led", "With", "The", "And", "In", "On", "For", "Of", "To", "Experienced"]);
+
+/**
+ * Words in the summary that look like product / domain claims (capitalised
+ * words, names with dots, digits or #) and that come from the job
+ * description but appear nowhere in the experience or skills.
+ */
+function unsupportedClaims(summary, job, resume, title) {
+  const evidence = [
+    bulletText(resume),
+    resume.skills.map(([, v]) => v).join(" "),
+    title,
+    "Dubai Mumbai UAE India",
+  ].join(" ").toLowerCase();
+  const jd = [job.title, job.company, job.description, ...(job.skills || [])].join(" ").toLowerCase();
+
+  const tokens = String(summary).match(/[A-Za-z][A-Za-z0-9.+#/-]*[A-Za-z0-9+#]/g) || [];
+
+  return [
+    ...new Set(
+      tokens.filter((token) => {
+        const looksLikeName = /^[A-Z]/.test(token) || /[.#\d]/.test(token);
+        const lower = token.toLowerCase();
+
+        return (
+          looksLikeName &&
+          !STOP_CAPS.has(token) &&
+          jd.includes(lower) &&
+          !evidence.includes(lower.replace(/\.$/, ""))
+        );
+      }),
+    ),
+  ];
+}
 
 // Only these numbers may appear in a summary (from the achievements list).
 const ALLOWED_NUMBERS = new Set(["5", "7", "10", "1", "85", "11", "2"]);
@@ -353,11 +394,11 @@ function normalizeSkills(rawSkills, job) {
   const fullStack = isFullStackJob(job);
   const rows = [];
 
+  // Every skill goes on its own category's line (from the inventory),
+  // whatever line the AI put it on; the AI's order is kept within a line.
+  const byCategory = new Map(SKILL_LABELS.map((label) => [label, []]));
+
   for (const label of SKILL_LABELS) {
-    if (label === "Backend" && !fullStack) continue;
-
-    const items = [];
-
     for (const item of splitItems((rawSkills || {})[label])) {
       const entry = lookup.get(normalizeSkill(item));
 
@@ -367,14 +408,22 @@ function normalizeSkills(rawSkills, job) {
       }
 
       if (used.has(entry.name)) continue;
+
+      if (entry.category === "Backend" && !fullStack) {
+        continue; // no Backend line for frontend roles
+      }
+
       used.add(entry.name);
 
       // Qualified skills are always printed exactly (honest qualifiers);
       // others keep the JD's spelling.
-      items.push({ text: entry.qualified ? entry.name : item, entry });
+      byCategory.get(entry.category).push({ text: entry.qualified ? entry.name : item, entry });
     }
+  }
 
-    rows.push([label, items]);
+  for (const label of SKILL_LABELS) {
+    if (label === "Backend" && !fullStack) continue;
+    rows.push([label, byCategory.get(label)]);
   }
 
   return { rows, dropped, used };
@@ -557,6 +606,15 @@ function finalizePlan(job, draft, options = {}) {
     fileName: fileNameForTitle(title),
   };
 
+  // Rule: every claim in the summary must also be in the experience bullets.
+  const claims = unsupportedClaims(summary, job, resumeFromPlan(plan, template), title);
+
+  if (claims.length) {
+    problems.push(
+      `The summary copies claims from the job description that are not in the experience bullets: ${claims.join(", ")}. Use only facts from the experience bullets.`,
+    );
+  }
+
   if (problems.length) {
     return { ok: false, plan, problems, dropped };
   }
@@ -607,7 +665,10 @@ function finalizePlan(job, draft, options = {}) {
     if (measured.summary > SUMMARY_LINES && sentences.length > 2) {
       sentences.splice(sentences.length - 1, 1); // drop the last achievement
     } else if (measured.summary < SUMMARY_LINES) {
-      const extra = SUMMARY_POOL.find((item) => !item.key.test(plan.summary));
+      const bullets = bulletText(resumeFromPlan(plan, template));
+      const extra = SUMMARY_POOL.find(
+        (item) => item.proof.test(bullets) && !item.key.test(plan.summary),
+      );
       if (!extra) break;
       sentences.push(extra.text);
     } else {
@@ -712,6 +773,8 @@ module.exports = {
   normalizeSummary,
   normalizeSkills,
   normalizeSkill,
+  unsupportedClaims,
+  bulletText,
   measureResume,
   finalizePlan,
   renderPlan,
