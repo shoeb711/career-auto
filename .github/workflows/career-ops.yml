@@ -32,6 +32,7 @@ jobs:
       HERMES_HOME: ${{ github.workspace }}/.hermes
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       # Gmail via App Password (IMAP + SMTP). When this secret is set it is
       # used instead of the Google API login.
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -110,6 +111,7 @@ jobs:
           cat > "$HERMES_HOME/.env" <<EOF
           OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
           GROQ_API_KEY=${GROQ_API_KEY}
+          GEMINI_API_KEY=${GEMINI_API_KEY}
           EOF
 
           echo "Hermes configuration installed."
