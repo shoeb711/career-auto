@@ -68,6 +68,42 @@ assert.ok(flat.includes("Angular (maintenance)"), "honest qualifier applied");
 assert.ok(!flat.includes("Vue") && !flat.includes("Kubernetes"), "skills he doesn't have are dropped");
 assert.ok(!skills.rows.some(([label]) => label === "Backend"), "no Backend line for frontend roles");
 
+// Rule: a skill always stays on its own category line.
+const moved = tailor.normalizeSkills(
+  { Frontend: "React.js, Jest, Docker, SSE", Testing: "TypeScript" },
+  { title: "Frontend Engineer", description: "React" },
+);
+const lineOf = (name) => moved.rows.find(([, items]) => items.some((i) => i.text === name))?.[0];
+assert.strictEqual(lineOf("Jest"), "Testing");
+assert.strictEqual(lineOf("Docker (basic)"), "DevOps & Tools");
+assert.strictEqual(lineOf("TypeScript"), "Frontend");
+assert.strictEqual(lineOf("SSE"), "Forms & APIs", "new skill SSE/WebSockets is on the APIs line");
+
+// New skills he has: Azure OpenAI, SSE/WebSockets, Vercel AI SDK.
+const added = tailor.normalizeSkills(
+  { General: "Azure OpenAI", Frontend: "Vercel AI SDK", "Forms & APIs": "WebSockets" },
+  { title: "Frontend Engineer", description: "x" },
+);
+assert.deepStrictEqual(added.dropped, []);
+
+// Rule: no domain/product claims copied from the JD into the summary.
+{
+  const base = tailor.buildBaseResume("frontend");
+  const job = { title: "Frontend Engineer", company: "PayCo", description: "Build our FinTech trading platform with React" };
+  const claims = tailor.unsupportedClaims(
+    "Frontend Engineer with 5 years of experience building FinTech trading platforms with React. Based in Dubai, available immediately.",
+    job, base, "Frontend Engineer",
+  );
+  assert.deepStrictEqual(claims, ["FinTech"]);
+  assert.deepStrictEqual(
+    tailor.unsupportedClaims(
+      "Frontend Engineer with 5 years of experience in React. Built the frontend of AI-powered customer-experience analytics dashboards. Based in Dubai, available immediately.",
+      job, base, "Frontend Engineer",
+    ),
+    [],
+  );
+}
+
 // ------------------------------------------------------------ rendering ---
 
 const frontendDraft = {
@@ -76,7 +112,7 @@ const frontendDraft = {
   summary:
     "Senior React.js Developer with 5 years of experience building production web applications with ReactJS, Next.js, TypeScript and Redux Toolkit. " +
     "Built micro-frontends with Vite Module Federation and screens on a shared Storybook component library. " +
-    "Delivered Arabic/English RTL interfaces and reached 85%+ test coverage with Jest, Vitest and React Testing Library. " +
+    "Built the frontend of AI-powered customer-experience analytics dashboards and delivered Arabic/English RTL interfaces. " +
     "Cut an API's response time from 7–10 seconds to under 1 second. Based in Dubai.",
   skills: {
     Frontend: "ReactJS, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vue, Styled Components, Storybook, Micro Frontends, Module Federation",

@@ -1,110 +1,566 @@
 {
   "_note": "Every skill Shoeb actually has, by resume skills line. Tailored resumes may only list these. Items with a qualifier in brackets are always printed exactly as written here (honest qualifiers). Aliases let the resume use the job description's own spelling.",
   "Frontend": [
-    { "name": "React.js", "aliases": ["React", "ReactJS", "React JS"] },
-    { "name": "Next.js", "aliases": ["NextJS", "Next JS"] },
-    { "name": "TypeScript", "aliases": ["TS"] },
-    { "name": "JavaScript (ES6+)", "aliases": ["JavaScript", "JS", "ES6", "ES6+", "ECMAScript"] },
-    { "name": "HTML5", "aliases": ["HTML"] },
-    { "name": "CSS3", "aliases": ["CSS"] },
-    { "name": "SASS", "aliases": ["SCSS", "Sass"] },
-    { "name": "Tailwind CSS", "aliases": ["Tailwind", "TailwindCSS"] },
-    { "name": "Styled Components", "aliases": ["styled-components", "CSS-in-JS"] },
-    { "name": "CSS Modules" },
-    { "name": "React Bootstrap", "aliases": ["Bootstrap"] },
-    { "name": "Headless UI" },
-    { "name": "Storybook" },
-    { "name": "ApexCharts", "aliases": ["Charts", "Data Visualization"] },
-    { "name": "React Table", "aliases": ["TanStack Table"] },
-    { "name": "Micro Frontends", "aliases": ["Micro-frontends", "Microfrontends", "Micro Frontend", "MFE"] },
-    { "name": "Module Federation", "aliases": ["Webpack Module Federation", "Vite Module Federation"] },
-    { "name": "Responsive Design", "aliases": ["Responsive UI", "Mobile-first", "Responsive Web Design"] },
-    { "name": "Cross-browser Compatibility", "aliases": ["Cross-browser", "Cross-browser Testing", "Browser Compatibility"] },
-    { "name": "Polyfills" },
-    { "name": "Figma (design handoff)", "aliases": ["Figma", "Figma to code", "Design Handoff"] },
-    { "name": "Web3.js", "aliases": ["Web3", "web3-react"] },
-    { "name": "Angular (maintenance)", "aliases": ["Angular"] }
+    {
+      "name": "React.js",
+      "aliases": [
+        "React",
+        "ReactJS",
+        "React JS"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "aliases": [
+        "NextJS",
+        "Next JS"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "aliases": [
+        "TS"
+      ]
+    },
+    {
+      "name": "JavaScript (ES6+)",
+      "aliases": [
+        "JavaScript",
+        "JS",
+        "ES6",
+        "ES6+",
+        "ECMAScript"
+      ]
+    },
+    {
+      "name": "HTML5",
+      "aliases": [
+        "HTML"
+      ]
+    },
+    {
+      "name": "CSS3",
+      "aliases": [
+        "CSS"
+      ]
+    },
+    {
+      "name": "SASS",
+      "aliases": [
+        "SCSS",
+        "Sass"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "aliases": [
+        "Tailwind",
+        "TailwindCSS"
+      ]
+    },
+    {
+      "name": "Styled Components",
+      "aliases": [
+        "styled-components",
+        "CSS-in-JS"
+      ]
+    },
+    {
+      "name": "CSS Modules"
+    },
+    {
+      "name": "React Bootstrap",
+      "aliases": [
+        "Bootstrap"
+      ]
+    },
+    {
+      "name": "Headless UI"
+    },
+    {
+      "name": "Storybook"
+    },
+    {
+      "name": "ApexCharts",
+      "aliases": [
+        "Charts",
+        "Data Visualization"
+      ]
+    },
+    {
+      "name": "React Table",
+      "aliases": [
+        "TanStack Table"
+      ]
+    },
+    {
+      "name": "Micro Frontends",
+      "aliases": [
+        "Micro-frontends",
+        "Microfrontends",
+        "Micro Frontend",
+        "MFE"
+      ]
+    },
+    {
+      "name": "Module Federation",
+      "aliases": [
+        "Webpack Module Federation",
+        "Vite Module Federation"
+      ]
+    },
+    {
+      "name": "Responsive Design",
+      "aliases": [
+        "Responsive UI",
+        "Mobile-first",
+        "Responsive Web Design"
+      ]
+    },
+    {
+      "name": "Cross-browser Compatibility",
+      "aliases": [
+        "Cross-browser",
+        "Cross-browser Testing",
+        "Browser Compatibility"
+      ]
+    },
+    {
+      "name": "Polyfills"
+    },
+    {
+      "name": "Figma (design handoff)",
+      "aliases": [
+        "Figma",
+        "Figma to code",
+        "Design Handoff"
+      ]
+    },
+    {
+      "name": "Web3.js",
+      "aliases": [
+        "Web3",
+        "web3-react"
+      ]
+    },
+    {
+      "name": "Angular (maintenance)",
+      "aliases": [
+        "Angular"
+      ]
+    },
+    {
+      "name": "Vercel AI SDK",
+      "aliases": [
+        "AI SDK"
+      ]
+    }
   ],
   "State Management": [
-    { "name": "Redux Toolkit", "aliases": ["RTK"] },
-    { "name": "Redux" },
-    { "name": "Redux-Thunk", "aliases": ["Redux Thunk"] },
-    { "name": "Zustand" },
-    { "name": "TanStack Query", "aliases": ["React Query"] },
-    { "name": "Context API", "aliases": ["React Context"] },
-    { "name": "React Router" },
-    { "name": "TanStack Router" },
-    { "name": "React Hooks", "aliases": ["Hooks", "Custom Hooks"] }
+    {
+      "name": "Redux Toolkit",
+      "aliases": [
+        "RTK"
+      ]
+    },
+    {
+      "name": "Redux"
+    },
+    {
+      "name": "Redux-Thunk",
+      "aliases": [
+        "Redux Thunk"
+      ]
+    },
+    {
+      "name": "Zustand"
+    },
+    {
+      "name": "TanStack Query",
+      "aliases": [
+        "React Query"
+      ]
+    },
+    {
+      "name": "Context API",
+      "aliases": [
+        "React Context"
+      ]
+    },
+    {
+      "name": "React Router"
+    },
+    {
+      "name": "TanStack Router"
+    },
+    {
+      "name": "React Hooks",
+      "aliases": [
+        "Hooks",
+        "Custom Hooks"
+      ]
+    }
   ],
   "Forms & APIs": [
-    { "name": "React Hook Form" },
-    { "name": "Zod" },
-    { "name": "Formik" },
-    { "name": "Yup" },
-    { "name": "REST APIs", "aliases": ["RESTful APIs", "REST", "RESTful", "REST API", "API Integration"] },
-    { "name": "GraphQL" },
-    { "name": "Apollo Client", "aliases": ["Apollo"] },
-    { "name": "Axios" },
-    { "name": "JWT Auth", "aliases": ["JWT", "Token-based Authentication", "Authentication"] },
-    { "name": "Swagger", "aliases": ["OpenAPI"] },
-    { "name": "Postman" },
-    { "name": "Payment Gateways (Paytm, Razorpay)", "aliases": ["Payment Gateways", "Payments", "Payment Integration", "Paytm", "Razorpay"] },
-    { "name": "Microsoft Teams Integration", "aliases": ["Microsoft Teams", "MS Teams"] }
+    {
+      "name": "React Hook Form"
+    },
+    {
+      "name": "Zod"
+    },
+    {
+      "name": "Formik"
+    },
+    {
+      "name": "Yup"
+    },
+    {
+      "name": "REST APIs",
+      "aliases": [
+        "RESTful APIs",
+        "REST",
+        "RESTful",
+        "REST API",
+        "API Integration"
+      ]
+    },
+    {
+      "name": "GraphQL"
+    },
+    {
+      "name": "Apollo Client",
+      "aliases": [
+        "Apollo"
+      ]
+    },
+    {
+      "name": "Axios"
+    },
+    {
+      "name": "JWT Auth",
+      "aliases": [
+        "JWT",
+        "Token-based Authentication",
+        "Authentication"
+      ]
+    },
+    {
+      "name": "Swagger",
+      "aliases": [
+        "OpenAPI"
+      ]
+    },
+    {
+      "name": "Postman"
+    },
+    {
+      "name": "Payment Gateways (Paytm, Razorpay)",
+      "aliases": [
+        "Payment Gateways",
+        "Payments",
+        "Payment Integration",
+        "Paytm",
+        "Razorpay"
+      ]
+    },
+    {
+      "name": "Microsoft Teams Integration",
+      "aliases": [
+        "Microsoft Teams",
+        "MS Teams"
+      ]
+    },
+    {
+      "name": "SSE/WebSockets",
+      "aliases": [
+        "SSE",
+        "WebSockets",
+        "WebSocket",
+        "Server-Sent Events",
+        "Server Sent Events",
+        "Real-time APIs"
+      ]
+    }
   ],
   "Testing": [
-    { "name": "Jest" },
-    { "name": "Vitest" },
-    { "name": "React Testing Library", "aliases": ["RTL", "Testing Library"] },
-    { "name": "Unit Testing", "aliases": ["Unit Tests"] },
-    { "name": "Component Testing" },
-    { "name": "85%+ Test Coverage", "aliases": ["Test Coverage", "Code Coverage"] },
-    { "name": "Debugging & Troubleshooting", "aliases": ["Debugging", "Troubleshooting"] }
+    {
+      "name": "Jest"
+    },
+    {
+      "name": "Vitest"
+    },
+    {
+      "name": "React Testing Library",
+      "aliases": [
+        "RTL",
+        "Testing Library"
+      ]
+    },
+    {
+      "name": "Unit Testing",
+      "aliases": [
+        "Unit Tests"
+      ]
+    },
+    {
+      "name": "Component Testing"
+    },
+    {
+      "name": "85%+ Test Coverage",
+      "aliases": [
+        "Test Coverage",
+        "Code Coverage"
+      ]
+    },
+    {
+      "name": "Debugging & Troubleshooting",
+      "aliases": [
+        "Debugging",
+        "Troubleshooting"
+      ]
+    }
   ],
   "DevOps & Tools": [
-    { "name": "Git" },
-    { "name": "GitHub" },
-    { "name": "GitLab" },
-    { "name": "CI/CD", "aliases": ["CI CD", "Continuous Integration"] },
-    { "name": "Jenkins" },
-    { "name": "Azure", "aliases": ["Microsoft Azure"] },
-    { "name": "Azure Pipelines", "aliases": ["Azure DevOps"] },
-    { "name": "Docker (basic)", "aliases": ["Docker"] },
-    { "name": "SonarQube" },
-    { "name": "ESLint", "aliases": ["Linting"] },
-    { "name": "Vite" },
-    { "name": "Webpack" },
-    { "name": "Jira" },
-    { "name": "npm" }
+    {
+      "name": "Git"
+    },
+    {
+      "name": "GitHub"
+    },
+    {
+      "name": "GitLab"
+    },
+    {
+      "name": "CI/CD",
+      "aliases": [
+        "CI CD",
+        "Continuous Integration"
+      ]
+    },
+    {
+      "name": "Jenkins"
+    },
+    {
+      "name": "Azure",
+      "aliases": [
+        "Microsoft Azure"
+      ]
+    },
+    {
+      "name": "Azure Pipelines",
+      "aliases": [
+        "Azure DevOps"
+      ]
+    },
+    {
+      "name": "Docker (basic)",
+      "aliases": [
+        "Docker"
+      ]
+    },
+    {
+      "name": "SonarQube"
+    },
+    {
+      "name": "ESLint",
+      "aliases": [
+        "Linting"
+      ]
+    },
+    {
+      "name": "Vite"
+    },
+    {
+      "name": "Webpack"
+    },
+    {
+      "name": "Jira"
+    },
+    {
+      "name": "npm"
+    }
   ],
   "General": [
-    { "name": "Performance Optimization", "aliases": ["Web Performance", "Performance Tuning"] },
-    { "name": "Code Splitting", "aliases": ["Lazy Loading"] },
-    { "name": "Lighthouse" },
-    { "name": "Core Web Vitals", "aliases": ["Web Vitals"] },
-    { "name": "Accessibility (WCAG)", "aliases": ["Accessibility", "WCAG", "a11y"] },
-    { "name": "RTL/LTR", "aliases": ["RTL", "Right-to-left"] },
-    { "name": "Arabic & English Localization (i18n)", "aliases": ["i18n", "Internationalization", "Localization", "Localisation", "Multilingual", "Arabic"] },
-    { "name": "i18next" },
-    { "name": "Agile/Scrum", "aliases": ["Agile", "Scrum", "Agile methodologies"] },
-    { "name": "Code Reviews", "aliases": ["Code Review"] },
-    { "name": "Mentoring", "aliases": ["Mentorship"] },
-    { "name": "Production Support (11 client environments)", "aliases": ["Production Support"] },
-    { "name": "Incident Troubleshooting" },
-    { "name": "OOP", "aliases": ["Object-Oriented Programming"] },
-    { "name": "Google Analytics" },
-    { "name": "Web Security (pen-test fixes)", "aliases": ["Web Security", "Security", "OWASP"] },
-    { "name": "AI Coding Tools (Claude, Codex, GitHub Copilot)", "aliases": ["AI Coding Tools", "GitHub Copilot", "Copilot", "AI-assisted Development", "Claude", "Codex"] },
-    { "name": "LLM APIs (Gemini)", "aliases": ["LLM APIs", "LLM", "Gemini", "Generative AI"] },
-    { "name": "AI Agents (Hermes)", "aliases": ["AI Agents"] }
+    {
+      "name": "Performance Optimization",
+      "aliases": [
+        "Web Performance",
+        "Performance Tuning"
+      ]
+    },
+    {
+      "name": "Code Splitting",
+      "aliases": [
+        "Lazy Loading"
+      ]
+    },
+    {
+      "name": "Lighthouse"
+    },
+    {
+      "name": "Core Web Vitals",
+      "aliases": [
+        "Web Vitals"
+      ]
+    },
+    {
+      "name": "Accessibility (WCAG)",
+      "aliases": [
+        "Accessibility",
+        "WCAG",
+        "a11y"
+      ]
+    },
+    {
+      "name": "RTL/LTR",
+      "aliases": [
+        "RTL",
+        "Right-to-left"
+      ]
+    },
+    {
+      "name": "Arabic & English Localization (i18n)",
+      "aliases": [
+        "i18n",
+        "Internationalization",
+        "Localization",
+        "Localisation",
+        "Multilingual",
+        "Arabic"
+      ]
+    },
+    {
+      "name": "i18next"
+    },
+    {
+      "name": "Agile/Scrum",
+      "aliases": [
+        "Agile",
+        "Scrum",
+        "Agile methodologies"
+      ]
+    },
+    {
+      "name": "Code Reviews",
+      "aliases": [
+        "Code Review"
+      ]
+    },
+    {
+      "name": "Mentoring",
+      "aliases": [
+        "Mentorship"
+      ]
+    },
+    {
+      "name": "Production Support (11 client environments)",
+      "aliases": [
+        "Production Support"
+      ]
+    },
+    {
+      "name": "Incident Troubleshooting"
+    },
+    {
+      "name": "OOP",
+      "aliases": [
+        "Object-Oriented Programming"
+      ]
+    },
+    {
+      "name": "Google Analytics"
+    },
+    {
+      "name": "Web Security (pen-test fixes)",
+      "aliases": [
+        "Web Security",
+        "Security",
+        "OWASP"
+      ]
+    },
+    {
+      "name": "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+      "aliases": [
+        "AI Coding Tools",
+        "GitHub Copilot",
+        "Copilot",
+        "AI-assisted Development",
+        "Claude",
+        "Codex"
+      ]
+    },
+    {
+      "name": "LLM APIs (Gemini)",
+      "aliases": [
+        "LLM APIs",
+        "LLM",
+        "Gemini",
+        "Generative AI"
+      ]
+    },
+    {
+      "name": "AI Agents (Hermes)",
+      "aliases": [
+        "AI Agents"
+      ]
+    },
+    {
+      "name": "Azure OpenAI",
+      "aliases": [
+        "Azure OpenAI Service",
+        "OpenAI API",
+        "OpenAI"
+      ]
+    }
   ],
   "Backend": [
-    { "name": "Python (Django REST Framework, early career)", "aliases": ["Python", "Django", "Django REST Framework", "DRF"] },
-    { "name": "FastAPI (contributed at Masdr)", "aliases": ["FastAPI"] },
-    { "name": "Node.js", "aliases": ["Node", "NodeJS"] },
-    { "name": "Express.js", "aliases": ["Express", "ExpressJS"] },
-    { "name": "ASP.NET Core (C#)", "aliases": [".NET", "C#", "ASP.NET", ".NET Core", "ASP.NET Core"] },
-    { "name": "SQL" },
-    { "name": "MySQL" },
-    { "name": "PHP" }
+    {
+      "name": "Python (Django REST Framework, early career)",
+      "aliases": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "DRF"
+      ]
+    },
+    {
+      "name": "FastAPI (contributed at Masdr)",
+      "aliases": [
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "aliases": [
+        "Node",
+        "NodeJS"
+      ]
+    },
+    {
+      "name": "Express.js",
+      "aliases": [
+        "Express",
+        "ExpressJS"
+      ]
+    },
+    {
+      "name": "ASP.NET Core (C#)",
+      "aliases": [
+        ".NET",
+        "C#",
+        "ASP.NET",
+        ".NET Core",
+        "ASP.NET Core"
+      ]
+    },
+    {
+      "name": "SQL"
+    },
+    {
+      "name": "MySQL"
+    },
+    {
+      "name": "PHP"
+    }
   ]
 }
