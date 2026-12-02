@@ -8,6 +8,9 @@ const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
 const INPUT_PATH = path.join(JOB_AGENT_DIR, "data", "discovered-jobs.json");
 
+// New jobs found in job-alert emails (written by run-alert-discovery.js).
+const ALERT_INPUT_PATH = path.join(JOB_AGENT_DIR, "data", "alert-jobs.json");
+
 const VALIDATED_PATH = path.join(JOB_AGENT_DIR, "data", "validated-jobs.json");
 
 const REJECTED_PATH = path.join(JOB_AGENT_DIR, "data", "rejected-jobs.json");
@@ -21,7 +24,20 @@ function loadJobs() {
     throw new Error("discovered-jobs.json must contain an array");
   }
 
-  return jobs;
+  let alertJobs = [];
+
+  if (fs.existsSync(ALERT_INPUT_PATH)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(ALERT_INPUT_PATH, "utf8"));
+      alertJobs = Array.isArray(parsed) ? parsed : [];
+    } catch (error) {
+      console.warn(`Ignoring unreadable alert-jobs.json: ${error.message}`);
+    }
+  }
+
+  const ids = new Set(jobs.map((job) => job.id));
+
+  return [...jobs, ...alertJobs.filter((job) => !ids.has(job.id))];
 }
 
 function getWindow() {

@@ -5,6 +5,8 @@ const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
 const STEPS = [
   ["Job Discovery", "run-hermes.js"],
+  // Reads job-alert emails forwarded to the secondary Gmail. Never fails.
+  ["Job Alerts", "run-alert-discovery.js"],
   ["Job Validation", "run-validation.js"],
   ["Job Relevance", "run-relevance.js"],
   ["Contact Discovery", "run-contact-discovery.js"],

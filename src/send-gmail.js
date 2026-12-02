@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
-const { getGmailClient } = require("./gmail-client");
+// gmail-client (googleapis) is loaded only when an email is actually sent,
+// so dry runs and tests don't need Gmail credentials or the heavy library.
 const { getReplyToEmail } = require("./candidate-signature");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
@@ -149,6 +150,7 @@ async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
 
   console.log("Attaching resume: " + attachmentFileName);
 
+  const { getGmailClient } = require("./gmail-client");
   const gmail = getGmailClient();
 
   const raw = createRawEmail({

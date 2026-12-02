@@ -21,7 +21,25 @@ const TARGET_ROLE_TERMS = [
   "react.js",
   "react js",
   "ui engineer",
+  "ui developer",
+  "full stack",
+  "full-stack",
+  "fullstack",
+  "next.js",
+  "nextjs",
+  "web developer",
 ];
+
+// Deal-breakers: React Native-only and Angular-only roles.
+function isDealBreakerTitle(title) {
+  const value = String(title ?? "").toLowerCase();
+
+  if (/react[\s-]?native/.test(value)) {
+    return true;
+  }
+
+  return /angular/.test(value) && !/react|next\.?js/.test(value);
+}
 
 const GCC_LOCATION_TERMS = [
   "gcc",
@@ -92,10 +110,12 @@ function normalize(value) {
 function isEmploymentTypeValid(employmentType) {
   const value = normalize(employmentType);
 
+  // Many postings (and job-alert emails) don't state the employment type.
+  // Unknown is allowed; explicitly blocked types are still rejected below.
   if (!value) {
     return {
-      valid: false,
-      reason: "EMPLOYMENT_TYPE_UNVERIFIED",
+      valid: true,
+      reason: null,
     };
   }
 
@@ -142,6 +162,13 @@ function isLocationValid(location, workMode) {
 }
 
 function isRoleRelevant(job) {
+  if (isDealBreakerTitle(job.title)) {
+    return {
+      valid: false,
+      reason: "ROLE_DEAL_BREAKER",
+    };
+  }
+
   const searchableText = [
     job.title,
     job.description,
@@ -242,5 +269,7 @@ function validateJob(job, windowStart, windowEnd) {
 
 module.exports = {
   isGccLocation,
+  isDealBreakerTitle,
+  TARGET_ROLE_TERMS,
   validateJob,
 };
