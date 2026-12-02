@@ -13,6 +13,7 @@ const fs = require("fs");
 const path = require("path");
 
 const { parseAlertEmail, ALERT_SENDERS } = require("./alert-parser");
+const { usesAppPassword, fetchAlertEmailsImap } = require("./mail-imap");
 const { createJobId } = require("./job-identity");
 const { createJobHistory, titleKey: jobTitleKey } = require("./job-history");
 const { getState, saveState, updateJobs } = require("./job-state");
@@ -214,14 +215,21 @@ async function main() {
   // Start clean so a stale file from an earlier run is never re-used.
   writeOutput([]);
 
+  // App Password (IMAP) when GMAIL_APP_PASSWORD is set, otherwise the
+  // Gmail API login (credentials/gmail-token.json).
+  const viaImap = usesAppPassword();
   let gmail;
 
-  try {
-    gmail = require("./gmail-client").getGmailClient();
-  } catch (error) {
-    console.warn(`Skipping job alerts - Gmail client unavailable: ${error.message}`);
-    return;
+  if (!viaImap) {
+    try {
+      gmail = require("./gmail-client").getGmailClient();
+    } catch (error) {
+      console.warn(`Skipping job alerts - Gmail client unavailable: ${error.message}`);
+      return;
+    }
   }
+
+  console.log(`Reading job alerts via ${viaImap ? "IMAP (app password)" : "Gmail API"}`);
 
   const state = getState();
   const processed = state.processed_alert_emails || [];
@@ -230,11 +238,19 @@ async function main() {
   let emails;
 
   try {
-    emails = await fetchAlertEmails(gmail, processedIds);
+    emails = viaImap
+      ? await fetchAlertEmailsImap(Object.keys(ALERT_SENDERS), LOOKBACK_DAYS, processedIds)
+      : await fetchAlertEmails(gmail, processedIds);
   } catch (error) {
-    const hint = /insufficient|scope|403/i.test(error.message)
-      ? " (the Gmail token may be missing the gmail.readonly permission - re-run authorize-gmail.js)"
-      : "";
+    const hint = viaImap
+      ? /auth|login|credential/i.test(error.message + (error.responseText || ""))
+        ? " (check the GMAIL_APP_PASSWORD secret and that IMAP is enabled in Gmail settings)"
+        : ""
+      : /insufficient|scope|403/i.test(error.message)
+        ? " (the Gmail token may be missing the gmail.readonly permission - re-run authorize-gmail.js)"
+        : /invalid_grant/.test(error.message)
+          ? " (the Gmail API login has expired - set the GMAIL_APP_PASSWORD secret to use an app password instead)"
+          : "";
 
     console.warn(`Skipping job alerts - could not read Gmail${hint}: ${error.message}`);
     return;
