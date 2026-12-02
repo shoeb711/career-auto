@@ -2,7 +2,8 @@ const fs = require("fs");
 const path = require("path");
 // gmail-client (googleapis) is loaded only when an email is actually sent,
 // so dry runs and tests don't need Gmail credentials or the heavy library.
-const { getReplyToEmail } = require("./candidate-signature");
+const { getReplyToEmail, getCandidateName } = require("./candidate-signature");
+const { usesAppPassword, appPasswordConfig, sendRawSmtp } = require("./mail-imap");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
@@ -41,12 +42,20 @@ function createMimeEmail({
   resumeBuffer,
   resumeFileName,
   replyTo,
+  from,
 }) {
   const boundary = "----CareerOpsBoundary" + Date.now();
 
   const resumeBase64 = encodeBase64(resumeBuffer).replace(/.{76}/g, "$&\r\n");
 
-  const headers = ["To: " + to];
+  const headers = [];
+
+  // SMTP needs an explicit From; the Gmail API fills it in itself.
+  if (from) {
+    headers.push("From: " + from);
+  }
+
+  headers.push("To: " + to);
 
   // Replies go to the primary Gmail, even though we send from the secondary.
   if (replyTo) {
@@ -149,6 +158,22 @@ async function sendEmail({ to, subject, body, resumePath, resumeFileName }) {
   );
 
   console.log("Attaching resume: " + attachmentFileName);
+
+  if (usesAppPassword()) {
+    // App Password: send through Gmail SMTP (no Google Cloud project).
+    const { user } = appPasswordConfig();
+    const mime = createMimeEmail({
+      from: `${encodeHeader(getCandidateName())} <${user}>`,
+      to,
+      subject,
+      body: String(body).replace(/\r?\n/g, "\r\n"),
+      resumeBuffer,
+      resumeFileName: attachmentFileName,
+      replyTo: getReplyToEmail(),
+    });
+
+    return sendRawSmtp({ to, mime });
+  }
 
   const { getGmailClient } = require("./gmail-client");
   const gmail = getGmailClient();

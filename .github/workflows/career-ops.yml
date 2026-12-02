@@ -31,6 +31,10 @@ jobs:
     env:
       HERMES_HOME: ${{ github.workspace }}/.hermes
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      # Gmail via App Password (IMAP + SMTP). When this secret is set it is
+      # used instead of the Google API login.
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      GMAIL_USER: ${{ vars.GMAIL_USER || 'shoebshk7111@gmail.com' }}
       # Manual runs: the dry_run checkbox (default on).
       # Scheduled runs: repository variable CAREER_OPS_DRY_RUN, which defaults
       # to "true" until you set it to "false" to start sending for real.
