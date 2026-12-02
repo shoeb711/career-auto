@@ -252,7 +252,10 @@ async function main() {
           ? " (the Gmail API login has expired - set the GMAIL_APP_PASSWORD secret to use an app password instead)"
           : "";
 
-    console.warn(`Skipping job alerts - could not read Gmail${hint}: ${error.message}`);
+    console.warn(
+      `Skipping job alerts - could not read Gmail${hint}: ${error.message}` +
+        (error.responseText ? ` (${error.responseText})` : ""),
+    );
     return;
   }
 

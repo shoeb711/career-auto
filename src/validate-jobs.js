@@ -197,11 +197,105 @@ function isRoleRelevant(job) {
   };
 }
 
+// Hiring systems (ATS) that only list jobs that are still open.
+const ATS_HOSTS = [
+  "greenhouse.io",
+  "lever.co",
+  "ashbyhq.com",
+  "workable.com",
+  "myworkdayjobs.com",
+  "workdayjobs.com",
+  "smartrecruiters.com",
+  "jobvite.com",
+  "bamboohr.com",
+  "recruitee.com",
+  "teamtailor.com",
+  "breezy.hr",
+  "icims.com",
+  "oraclecloud.com",
+  "successfactors.com",
+  "successfactors.eu",
+  "zohorecruit.com",
+  "freshteam.com",
+  "personio.de",
+  "personio.com",
+  "jazzhr.com",
+  "applytojob.com",
+  "pinpointhq.com",
+  "rippling-ats.com",
+  "dover.com",
+];
+
+// Job boards / aggregators: their pages can stay up after a job closes, so
+// an undated job from these is still rejected.
+const JOB_BOARD_HOSTS = [
+  "linkedin.com",
+  "indeed.com",
+  "bayt.com",
+  "naukri.com",
+  "naukrigulf.com",
+  "gulftalent.com",
+  "glassdoor.com",
+  "monster.com",
+  "monstergulf.com",
+  "foundit.in",
+  "dubizzle.com",
+  "jooble.org",
+  "careerjet.com",
+  "wellfound.com",
+  "jobgether.com",
+  "remoterocketship.com",
+  "builtin.com",
+  "drjobpro.com",
+  "laimoon.com",
+  "talent.com",
+];
+
+function hostOf(url) {
+  try {
+    return new URL(url).hostname.toLowerCase();
+  } catch {
+    return "";
+  }
+}
+
+function hostMatches(host, domains) {
+  return domains.some((domain) => host === domain || host.endsWith(`.${domain}`));
+}
+
+/**
+ * True when the job link is the company's own careers page or its hiring
+ * system (ATS), which only show open jobs.
+ */
+function isCompanyOrAtsPosting(job) {
+  const host = hostOf(job.job_url);
+
+  if (!host || hostMatches(host, JOB_BOARD_HOSTS)) {
+    return false;
+  }
+
+  if (hostMatches(host, ATS_HOSTS)) {
+    return true;
+  }
+
+  // Company's own site: the discovery agent labels it as a career page.
+  return /career|official|company site|company website/i.test(String(job.source || ""));
+}
+
 function validatePostingDate(job, windowStart, windowEnd) {
   if (
     !job.posted_date ||
     !job.posting_date_verified
   ) {
+    // No confirmed date: accepted only from the company's own careers page
+    // or hiring system (those only list open jobs).
+    if (isCompanyOrAtsPosting(job)) {
+      return {
+        valid: true,
+        reason: null,
+      };
+    }
+
     return {
       valid: false,
       reason: "POSTING_DATE_UNVERIFIED",
@@ -271,6 +365,7 @@ function validateJob(job, windowStart, windowEnd) {
 
 module.exports = {
   isGccLocation,
+  isCompanyOrAtsPosting,
   isDealBreakerTitle,
   TARGET_ROLE_TERMS,
   validateJob,
