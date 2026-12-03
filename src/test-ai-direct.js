@@ -2,7 +2,7 @@
  * Direct AI calls: Gemini first, Groq next, the Hermes agent last.
  */
 const assert = require("assert");
-const { invokeAI } = require("./ai-direct");
+const { invokeAI, _exhausted } = require("./ai-direct");
 
 const gemini = { name: "Gemini", url: "g", key: "k1", model: "gemini-x" };
 const groq = { name: "Groq", url: "q", key: "k2", model: "groq-x" };
@@ -64,6 +64,23 @@ const quiet = { log: console.log, warn: console.warn };
       }),
       /Gemini HTTP 400.*Hermes: too large/,
     );
+
+    // Daily quota: no waiting/retry, and the model is skipped for the rest of the run.
+    _exhausted.clear();
+    calls = [];
+    const daily = { ok: false, status: 429, text: async () => "You exceeded your current quota", headers: { get: () => null } };
+    let waited = 0;
+    out = await invokeAI("p", {}, {
+      providers: [gemini, groq], sleep: async () => { waited += 1; },
+      fetch: async (url) => { calls.push(url); return url === "g" ? daily : answer("groq"); },
+    });
+    assert.strictEqual(out, "groq");
+    assert.deepStrictEqual(calls, ["g", "q"]);
+    assert.strictEqual(waited, 0);
+    calls = [];
+    await invokeAI("p", {}, { providers: [gemini, groq], sleep: noWait, fetch: async (url) => { calls.push(url); return answer("x"); } });
+    assert.deepStrictEqual(calls, ["q"], "exhausted Gemini is skipped");
+    _exhausted.clear();
 
     // Empty answer counts as a failure.
     out = await invokeAI("p", {}, {

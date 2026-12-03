@@ -4,10 +4,11 @@ database:
 runtime:
   nofile_soft_limit: 4096
 
-# Primary: Google Gemini (AI Studio free tier) via its OpenAI-compatible
-# endpoint. Handles the agent's long prompts. Key: GEMINI_API_KEY.
+# Primary: Google Gemini Flash-Lite (AI Studio free tier, ~500 requests/day;
+# Gemini Flash allows only ~20/day, too few for the agent's many calls) via
+# the OpenAI-compatible endpoint. Key: GEMINI_API_KEY.
 model:
-  default: gemini-3.8-flash
+  default: gemini-3.1-flash-lite
   provider: custom
   base_url: https://generativelanguage.googleapis.com/v1beta/openai/
   key_env: GEMINI_API_KEY
