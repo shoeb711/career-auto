@@ -6232,36 +6232,35 @@
       "relevance_reason": "This is a frontend engineering role centered on React, TypeScript, state management, performance and UI quality, strongly matching the candidate's technologies, target roles and Dubai location. The gaps are lead-level leadership scope and microservices (vs. micro-frontends) experience, which do not outweigh the substantial role, technology and responsibility alignment.",
       "relevance_analysed_at": "2026-12-03T09:20:59.707Z",
       "resume_plan": {
-        "version": 3,
+        "version": 4,
         "variant": "frontend",
         "india": false,
         "title": "Frontend Engineer Lead",
-        "summary": "Frontend Engineer Lead with 5 years of experience in TypeScript, React, APIs, Redux, UI quality, performance, code reviews, CI/CD, leadership Led frontend development, building project architecture, layout system, protected routing and shared utility layer, guiding a team of two developers. Reduced API response time from 7–10 seconds to under 1 second by removing webhook processing, achieving sub‑second performance. Led frontend development, mentored a team, ensuring high UI quality and performance. Based in Dubai, available immediately.",
+        "summary": "Frontend Engineer Lead with 5 years of experience building React and TypeScript applications, integrating web services and APIs, and managing state with Redux. Led frontend development of a medical diagnostics platform, architecting the React/Redux codebase, guiding a two‑person team, and setting component standards via Storybook. Cut API response time on a booking platform from 7–10 seconds to under 1 second by streamlining request flow. Based in Dubai, available immediately.",
         "skills": [
           [
             "Frontend",
             [
-              "React",
-              "Next.js",
+              "React.js",
               "TypeScript",
-              "JavaScript (ES6+)",
               "HTML5",
               "CSS3",
-              "SASS",
               "Tailwind CSS",
               "Styled Components",
-              "CSS Modules",
-              "React Bootstrap"
+              "Storybook",
+              "ApexCharts",
+              "Responsive Design",
+              "Cross-browser Compatibility"
             ]
           ],
           [
             "State Management",
             [
-              "Redux",
               "Redux Toolkit",
-              "Context API",
-              "TanStack Query",
-              "React Hooks"
+              "Redux",
+              "Zustand",
+              "React Query",
+              "Context API"
             ]
           ],
           [
@@ -6271,19 +6270,21 @@
               "Zod",
               "Formik",
               "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
               "Axios",
-              "JWT Auth",
-              "Swagger"
+              "JWT Auth"
             ]
           ],
           [
             "Testing",
             [
-              "Jest",
               "Vitest",
+              "Jest",
               "React Testing Library",
-              "Unit Testing",
-              "85%+ Test Coverage"
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
             ]
           ],
           [
@@ -6292,31 +6293,31 @@
               "CI/CD",
               "Git",
               "GitHub",
+              "Azure",
               "Azure Pipelines",
               "Docker (basic)",
-              "SonarQube",
-              "ESLint",
-              "Vite"
+              "Jira",
+              "npm"
             ]
           ],
           [
             "General",
             [
-              "code reviews",
               "Performance Optimization",
-              "Code Splitting",
-              "Lighthouse",
+              "Code Reviews",
+              "Mentoring",
+              "Agile/Scrum",
               "Accessibility (WCAG)",
-              "Core Web Vitals",
-              "RTL/LTR",
-              "Arabic & English Localization (i18n)"
+              "i18next",
+              "LLM APIs (Gemini)",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)"
             ]
           ]
         ],
         "fileName": "Shoeb_Shaikh_Resume_Frontend_Engineer_Lead.pdf",
-        "created_at": "2026-12-03T09:30:50.091Z"
+        "created_at": "2026-12-03T09:57:34.109Z"
       },
-      "resume_tailoring_attempts": 1
+      "resume_tailoring_attempts": 2
     },
     {
       "id": "fe2b2d1f21bcb79b",
@@ -6389,24 +6390,24 @@
       "relevance_reason": "Strong alignment across role, technology, responsibilities and location. The job is a Dubai-based senior React/TypeScript frontend role requiring 5+ years, matching the candidate's 5 years and frontend-focused background at Masdr and Vervali Systems. Only peripheral technologies (GraphQL, Kubernetes, AWS) are absent from the profile, which is not disqualifying. Relevance is high with high confidence.",
       "relevance_analysed_at": "2026-12-03T09:20:59.707Z",
       "resume_plan": {
-        "version": 3,
+        "version": 4,
         "variant": "frontend",
         "india": false,
         "title": "Senior Frontend Engineer",
-        "summary": "Senior Frontend Engineer with 5 years of experience in React, TypeScript, Redux, Context API, REST APIs, and GraphQL. Built admin modules with user and merchant management including KYC review, search, archive/recover, and order inventory using React, TypeScript, Redux Toolkit, and Apollo Client (GraphQL). Delivered a production appointment booking platform with Next.js featuring Microsoft Teams integration, dynamic forms with React Hook Form and Zod, and full Arabic/English localization with RTL layouts. Based in Dubai, available immediately.",
+        "summary": "Senior Frontend Engineer with 5 years of experience building React and TypeScript applications, leveraging JavaScript, Redux, Context API, HTML5, CSS3, and integrating REST APIs and GraphQL. Delivered AI‑powered CX analytics dashboards using React, Redux Toolkit, ApexCharts, and Storybook, providing sentiment, satisfaction, and compliance insights to enterprise users. Built a high‑performance appointment booking platform in Next.js with full Arabic/English localization, reducing API response times from up to 10 seconds to under 1 second. Based in Dubai, available immediately.",
         "skills": [
           [
             "Frontend",
             [
+              "JavaScript (ES6+)",
               "React",
               "TypeScript",
-              "JavaScript (ES6+)",
               "HTML5",
               "CSS3",
               "Next.js",
               "Tailwind CSS",
-              "SASS",
               "Styled Components",
+              "CSS Modules",
               "React Bootstrap",
               "Headless UI",
               "Storybook",
@@ -6420,14 +6421,13 @@
           [
             "State Management",
             [
-              "Redux Toolkit",
               "Redux",
-              "Redux-Thunk",
               "Context API",
+              "Redux Toolkit",
+              "Redux-Thunk",
               "Zustand",
               "TanStack Query",
-              "React Router",
-              "TanStack Router"
+              "React Hooks"
             ]
           ],
           [
@@ -6435,25 +6435,20 @@
             [
               "REST APIs",
               "GraphQL",
-              "Apollo Client",
+              "Axios",
               "React Hook Form",
-              "Zod",
               "Formik",
               "Yup",
-              "Axios",
-              "JWT Auth",
-              "Swagger",
-              "Postman"
+              "Zod",
+              "JWT Auth"
             ]
           ],
           [
             "Testing",
             [
-              "Jest",
               "Vitest",
               "React Testing Library",
               "Unit Testing",
-              "Component Testing",
               "85%+ Test Coverage",
               "Debugging & Troubleshooting"
             ]
@@ -6461,19 +6456,19 @@
           [
             "DevOps & Tools",
             [
+              "Vite",
+              "Docker (basic)",
+              "Azure",
+              "CI/CD",
               "Git",
               "GitHub",
               "GitLab",
-              "CI/CD",
               "Jenkins",
-              "Azure",
-              "Azure Pipelines",
-              "Docker (basic)",
               "SonarQube",
               "ESLint",
-              "Vite",
               "Webpack",
-              "Jira"
+              "Jira",
+              "npm"
             ]
           ],
           [
@@ -6484,20 +6479,19 @@
               "Lighthouse",
               "Core Web Vitals",
               "Accessibility (WCAG)",
-              "RTL/LTR",
-              "Arabic & English Localization (i18n)",
               "i18next",
               "Agile/Scrum",
               "Code Reviews",
               "Mentoring",
-              "Production Support (11 client environments)"
+              "Production Support (11 client environments)",
+              "Web Security (pen-test fixes)"
             ]
           ]
         ],
         "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
-        "created_at": "2026-12-03T09:35:35.159Z"
+        "created_at": "2026-12-03T09:59:10.329Z"
       },
-      "resume_tailoring_attempts": 1
+      "resume_tailoring_attempts": 2
     },
     {
       "id": "6bbb091806096cc2",
@@ -107916,6 +107910,10 @@
     {
       "id": "imap:1883538755000629687",
       "processed_at": "2026-12-03T09:17:15.740Z"
+    },
+    {
+      "id": "imap:1883546303866305670",
+      "processed_at": "2026-12-03T09:56:44.092Z"
     }
   ]
 }
