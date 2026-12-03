@@ -4999,33 +4999,40 @@
       "id": "c239d20469a43788",
       "title": "Frontend Engineer – React",
       "company": "D4 Insight",
-      "location": "Dubai, UAE",
+      "location": "Dubai, United Arab Emirates",
       "work_mode": null,
       "employment_type": null,
-      "experience_required": "5-10 Years",
-      "description": "Frontend Engineer – React for enterprise banking applications; React, TypeScript, Redux, REST/GraphQL APIs, Jest, responsive design, accessibility.",
+      "experience_required": "5-10 years",
+      "description": "Build modern, responsive, high-performance user interfaces for enterprise banking applications.",
       "skills": [
         "React",
-        "React.js",
-        "TypeScript",
+        "React Native",
         "JavaScript",
+        "TypeScript",
         "Redux",
-        "REST APIs",
-        "GraphQL",
-        "Jest",
         "HTML5",
         "CSS3",
-        "React Native"
+        "REST APIs",
+        "GraphQL",
+        "Docker",
+        "AWS",
+        "Azure",
+        "Jest",
+        "Git"
       ],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": null,
-      "job_url": "https://d4insight.com/jobopening/frontend-engineer-react-2",
-      "source": "D4 Insight career page",
-      "status": "discovered"
+      "posting_source_evidence": "d4insight.com",
+      "job_url": "https://d4insight.com/jobopening/frontend-engineer-2",
+      "source": "d4insight.com",
+      "status": "rejected",
+      "rechecked": true,
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-03T09:17:15.824Z"
     },
     {
       "id": "e8912d238a11af68",
@@ -5121,11 +5128,11 @@
       "id": "5b00e4ef4b44b73c",
       "title": "Frontend Engineer - React / TypeScript",
       "company": "Enhance",
-      "location": "Dubai, UAE",
-      "work_mode": "On-site",
-      "employment_type": "Full-time",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "Onsite",
+      "employment_type": null,
       "experience_required": "5+ years",
-      "description": "Build production web apps using React and TypeScript; own features from design through production; complex data-driven interfaces; TanStack Router/Query/Table, React Hook Form, REST APIs, Docker, CI/CD.",
+      "description": "Hands-on frontend engineer to build and improve core web applications for trainer workflows, customer operations, internal tooling, owning frontend work end-to-end.",
       "skills": [
         "React",
         "TypeScript",
@@ -5140,18 +5147,30 @@
         "Docker",
         "CI/CD",
         "AWS",
-        "Accessibility",
-        "Performance Optimization"
+        "feature flags",
+        "observability",
+        "component libraries",
+        "design systems",
+        "accessibility",
+        "performance optimization",
+        "third-party integrations",
+        "multi-tenant SaaS",
+        "RFCs",
+        "ADRs"
       ],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": null,
-      "job_url": "https://www.jobstore.com/ae/job/l26246637/frontend-engineer-react-typescript-job",
-      "source": "Jobstore",
-      "status": "discovered"
+      "posting_source_evidence": "jobsdxb.com",
+      "job_url": "https://jobsdxb.com/job/frontend-engineer-react-typescript-enhance--abc934",
+      "source": "jobsdxb.com",
+      "status": "rejected",
+      "rechecked": true,
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-03T09:17:15.824Z"
     },
     {
       "id": "3d762a63aae688ac",
@@ -5891,29 +5910,32 @@
       "relevance_reason": "High relevance: core frontend stack (React, TypeScript, Next.js, testing) matches exactly; experience level meets requirement; location and employment type match; candidate's dashboard/data-visualization and AI-adjacent platform experience directly aligns with the job's focus on data-rich dashboards and AI-powered interfaces. Missing AI-specific technologies are adjacent to the candidate's strong frontend foundation rather than fundamental gaps.",
       "relevance_analysed_at": "2026-12-02T22:43:05.987Z",
       "resume_plan": {
-        "version": 2,
+        "version": 3,
         "variant": "frontend",
         "india": false,
         "title": "AI-Enabled Front-End Engineer",
-        "summary": "AI-Enabled Front-End Engineer with 5 years of experience building React, TypeScript and Next.js digital health apps with generative AI features and data-rich dashboards. Cut the appointment-registration API response time from 7–10 secs to under 1 sec at Masdr and built the CX analytics dashboard frontend with React and ApexCharts. Led frontend for Neuberg Diagnostics, guided two devs, and supported Azure production across 11 client environments. Based in Dubai, available immediately and open to relocating to Abu Dhabi.",
+        "summary": "AI-Enabled Front-End Engineer with 5 years of experience building with React, TypeScript and Next.js. Built React and ApexCharts dashboards on AI-powered call analysis, surfacing sentiment, customer satisfaction and compliance scores. Delivered a production Next.js appointment booking platform with React Hook Form, Zod and full Arabic/English RTL localization. Shipped a Vite Module Federation remote inside a CX micro-frontend platform sharing React, Redux Toolkit and ApexCharts. Based in Dubai, available immediately and open to relocating to Abu Dhabi.",
         "skills": [
           [
             "Frontend",
             [
-              "React",
+              "React.js",
               "TypeScript",
               "Next.js",
-              "LLM APIs (Gemini)",
-              "Jest",
-              "React Testing Library",
-              "Azure DevOps",
-              "Vite",
+              "Vercel AI SDK",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
               "Tailwind CSS",
+              "SASS",
+              "Styled Components",
               "Storybook",
               "ApexCharts",
-              "React Hook Form",
-              "Zod",
-              "Node.js"
+              "React Table",
+              "Micro Frontends",
+              "Module Federation",
+              "Responsive Design",
+              "Figma (design handoff)"
             ]
           ],
           [
@@ -5921,8 +5943,7 @@
             [
               "Redux Toolkit",
               "Redux",
-              "Redux Thunk",
-              "Zustand",
+              "Redux-Thunk",
               "TanStack Query",
               "Context API",
               "React Router",
@@ -5932,37 +5953,39 @@
           [
             "Forms & APIs",
             [
-              "Formik",
-              "Yup",
+              "SSE/WebSockets",
               "REST APIs",
               "GraphQL",
-              "Apollo Client",
               "Axios",
-              "Payment Gateways (Paytm, Razorpay)"
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "JWT Auth",
+              "Postman"
             ]
           ],
           [
             "Testing",
             [
+              "Jest",
+              "React Testing Library",
               "Vitest",
               "Unit Testing",
               "Component Testing",
-              "85%+ Test Coverage",
-              "Debugging & Troubleshooting"
+              "85%+ Test Coverage"
             ]
           ],
           [
             "DevOps & Tools",
             [
+              "Azure Pipelines (Azure DevOps)",
               "Git",
               "GitHub",
-              "GitLab",
               "CI/CD",
-              "Jenkins",
               "Azure",
               "Docker (basic)",
-              "SonarQube",
-              "ESLint",
+              "Vite",
               "Webpack",
               "Jira",
               "npm"
@@ -5971,25 +5994,23 @@
           [
             "General",
             [
+              "Azure OpenAI",
+              "LLM APIs (Gemini)",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "AI Agents (Hermes)",
               "Performance Optimization",
               "Code Splitting",
-              "Lighthouse",
-              "Core Web Vitals",
               "Accessibility (WCAG)",
-              "RTL/LTR",
               "Arabic & English Localization (i18n)",
               "Agile/Scrum",
-              "Code Review",
-              "Mentoring",
-              "Production Support (11 client environments)",
-              "Incident Troubleshooting"
+              "Mentoring"
             ]
           ]
         ],
         "fileName": "Shoeb_Shaikh_Resume_AI_Enabled_Front_End_Engineer.pdf",
-        "created_at": "2026-12-02T22:59:13.952Z"
+        "created_at": "2026-12-03T09:21:33.588Z"
       },
-      "resume_tailoring_attempts": 1,
+      "resume_tailoring_attempts": 2,
       "contacts_discovered_at": "2026-12-02T23:05:57.963Z",
       "contacts_found": 5,
       "contact_discovery_attempts": 1
@@ -6087,6 +6108,528 @@
       "discovered_at": "2026-12-02T22:42:44.278Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
       "validated_at": "2026-12-02T22:42:47.363Z"
+    },
+    {
+      "id": "2d18f773b2e20d7f",
+      "title": "Senior Frontend Engineer",
+      "company": "BBGC Services",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Lead design and delivery of modern, scalable user interfaces across web and mobile platforms, building high-performance React and React Native applications, shaping frontend architecture, UX, and release processes.",
+      "skills": [
+        "React",
+        "React Native",
+        "TypeScript",
+        "Next.js",
+        "HTML/CSS",
+        "mobile performance",
+        "state management (Redux, RTK Query, Zustand, TanStack Query)",
+        "component architecture",
+        "responsive design"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": "LinkedIn",
+      "job_url": "https://linkedin.com/jobs/view/4469399895",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-03T09:17:15.824Z"
+    },
+    {
+      "id": "86fa1d0345addf8c",
+      "title": "Front End Developer",
+      "company": "Chalhoub Group",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Build highly responsive, reusable UI components with React and Tailwind CSS designsystem, integrate with GraphQL commerce APIs, profile and improve front-end performance.",
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "GraphQL",
+        "Apollo Client",
+        "React Hook Form",
+        "Context API",
+        "Apollo cache",
+        "testing",
+        "performance optimization"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": "LinkedIn",
+      "job_url": "https://linkedin.com/jobs/view/4440489243",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-03T09:17:15.824Z"
+    },
+    {
+      "id": "6e407316fd929e28",
+      "title": "Frontend Engineer Lead - KYC Tech",
+      "company": "Binance",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Lead implementation of new technologies, fine-tune stack, write client-side code for super-fast web applications, participate in design discussions, mentor team, build libraries, ensure performance and security.",
+      "skills": [
+        "TypeScript",
+        "React",
+        "web services",
+        "microservices",
+        "APIs",
+        "state-management (Redux, Flux)",
+        "UI quality",
+        "performance",
+        "code reviews",
+        "CI/CD",
+        "leadership"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Lever",
+      "job_url": "https://jobs.lever.co/binance/3dd358c8-524d-4617-8b2c-476eb2ff4175",
+      "source": "Lever",
+      "status": "relevant",
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-03T09:17:15.824Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.82,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "state-management (Redux)",
+        "performance optimization",
+        "UI quality",
+        "code reviews",
+        "CI/CD",
+        "APIs",
+        "mentoring / guiding junior developers",
+        "building reusable libraries/components"
+      ],
+      "missing_requirements": [
+        "Explicit microservices experience (candidate has micro-frontends, not microservices)",
+        "Formal team-lead / leadership-title experience (candidate mentored two juniors but has not led a full team)"
+      ],
+      "relevance_reason": "This is a frontend engineering role centered on React, TypeScript, state management, performance and UI quality, strongly matching the candidate's technologies, target roles and Dubai location. The gaps are lead-level leadership scope and microservices (vs. micro-frontends) experience, which do not outweigh the substantial role, technology and responsibility alignment.",
+      "relevance_analysed_at": "2026-12-03T09:20:59.707Z",
+      "resume_plan": {
+        "version": 3,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Engineer Lead",
+        "summary": "Frontend Engineer Lead with 5 years of experience in TypeScript, React, APIs, Redux, UI quality, performance, code reviews, CI/CD, leadership Led frontend development, building project architecture, layout system, protected routing and shared utility layer, guiding a team of two developers. Reduced API response time from 7–10 seconds to under 1 second by removing webhook processing, achieving sub‑second performance. Led frontend development, mentored a team, ensuring high UI quality and performance. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "SASS",
+              "Tailwind CSS",
+              "Styled Components",
+              "CSS Modules",
+              "React Bootstrap"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux",
+              "Redux Toolkit",
+              "Context API",
+              "TanStack Query",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "JWT Auth",
+              "Swagger"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "85%+ Test Coverage"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "CI/CD",
+              "Git",
+              "GitHub",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite"
+            ]
+          ],
+          [
+            "General",
+            [
+              "code reviews",
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Accessibility (WCAG)",
+              "Core Web Vitals",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Engineer_Lead.pdf",
+        "created_at": "2026-12-03T09:30:50.091Z"
+      },
+      "resume_tailoring_attempts": 1
+    },
+    {
+      "id": "fe2b2d1f21bcb79b",
+      "title": "Senior Frontend Engineer - KYC Saas",
+      "company": "Binance",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "5+ years",
+      "description": "Implement new user-facing features, write client-side code, optimize performance, build libraries, work with stakeholders, strong ownership.",
+      "skills": [
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "Redux",
+        "Context API",
+        "HTML5",
+        "CSS3",
+        "REST APIs",
+        "GraphQL",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Azure",
+        "Jest",
+        "Git",
+        "branching strategies",
+        "CI/CD",
+        "Agile"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Lever",
+      "job_url": "https://jobs.lever.co/binance/767596d3-d998-46f8-b4f7-3610812caf0c",
+      "source": "Lever",
+      "status": "relevant",
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-03T09:17:15.824Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.93,
+      "matched_requirements": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "Redux",
+        "Context API",
+        "HTML/CSS (HTML5, CSS3)",
+        "REST APIs",
+        "Jest",
+        "CI/CD",
+        "Azure",
+        "Docker",
+        "Agile",
+        "Performance optimization",
+        "Building reusable libraries/components",
+        "Stakeholder collaboration and ownership",
+        "Location: Dubai, United Arab Emirates",
+        "Experience: 5+ years (candidate has 5 years)"
+      ],
+      "missing_requirements": [
+        "GraphQL",
+        "Kubernetes",
+        "AWS",
+        "Git branching strategies (not explicitly listed in profile, though Git/CI-CD are implied by workflow experience)"
+      ],
+      "relevance_reason": "Strong alignment across role, technology, responsibilities and location. The job is a Dubai-based senior React/TypeScript frontend role requiring 5+ years, matching the candidate's 5 years and frontend-focused background at Masdr and Vervali Systems. Only peripheral technologies (GraphQL, Kubernetes, AWS) are absent from the profile, which is not disqualifying. Relevance is high with high confidence.",
+      "relevance_analysed_at": "2026-12-03T09:20:59.707Z",
+      "resume_plan": {
+        "version": 3,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience in React, TypeScript, Redux, Context API, REST APIs, and GraphQL. Built admin modules with user and merchant management including KYC review, search, archive/recover, and order inventory using React, TypeScript, Redux Toolkit, and Apollo Client (GraphQL). Delivered a production appointment booking platform with Next.js featuring Microsoft Teams integration, dynamic forms with React Hook Form and Zod, and full Arabic/English localization with RTL layouts. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Next.js",
+              "Tailwind CSS",
+              "SASS",
+              "Styled Components",
+              "React Bootstrap",
+              "Headless UI",
+              "Storybook",
+              "ApexCharts",
+              "React Table",
+              "Micro Frontends",
+              "Module Federation",
+              "Responsive Design"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "Context API",
+              "Zustand",
+              "TanStack Query",
+              "React Router",
+              "TanStack Router"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Jenkins",
+              "Azure",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "i18next",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-03T09:35:35.159Z"
+      },
+      "resume_tailoring_attempts": 1
+    },
+    {
+      "id": "6bbb091806096cc2",
+      "title": "Senior Software Engineer - Front End Development (ReactJS)",
+      "company": "Emirates Group",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "3+ years",
+      "description": "Design, develop, and maintain software solutions for the Emirates Group using React, Next.js, Node.js, JavaScript, TypeScript, UI/UX, design systems, CI/CD, and testing.",
+      "skills": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "JavaScript",
+        "TypeScript",
+        "UI/UX",
+        "CSS-in-JS",
+        "design systems (Material-UI)",
+        "Git",
+        "CI/CD",
+        "Webpack",
+        "Babel",
+        "Jest",
+        "React Testing Library"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": "GulfTalent",
+      "job_url": "https://gulftalent.com/uae/jobs/senior-software-engineer-front-end-development-reactjs-443617",
+      "source": "GulfTalent",
+      "status": "rejected",
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-03T09:17:15.824Z"
+    },
+    {
+      "id": "3ae70c4172ae8966",
+      "title": "Senior Front-End Engineer",
+      "company": "Charterhouse",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "4+ years",
+      "description": "Develop and maintain frontend applications using React and TypeScript, ensuring elegant and responsive UI designs.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Redux",
+        "asynchronous programming",
+        "Git"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": "charterhouseme.ae",
+      "job_url": "https://charterhouseme.ae/job/senior-front-end-engineer-53397",
+      "source": "charterhouseme.ae",
+      "status": "rejected",
+      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-03T09:17:15.824Z"
+    },
+    {
+      "id": "aa6644fbc795d77a",
+      "title": "Web Developer",
+      "company": "DR JOY HEALTH CARE MANAGEMENT DMCC",
+      "location": "Dubai - United Arab Emirates",
+      "work_mode": "",
+      "employment_type": null,
+      "experience_required": "0 - 5 Years",
+      "description": "",
+      "skills": [],
+      "posted_date": "2026-12-01",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Naukrigulf Job Alert email received 2026-12-03T03:21:20.000Z (listed as \"2d\")",
+      "job_url": "https://ccs-tracking.naukrigulf.com?data=%7B%22deviceType%22%3A%22WEB%22%2C%22additionalParams%22%3A%7B%7D%2C%22communicationId%22%3A%226b10dfcbefa378976c8a7ad5%22%2C%22clickPosition%22%3A7%2C%22communicationType%22%3A%22mail%22%2C%22templateId%22%3A%22ng-reco-mail-tmpl_v1%22%2C%22encRecipientId%22%3A%22412%3ARHc5tDLgElHzT%5C%2F1%2B0Lnt%5C%2F84rSl28daNOZN7oquiZ7aPJWmGMFQOK8w%3D%3D%22%2C%22userId%22%3A%2266684895%22%2C%22eventCode%22%3A%22ng_js_reco_mailer1%22%2C%22encEmail%22%3A%22a2751d74e34bda3f46012dd5f116b4b44b621c5371d5ca57c1e8d253e3fd919fb8197ded423be680%22%2C%22mailType%22%3A%22reco%22%2C%22recipientType%22%3A%22jobseeker%22%2C%22provider%22%3A%22EmailSmtpProviderDRNaukriGulf%22%2C%22mailerId%22%3A%22ng_js_reco_mailer1_20261203%22%2C%22appId%22%3A120%2C%22tenantId%22%3A%222%22%2C%22eventName%22%3A%22communicationClick%22%2C%22initTime%22%3A1796267979577%7D&redirect=https%3A%2F%2Fwww.naukrigulf.com%2Fnglogin%2Fuser%2FmailerLogin%3Fconmailer%3Dc53a656c0f404733656106aeddabbaf7ee61f5bb9e6690dc06a6a909471535aa%257C%7E%257Cc2hhaWtoc2hvZWI3MTFAZ21haWwuY29t%257C%252A%252A%252A%252A%257C1%257C%7E%7E%257C20261210%26rUrl%3Dhttps%3A%2F%2Fwww.naukrigulf.com%2Fweb-developer-jobs-in-dubai-uae-in-dr-joy-health-care-management-dmcc-0-to-5-years-n-cd-10009223-jid-011226501006%253Futm_medium%253Demail%2526utm_source%253Dreco%2526utm_campaign%253DrecoEmail%2526mailerId%253Dng_js_reco_mailer1_20261203%2526lang%253Den%2526filename%253D011226501006%2526jobPosition%253D3%2526utm_term%253D9%26utm_medium%3Demail%26utm_source%3Dreco%26utm_campaign%3DrecoEmail%26mailerId%3Dng_js_reco_mailer1_20261203%26lang%3Den%26filename%3D011226501006%26jobPosition%3D3%26utm_term%3D9",
+      "source": "Naukrigulf Job Alert",
+      "alert_key": "naukrigulf:dr joy health care management dmcc|web developer",
+      "status": "relevance_analysis_failed",
+      "enrichment_status": "failed",
+      "discovered_at": "2026-12-03T09:17:15.629Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-03T09:17:15.824Z",
+      "relevance": "insufficient_information",
+      "relevance_confidence": 0,
+      "matched_requirements": [],
+      "missing_requirements": [],
+      "relevance_reason": "Relevance analysis failed.",
+      "relevance_analysed_at": "2026-12-03T09:20:59.707Z"
+    },
+    {
+      "id": "6ecab866fbce3d3c",
+      "title": "Full Stack - React & Node with Automation Scripting",
+      "company": "Servion",
+      "location": "Dubai - United Arab Emirates",
+      "work_mode": "",
+      "employment_type": null,
+      "experience_required": "0 - 5 Years",
+      "description": "Full Stack Engineer with React JS and Node JS who also excels at automation scripting. The individual will be responsible for both development and testing, leveraging automation scripts to ensure quality and efficiency. Familiarity with the banking domain and wealth product knowledge would be valuable. Seeking someone who is highly motivated, eager to learn, and quick to adapt to changing requirements. Being a team player with an agile mindset is crucial for seamless collaboration and continuous improvement. Previous working experience in a Scrum environment would be a definite plus.",
+      "skills": [
+        "React JS",
+        "Node JS",
+        "automation scripting"
+      ],
+      "posted_date": "2026-11-30",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Naukrigulf Job Alert email received 2026-12-03T03:21:20.000Z (listed as \"3d\")",
+      "job_url": "https://www.naukrigulf.com/full-stack-react-node-with-automation-scripting-jobs-in-dubai-uae-in-servion-0-to-5-years-n-cd-20010126-jid-301126500770",
+      "source": "Naukrigulf Job Alert",
+      "alert_key": "naukrigulf:servion|full stack - react & node with automation scripting",
+      "status": "rejected",
+      "alert_url": "https://ccs-tracking.naukrigulf.com?data=%7B%22deviceType%22%3A%22WEB%22%2C%22additionalParams%22%3A%7B%7D%2C%22communicationId%22%3A%226b10dfcbefa378976c8a7ad5%22%2C%22clickPosition%22%3A15%2C%22communicationType%22%3A%22mail%22%2C%22templateId%22%3A%22ng-reco-mail-tmpl_v1%22%2C%22encRecipientId%22%3A%22412%3ARHc5tDLgElHzT%5C%2F1%2B0Lnt%5C%2F84rSl28daNOZN7oquiZ7aPJWmGMFQOK8w%3D%3D%22%2C%22userId%22%3A%2266684895%22%2C%22eventCode%22%3A%22ng_js_reco_mailer1%22%2C%22encEmail%22%3A%22a2751d74e34bda3f46012dd5f116b4b44b621c5371d5ca57c1e8d253e3fd919fb8197ded423be680%22%2C%22mailType%22%3A%22reco%22%2C%22recipientType%22%3A%22jobseeker%22%2C%22provider%22%3A%22EmailSmtpProviderDRNaukriGulf%22%2C%22mailerId%22%3A%22ng_js_reco_mailer1_20261203%22%2C%22appId%22%3A120%2C%22tenantId%22%3A%222%22%2C%22eventName%22%3A%22communicationClick%22%2C%22initTime%22%3A1796267979577%7D&redirect=https%3A%2F%2Fwww.naukrigulf.com%2Fnglogin%2Fuser%2FmailerLogin%3Fconmailer%3Dc53a656c0f404733656106aeddabbaf7ee61f5bb9e6690dc06a6a909471535aa%257C%7E%257Cc2hhaWtoc2hvZWI3MTFAZ21haWwuY29t%257C%252A%252A%252A%252A%257C1%257C%7E%7E%257C20261210%26rUrl%3Dhttps%3A%2F%2Fwww.naukrigulf.com%2Ffull-stack-react-node-with-automation-scripting-jobs-in-dubai-uae-in-servion-0-to-5-years-n-cd-20010126-jid-301126500770%253Futm_medium%253Demail%2526utm_source%253Dreco%2526utm_campaign%253DrecoEmail%2526mailerId%253Dng_js_reco_mailer1_20261203%2526lang%253Den%2526filename%253D301126500770%2526jobPosition%253D11%2526utm_term%253D1%26utm_medium%3Demail%26utm_source%3Dreco%26utm_campaign%3DrecoEmail%26mailerId%3Dng_js_reco_mailer1_20261203%26lang%3Den%26filename%3D301126500770%26jobPosition%3D11%26utm_term%3D1",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-03T09:17:15.629Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-03T09:17:15.824Z"
     }
   ],
   "contacts": [
@@ -107357,6 +107900,22 @@
     {
       "id": "imap:1883493457908286408",
       "processed_at": "2026-12-02T22:42:47.238Z"
+    },
+    {
+      "id": "imap:1883523599214548407",
+      "processed_at": "2026-12-03T09:17:15.740Z"
+    },
+    {
+      "id": "imap:1883531206521756371",
+      "processed_at": "2026-12-03T09:17:15.740Z"
+    },
+    {
+      "id": "imap:1883537643830636771",
+      "processed_at": "2026-12-03T09:17:15.740Z"
+    },
+    {
+      "id": "imap:1883538755000629687",
+      "processed_at": "2026-12-03T09:17:15.740Z"
     }
   ]
 }
