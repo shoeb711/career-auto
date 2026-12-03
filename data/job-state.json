@@ -4243,26 +4243,29 @@
       "work_mode": "On-site",
       "employment_type": "Full-time",
       "experience_required": "4+ years",
-      "description": "Frontend-focused web engineering role at a leading GCC fintech platform. Build and maintain frontend applications with React JS preferred, Next.js a plus, and focus on performance, accessibility, and agile delivery.",
+      "description": "Frontend-focused role building sophisticated web applications, optimizing performance, and ensuring high-quality user engagement for Tamara's fintech platform.",
       "skills": [
+        "JavaScript",
         "React JS",
         "Next.js",
-        "TypeScript",
-        "JavaScript",
         "REST APIs",
-        "CI/CD",
-        "Accessibility",
-        "Web Vitals"
+        "Web Vitals",
+        "Unit Testing",
+        "Integration Testing"
       ],
-      "posted_date": null,
+      "posted_date": "2026-03-30",
       "posted_time": null,
       "posted_at": null,
-      "posting_date_verified": false,
+      "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": "https://job-boards.eu.greenhouse.io/tamara/jobs/4822263101",
+      "posting_source_evidence": "2026-03-30",
       "job_url": "https://job-boards.eu.greenhouse.io/tamara/jobs/4822263101",
       "source": "Greenhouse",
-      "status": "discovered"
+      "status": "rejected",
+      "rechecked": true,
+      "discovered_at": "2026-12-03T10:23:44.540Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-03T10:23:48.511Z"
     },
     {
       "id": "c2bea5d48cda96d1",
@@ -5910,59 +5913,46 @@
       "relevance_reason": "High relevance: core frontend stack (React, TypeScript, Next.js, testing) matches exactly; experience level meets requirement; location and employment type match; candidate's dashboard/data-visualization and AI-adjacent platform experience directly aligns with the job's focus on data-rich dashboards and AI-powered interfaces. Missing AI-specific technologies are adjacent to the candidate's strong frontend foundation rather than fundamental gaps.",
       "relevance_analysed_at": "2026-12-02T22:43:05.987Z",
       "resume_plan": {
-        "version": 3,
+        "version": 4,
         "variant": "frontend",
         "india": false,
-        "title": "AI-Enabled Front-End Engineer",
-        "summary": "AI-Enabled Front-End Engineer with 5 years of experience building with React, TypeScript and Next.js. Built React and ApexCharts dashboards on AI-powered call analysis, surfacing sentiment, customer satisfaction and compliance scores. Delivered a production Next.js appointment booking platform with React Hook Form, Zod and full Arabic/English RTL localization. Shipped a Vite Module Federation remote inside a CX micro-frontend platform sharing React, Redux Toolkit and ApexCharts. Based in Dubai, available immediately and open to relocating to Abu Dhabi.",
+        "title": "Front-End Engineer",
+        "summary": "Front-End Engineer with 5 years of experience in React, TypeScript, Next.js, Azure OpenAI, LLM APIs, and WebSockets. Built AI-powered call analysis dashboards using ApexCharts and Redux Toolkit, delivering actionable insights and sentiment metrics. Developed complex booking platforms with Next.js and Azure pipelines, ensuring high performance and security. Implemented secure API layers with Axios and token-based authentication for production environments. Based in Dubai, available immediately and open to relocating to Abu Dhabi.",
         "skills": [
           [
             "Frontend",
             [
-              "React.js",
+              "React",
               "TypeScript",
               "Next.js",
               "Vercel AI SDK",
-              "JavaScript (ES6+)",
               "HTML5",
               "CSS3",
               "Tailwind CSS",
-              "SASS",
-              "Styled Components",
               "Storybook",
-              "ApexCharts",
-              "React Table",
-              "Micro Frontends",
-              "Module Federation",
               "Responsive Design",
-              "Figma (design handoff)"
+              "JavaScript (ES6+)",
+              "SASS"
             ]
           ],
           [
             "State Management",
             [
               "Redux Toolkit",
-              "Redux",
-              "Redux-Thunk",
               "TanStack Query",
               "Context API",
-              "React Router",
               "React Hooks"
             ]
           ],
           [
             "Forms & APIs",
             [
-              "SSE/WebSockets",
               "REST APIs",
-              "GraphQL",
+              "SSE/WebSockets",
               "Axios",
-              "React Hook Form",
-              "Zod",
-              "Formik",
-              "Yup",
               "JWT Auth",
-              "Postman"
+              "React Hook Form",
+              "Zod"
             ]
           ],
           [
@@ -5970,25 +5960,20 @@
             [
               "Jest",
               "React Testing Library",
-              "Vitest",
               "Unit Testing",
-              "Component Testing",
-              "85%+ Test Coverage"
+              "Debugging & Troubleshooting"
             ]
           ],
           [
             "DevOps & Tools",
             [
-              "Azure Pipelines (Azure DevOps)",
+              "Azure",
+              "Azure Pipelines",
               "Git",
               "GitHub",
-              "CI/CD",
-              "Azure",
-              "Docker (basic)",
               "Vite",
               "Webpack",
-              "Jira",
-              "npm"
+              "Jira"
             ]
           ],
           [
@@ -5996,24 +5981,22 @@
             [
               "Azure OpenAI",
               "LLM APIs (Gemini)",
-              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
-              "AI Agents (Hermes)",
               "Performance Optimization",
-              "Code Splitting",
               "Accessibility (WCAG)",
-              "Arabic & English Localization (i18n)",
               "Agile/Scrum",
-              "Mentoring"
+              "Code Reviews",
+              "Production Support (11 client environments)"
             ]
           ]
         ],
-        "fileName": "Shoeb_Shaikh_Resume_AI_Enabled_Front_End_Engineer.pdf",
-        "created_at": "2026-12-03T09:21:33.588Z"
+        "fileName": "Shoeb_Shaikh_Resume_Front_End_Engineer.pdf",
+        "created_at": "2026-12-03T10:26:26.327Z"
       },
-      "resume_tailoring_attempts": 2,
+      "resume_tailoring_attempts": 1,
       "contacts_discovered_at": "2026-12-02T23:05:57.963Z",
       "contacts_found": 5,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 1,
+      "resume_tailoring_version": 4
     },
     {
       "id": "6059be3457c9c211",
@@ -6317,7 +6300,10 @@
         "fileName": "Shoeb_Shaikh_Resume_Frontend_Engineer_Lead.pdf",
         "created_at": "2026-12-03T09:57:34.109Z"
       },
-      "resume_tailoring_attempts": 2
+      "resume_tailoring_attempts": 2,
+      "contacts_discovered_at": "2026-12-03T10:27:31.633Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 1
     },
     {
       "id": "fe2b2d1f21bcb79b",
@@ -6491,7 +6477,10 @@
         "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
         "created_at": "2026-12-03T09:59:10.329Z"
       },
-      "resume_tailoring_attempts": 2
+      "resume_tailoring_attempts": 2,
+      "contacts_discovered_at": "2026-12-03T10:27:42.834Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1
     },
     {
       "id": "6bbb091806096cc2",
@@ -6624,6 +6613,147 @@
       "discovered_at": "2026-12-03T09:17:15.629Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
       "validated_at": "2026-12-03T09:17:15.824Z"
+    },
+    {
+      "id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "title": "Founding Product Engineer — Venture Platform & Infrastructure",
+      "company": "The Utopia Venture Platform",
+      "location": "Doha, Qatar",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "4–8 years",
+      "description": "Founding product engineer responsible for building platform infrastructure, data pipelines, and full-stack applications using modern frontend frameworks like React and Next.js.",
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Postgres",
+        "Supabase",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.ashbyhq.com/the-studio/8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "source": "Ashby",
+      "status": "relevant",
+      "discovered_at": "2026-12-03T10:23:44.540Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-03T10:23:48.511Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Docker",
+        "CI/CD"
+      ],
+      "missing_requirements": [
+        "Postgres",
+        "Supabase",
+        "Kubernetes"
+      ],
+      "relevance_reason": "The job is highly relevant as it matches the candidate's core technology stack (React/Next.js/TypeScript), experience level (5 years), and preferred location (Doha, Qatar). The candidate's history of building complex, data-heavy dashboards and multi-tenant platforms makes them a strong fit for a founding product engineering role.",
+      "relevance_analysed_at": "2026-12-03T10:25:50.426Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Founding Product Engineer",
+        "summary": "Founding Product Engineer with 5 years of experience in React, Next.js, and TypeScript. Built a production appointment booking platform with Next.js, managing dynamic forms and API integrations for virtual visits. Delivered high-performance CX analytics dashboards using Vite and Module Federation, ensuring consistent state management and data visualization. Maintained 11 client environments with Azure pipelines and resolved security findings across production deployments. Based in Dubai, available immediately and open to relocating to Doha.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman",
+              "WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "CI/CD",
+              "Docker (basic)",
+              "Git",
+              "GitHub",
+              "Azure Pipelines",
+              "Vite",
+              "Webpack",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Founding_Product_Engineer.pdf",
+        "created_at": "2026-12-03T10:27:15.757Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-03T10:27:58.145Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1
     }
   ],
   "contacts": [
@@ -52050,17 +52180,17 @@
     },
     {
       "id": "c1",
-      "job_id": "49011cac01dd90e2",
-      "name": "Scale AI Recruiting / Careers",
-      "role": "Company Recruiting Contact",
-      "company": "Scale AI",
-      "email": "accommodations@scale.com",
-      "linkedin_url": null,
-      "source_url": "https://job-boards.greenhouse.io/scaleai/jobs/4676606005",
-      "source": "Greenhouse job posting / Scale AI careers",
-      "contact_type": "company_recruiting_contact",
-      "email_verified": true,
-      "evidence": "Official Scale AI greenhouse job posting (job 4676606005, Doha) lists accommodations@scale.com as the recruiting/contact address. No named individual recruiter, hiring manager, or engineering manager for this GPS role is publicly identified on the posting or scale.com/careers.",
+      "job_id": "fe2b2d1f21bcb79b",
+      "name": "Danny Duggan",
+      "role": "Talent Acquisition Specialist",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/danny-duggan-60a7135",
+      "source_url": "https://linkedin.com/in/danny-duggan-60a7135",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile confirms his current role as a Talent Acquisition Specialist at Binance in Dubai, making him a primary point of contact for recruitment in the region.",
       "status": "validated",
       "validation_reason": null
     },
@@ -70322,6 +70452,86 @@
       "evidence": "Peter Denham is President - EMEA & EOR at Airswift, overseeing the EMEA region which includes the UAE. His senior leadership role makes him a key contact for recruitment decisions.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "c2",
+      "job_id": "fe2b2d1f21bcb79b",
+      "name": "Dominic Price-Lyall",
+      "role": "Talent Acquisition (Acceleration Program)",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/dominic-pl",
+      "source_url": "https://linkedin.com/in/dominic-pl",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile confirms his current role in the Talent Acquisition Acceleration Program at Binance in Dubai.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "c3",
+      "job_id": "fe2b2d1f21bcb79b",
+      "name": "Joey Lam",
+      "role": "Global Talent Acquisition Specialist (Tech & Product)",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/joeyiqi",
+      "source_url": "https://linkedin.com/in/joeyiqi",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile confirms her role as a Global Talent Acquisition Specialist at Binance focusing on Tech & Product roles, explicitly inviting candidates to apply for job openings.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "787265f3a03510c3",
+      "job_id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "name": "Karan Pinto",
+      "role": "Chief Technology & Growth Officer",
+      "company": "The Utopia Studio",
+      "email": null,
+      "linkedin_url": "https://qa.linkedin.com/in/karanpinto",
+      "source_url": "https://www.utopia-studio.co/about",
+      "source": "The Utopia Studio official website",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Karan Pinto is listed as the Chief Technology & Growth Officer at The Utopia Studio, the entity hosting the founding engineering job posting. As the technical lead, he is directly relevant to the hiring process for a Founding Product Engineer.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "a272a2766360ab07",
+      "job_id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "name": "James Cannan",
+      "role": "Founding Engineer, Rapid Prototyping",
+      "company": "The Utopia Studio",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://www.utopia-studio.co/about",
+      "source": "The Utopia Studio official website",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "James Cannan is listed as a Founding Engineer at The Utopia Studio. Given the role is for a 'Founding Product Engineer', he is a direct technical peer within the team building the platform and infrastructure.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "dbcde42ec2312b28",
+      "job_id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "name": "Abdelrahman Mattar",
+      "role": "Founding Engineer, Rapid Prototyping",
+      "company": "The Utopia Studio",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://www.utopia-studio.co/about",
+      "source": "The Utopia Studio official website",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Abdelrahman Mattar is a Founding Engineer at The Utopia Studio. He is a relevant contact as a member of the engineering team responsible for building the studio's technical infrastructure and products.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
     }
   ],
   "outreach": [
@@ -105202,6 +105412,66 @@
       "status": "blocked_no_verified_email",
       "id": "008587fb1c28e48d:73b6716df22e3a8c",
       "generated_at": "2026-12-02T23:08:13.910Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fe2b2d1f21bcb79b",
+      "contact_id": "c1",
+      "recipient_name": "Danny Duggan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/binance/767596d3-d998-46f8-b4f7-3610812caf0c",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fe2b2d1f21bcb79b:c1",
+      "generated_at": "2026-12-03T10:28:02.043Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fe2b2d1f21bcb79b",
+      "contact_id": "c2",
+      "recipient_name": "Dominic Price-Lyall",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/binance/767596d3-d998-46f8-b4f7-3610812caf0c",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fe2b2d1f21bcb79b:c2",
+      "generated_at": "2026-12-03T10:28:05.641Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fe2b2d1f21bcb79b",
+      "contact_id": "c3",
+      "recipient_name": "Joey Lam",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/binance/767596d3-d998-46f8-b4f7-3610812caf0c",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fe2b2d1f21bcb79b:c3",
+      "generated_at": "2026-12-03T10:28:08.760Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "contact_id": "787265f3a03510c3",
+      "recipient_name": "Karan Pinto",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/the-studio/8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "8011f5d3-1279-4206-92b3-5a4c01a98c89:787265f3a03510c3",
+      "generated_at": "2026-12-03T10:28:11.813Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
     }
