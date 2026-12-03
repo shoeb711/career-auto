@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const { invokeHermes } = require("./hermes-runtime");
+const { invokeAI } = require("./ai-direct");
 const { updateJobs } = require("./job-state");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
@@ -63,8 +63,9 @@ by the relevance instructions.
 `;
 }
 
+// Text in, JSON out: a direct AI call (Gemini, then Groq, then Hermes).
 function runHermes(prompt) {
-  return invokeHermes(prompt, {
+  return invokeAI(prompt, {
     cwd: JOB_AGENT_DIR,
   });
 }

@@ -177,7 +177,8 @@ async function tailorJob(job, invokeHermes) {
 }
 
 async function main(deps = {}) {
-  const invokeHermes = deps.invokeHermes || require("./hermes-runtime").invokeHermes;
+  // Text in, JSON out: a direct AI call (Gemini, then Groq, then Hermes).
+  const invokeHermes = deps.invokeHermes || require("./ai-direct").invokeAI;
 
   if (!tailor.hasChrome()) {
     console.log("Chrome not available - skipping resume tailoring (standard resume will be attached).");
