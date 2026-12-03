@@ -79,6 +79,17 @@ assert.strictEqual(lineOf("Docker (basic)"), "DevOps & Tools");
 assert.strictEqual(lineOf("TypeScript"), "Frontend");
 assert.strictEqual(lineOf("SSE"), "Forms & APIs", "new skill SSE/WebSockets is on the APIs line");
 
+// A line label glued onto a skill, or a line sent as an array, still counts.
+{
+  const glued = tailor.normalizeSkills(
+    { Frontend: "Frontend: TypeScript, React.js", "State Management": ["State Management: Redux", "Zustand"] },
+    { title: "Frontend Engineer", description: "React" },
+  );
+  const gluedFlat = glued.rows.flatMap(([, items]) => items.map((i) => i.text));
+  assert.ok(gluedFlat.includes("TypeScript") && gluedFlat.includes("Redux") && gluedFlat.includes("Zustand"));
+  assert.deepStrictEqual(glued.dropped, []);
+}
+
 // New skills he has: Azure OpenAI, SSE/WebSockets, Vercel AI SDK.
 const added = tailor.normalizeSkills(
   { General: "Azure OpenAI", Frontend: "Vercel AI SDK", "Forms & APIs": "WebSockets" },

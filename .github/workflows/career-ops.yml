@@ -71,14 +71,23 @@ jobs:
         id: hermes-key
         shell: bash
         # Refresh the cached Hermes install once a month.
+        # v2: also caches uv's Python, which the Hermes launcher needs.
         run: echo "month=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
 
       - name: Restore Hermes install from cache
         id: hermes-cache
         uses: actions/cache@v4
         with:
-          path: ${{ env.HERMES_HOME }}/hermes-agent
-          key: hermes-${{ runner.os }}-${{ steps.hermes-key.outputs.month }}
+          # The launcher in hermes-agent points at a Python that uv installs
+          # under ~/.local, so caching hermes-agent alone left it broken and
+          # Hermes was reinstalled every run. No secrets live in these paths
+          # (keys are in $HERMES_HOME/.env, which is not cached).
+          path: |
+            ${{ env.HERMES_HOME }}/hermes-agent
+            ${{ env.HERMES_HOME }}/tools
+            ~/.local/share/uv
+            ~/.local/bin
+          key: hermes-v2-${{ runner.os }}-${{ steps.hermes-key.outputs.month }}
 
       - name: Install Hermes Agent
         shell: bash
@@ -86,9 +95,15 @@ jobs:
           # Skip the install when the cached copy works; reinstall otherwise.
           HERMES_BIN="$HERMES_HOME/hermes-agent/.hermes/bin/hermes"
 
-          if [ -x "$HERMES_BIN" ] && "$HERMES_BIN" --version >/dev/null 2>&1; then
-            echo "Using cached Hermes install."
-            exit 0
+          if [ -x "$HERMES_BIN" ]; then
+            if "$HERMES_BIN" --version >/tmp/hermes-cache-check.txt 2>&1; then
+              echo "Using cached Hermes install."
+              exit 0
+            fi
+            echo "Cached Hermes install is broken, reinstalling. Reason:"
+            tail -n 15 /tmp/hermes-cache-check.txt
+          else
+            echo "No cached Hermes install, installing."
           fi
 
           rm -rf "$HERMES_HOME/hermes-agent"

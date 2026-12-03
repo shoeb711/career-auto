@@ -35,7 +35,7 @@ const FRONTEND_PATH = path.join(JOB_AGENT_DIR, "assets", "resume-frontend.json")
 const INVENTORY_PATH = path.join(JOB_AGENT_DIR, "assets", "skills-inventory.json");
 const OUTPUT_DIR = path.join(JOB_AGENT_DIR, "data", "tailored-resumes");
 
-const PLAN_VERSION = 3;
+const PLAN_VERSION = 4; // 4: redo resumes that lost skills to the label bug
 const PAGES = 2;
 const SUMMARY_LINES = 5;
 
@@ -375,10 +375,17 @@ function loadInventory() {
   return inventoryCache;
 }
 
+// The AI sometimes glues a line label onto a skill ("Frontend: TypeScript",
+// "State Management: Redux") or returns a line as an array. Strip the label
+// so the real skill is still recognised instead of being dropped.
+const LABEL_PREFIX = /^\s*(Frontend|State Management|Forms\s*&\s*APIs|Testing|DevOps\s*&\s*Tools|General|Backend)\s*:\s*/i;
+
 function splitItems(value) {
-  return String(value || "")
+  const text = Array.isArray(value) ? value.join(", ") : String(value || "");
+
+  return text
     .split(/,(?![^(]*\))/)
-    .map((item) => item.trim().replace(/\.$/, ""))
+    .map((item) => item.trim().replace(LABEL_PREFIX, "").replace(/\.$/, "").trim())
     .filter(Boolean);
 }
 
