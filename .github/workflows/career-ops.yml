@@ -142,6 +142,28 @@ jobs:
         id: career-ops
         run: node src/run-all.js
 
+      # Hermes switches to a backup model without saying why. Print the
+      # model errors it logged, so a failed Gemini call shows its reason.
+      # Secrets are masked by GitHub; emails are blanked here.
+      - name: Show Hermes model errors
+        if: always()
+        shell: bash
+        run: |
+          LOG_DIR="$HERMES_HOME/logs"
+          if [ ! -d "$LOG_DIR" ]; then
+            echo "No Hermes log folder at $LOG_DIR"
+            ls -la "$HERMES_HOME" || true
+            exit 0
+          fi
+          ls -la "$LOG_DIR"
+          for f in "$LOG_DIR"/errors.log "$LOG_DIR"/agent.log; do
+            [ -f "$f" ] || continue
+            echo "===== $(basename "$f"): model / provider lines ====="
+            grep -iE "gemini|googleapis|fallback|provider|status|40[0-9]|429|50[0-9]|quota|rate.?limit|api.?key|unauthor|forbidden|not found|error" "$f" \
+              | sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/<email>/g' \
+              | cut -c1-400 | tail -n 80 || true
+          done
+
       - name: Upload email preview (dry run)
         if: always() && env.DRY_RUN == 'true'
         uses: actions/upload-artifact@v4
