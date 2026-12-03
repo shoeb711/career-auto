@@ -4,40 +4,33 @@
  * Those steps only send text and want JSON back - no web search - so they
  * don't need the full Hermes agent, which is slow to start and sends a much
  * bigger prompt. Order tried:
- *   1. Google Gemini (AI Studio, free tier) - GEMINI_API_KEY
- *   2. Groq                                 - GROQ_API_KEY
- *   3. the Hermes agent (old path), so a run never ends up worse than before
+ *   1. Gemini Flash      (AI Studio free tier: only ~20 requests/day, best quality)
+ *   2. Gemini Flash-Lite (AI Studio free tier: ~500 requests/day)
+ *   3. Groq              (GROQ_API_KEY)
+ *   4. the Hermes agent (old path), so a run never ends up worse than before
+ * A model that hits its daily quota is skipped for the rest of the run.
  *
  * Same signature as invokeHermes(prompt, options) -> Promise<string>.
  */
-const fs = require("fs");
-const path = require("path");
-
-const CONFIG_PATH = path.resolve(__dirname, "..", "config", "hermes-config.yaml");
 const TIMEOUT_MS = 120000;
 
+const GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions";
+
 function geminiModel() {
-  if (process.env.GEMINI_MODEL) return process.env.GEMINI_MODEL;
-
-  try {
-    // Same model as Hermes' primary (config/hermes-config.yaml model.default).
-    const match = fs.readFileSync(CONFIG_PATH, "utf8").match(/^model:\s*\r?\n\s+default:\s*([^\s#]+)/m);
-    if (match && /gemini/i.test(match[1])) return match[1];
-  } catch {
-    // fall through
-  }
-
-  return "gemini-3.8-flash";
+  return process.env.GEMINI_MODEL || "gemini-3.8-flash";
 }
+
+function geminiLiteModel() {
+  return process.env.GEMINI_LITE_MODEL || "gemini-3.1-flash-lite";
+}
+
+// Models that hit their daily quota in this run; skipped from then on.
+const exhausted = new Set();
 
 function providers() {
   return [
-    {
-      name: "Gemini",
-      url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-      key: process.env.GEMINI_API_KEY,
-      model: geminiModel(),
-    },
+    { name: "Gemini", url: GEMINI_URL, key: process.env.GEMINI_API_KEY, model: geminiModel() },
+    { name: "Gemini Lite", url: GEMINI_URL, key: process.env.GEMINI_API_KEY, model: geminiLiteModel() },
     {
       name: "Groq",
       url: "https://api.groq.com/openai/v1/chat/completions",
@@ -74,6 +67,7 @@ async function callOnce(provider, prompt, fetchImpl) {
       const error = new Error(`${provider.name} HTTP ${response.status}: ${text.slice(0, 300)}`);
       error.status = response.status;
       error.retryAfter = Number(response.headers?.get?.("retry-after")) || 0;
+      error.daily = response.status === 429 && /per ?day|PerDay|current quota/i.test(text);
       throw error;
     }
 
@@ -103,7 +97,8 @@ async function callWithRetry(provider, prompt, fetchImpl, wait) {
       return await callOnce(provider, prompt, fetchImpl);
     } catch (error) {
       lastError = error;
-      const retryable = error.status === 429 || (error.status >= 500 && error.status < 600);
+      // A daily quota won't come back within this run: no point waiting.
+      const retryable = (error.status === 429 && !error.daily) || (error.status >= 500 && error.status < 600);
       if (!retryable || attempt === 2) break;
       await wait(Math.min(Math.max(error.retryAfter * 1000, 15000), 60000));
     }
@@ -118,12 +113,17 @@ async function invokeAI(prompt, options = {}, deps = {}) {
   const errors = [];
 
   for (const provider of deps.providers || providers()) {
+    const id = `${provider.name}:${provider.model}`;
+
+    if (exhausted.has(id)) continue;
+
     try {
       const answer = await callWithRetry(provider, prompt, fetchImpl, wait);
       console.log(`  (answered by ${provider.name} ${provider.model})`);
       return answer;
     } catch (error) {
-      console.warn(`  ${provider.name} failed: ${error.message}`);
+      if (error.status === 429) exhausted.add(id);
+      console.warn(`  ${provider.name} (${provider.model}) failed: ${String(error.message).split("\n")[0].slice(0, 160)}`);
       errors.push(error.message);
     }
   }
@@ -139,4 +139,4 @@ async function invokeAI(prompt, options = {}, deps = {}) {
   }
 }
 
-module.exports = { invokeAI, geminiModel };
+module.exports = { invokeAI, geminiModel, geminiLiteModel, _exhausted: exhausted };

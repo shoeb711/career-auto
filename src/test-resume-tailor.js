@@ -8,9 +8,13 @@ const os = require("os");
 const path = require("path");
 
 const tailor = require("./resume-tailor");
-const { tailorJob } = require("./run-resume-tailoring");
+const { tailorJob, attemptsFor } = require("./run-resume-tailoring");
 
 // ---------------------------------------------------------------- rules ---
+
+// Attempts reset when the plan version changes (old resumes get redone).
+assert.strictEqual(attemptsFor({ resume_tailoring_attempts: 2 }), 0);
+assert.strictEqual(attemptsFor({ resume_tailoring_attempts: 2, resume_tailoring_version: tailor.PLAN_VERSION }), 2);
 
 assert.deepStrictEqual(tailor.titleBlockers({ title: "Senior React Native Developer" }), ["React Native role"]);
 assert.deepStrictEqual(tailor.titleBlockers({ title: "Angular Developer" }), ["Angular role"]);

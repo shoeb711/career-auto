@@ -35,6 +35,12 @@ function numberFromEnv(name, fallback) {
 
 const MAX_PER_RUN = numberFromEnv("MAX_TAILOR_PER_RUN", 10);
 
+// Attempts count per plan version: when the rules change (new PLAN_VERSION),
+// every job gets a fresh 2 tries instead of keeping an outdated resume.
+function attemptsFor(job) {
+  return job.resume_tailoring_version === tailor.PLAN_VERSION ? job.resume_tailoring_attempts || 0 : 0;
+}
+
 function extractJsonObject(text) {
   const cleaned = String(text).replace(/```json/gi, "").replace(/```/g, "");
   const start = cleaned.indexOf("{");
@@ -193,7 +199,7 @@ async function main(deps = {}) {
       isJobEligibleForOutreach(job) &&
       !emailed.has(job.id) &&
       (!job.resume_plan || job.resume_plan.version !== tailor.PLAN_VERSION) &&
-      (job.resume_tailoring_attempts || 0) < 2,
+      attemptsFor(job) < 2,
   );
 
   console.log(`Jobs needing a tailored resume: ${jobs.length} (max ${MAX_PER_RUN} per run)`);
@@ -233,7 +239,8 @@ async function main(deps = {}) {
           {
             id: job.id,
             resume_plan: { ...result.plan, created_at: new Date().toISOString() },
-            resume_tailoring_attempts: (job.resume_tailoring_attempts || 0) + 1,
+            resume_tailoring_attempts: attemptsFor(job) + 1,
+            resume_tailoring_version: tailor.PLAN_VERSION,
           },
         ]);
       } else {
@@ -244,7 +251,8 @@ async function main(deps = {}) {
         updateJobs([
           {
             id: job.id,
-            resume_tailoring_attempts: (job.resume_tailoring_attempts || 0) + 1,
+            resume_tailoring_attempts: attemptsFor(job) + 1,
+            resume_tailoring_version: tailor.PLAN_VERSION,
             resume_tailoring_error: (result?.problems || ["no valid answer"]).join(" "),
           },
         ]);
@@ -262,4 +270,4 @@ const done =
       })
     : null;
 
-module.exports = { main, tailorJob, buildPrompt, done };
+module.exports = { main, tailorJob, buildPrompt, attemptsFor, done };
