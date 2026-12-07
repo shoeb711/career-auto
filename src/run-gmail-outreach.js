@@ -5,6 +5,8 @@ const { sendEmail, previewEmail } = require("./send-gmail");
 const { getState, saveState } = require("./job-state");
 const { selectResume } = require("./resume-selection");
 const { isJobEligibleForOutreach } = require("./job-eligibility");
+const { fetchBouncedAddresses, verifyRecipient } = require("./email-check");
+const { usesAppPassword } = require("./mail-imap");
 const {
   normalizeEmail,
   getCooldownDays,
@@ -140,6 +142,29 @@ async function main() {
     );
 
     const sentKeys = new Set(sent.map((item) => item.send_key));
+    const contactsById = new Map((state.contacts || []).map((contact) => [contact.id, contact]));
+
+    // Bounce memory: addresses Gmail said don't exist are never mailed again.
+    const bounced = new Set((state.bounced_emails || []).map(normalizeEmail));
+
+    if (usesAppPassword()) {
+      try {
+        const fresh = await fetchBouncedAddresses(30);
+        fresh.forEach((address) => bounced.add(address));
+        console.log("Bounced addresses known: " + bounced.size);
+      } catch (error) {
+        console.warn("Could not read bounce notices: " + error.message);
+      }
+    }
+
+    for (const draft of outreach) {
+      if (draft.send_status !== "bounced" && bounced.has(normalizeEmail(draft.recipient_email))) {
+        outreach = updateOutreachStatus(outreach, draft.id, { send_status: "bounced" });
+      }
+    }
+
+    state.bounced_emails = [...bounced].sort();
+    saveState({ ...state, outreach });
 
     // Recipient-level guard: never email the same person again (for any job)
     // until the cooldown has passed.
@@ -240,6 +265,34 @@ async function main() {
         );
 
         break;
+      }
+
+      // Never mail an address that bounced, has no mail server, or that the
+      // contact's source page doesn't actually show.
+      // (Tests that run offline set CAREER_OPS_SKIP_RECIPIENT_CHECK=true.)
+      const check = process.env.CAREER_OPS_SKIP_RECIPIENT_CHECK === "true"
+        ? { ok: true }
+        : await verifyRecipient(
+        draft.recipient_email,
+        contactsById.get(draft.contact_id),
+        { bounced },
+      );
+
+      if (!check.ok) {
+        console.log(
+          "\n[" + (index + 1) + "/" + approvedDrafts.length + "] Not sending to " +
+            draft.recipient_email + " (" + check.reason + ")",
+        );
+
+        if (!dryRun) {
+          outreach = updateOutreachStatus(outreach, draft.id, {
+            send_status: check.reason === "BOUNCED_BEFORE" ? "bounced" : "blocked_unverified_email",
+            block_reason: check.reason,
+          });
+          saveState({ ...state, outreach, sent });
+        }
+
+        continue;
       }
 
       console.log(

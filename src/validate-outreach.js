@@ -261,9 +261,15 @@ function main() {
     const approved = [];
     const rejected = [];
 
+    // Final outcomes stay as they are: a draft that was sent, bounced or
+    // blocked for an unverified address is never turned back into "approved".
+    const FINAL = new Set(["sent", "bounced", "blocked_unverified_email"]);
+
     for (
       const draft of drafts
     ) {
+      if (FINAL.has(draft.send_status)) continue;
+
       const result =
         validateDraft(
           draft,
