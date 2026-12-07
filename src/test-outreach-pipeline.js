@@ -122,6 +122,8 @@ const env = {
   OUTREACH_COOLDOWN_DAYS: "365",
   // This test checks the standard-resume path; tailoring has its own test.
   TAILOR_RESUME: "false",
+  // Offline test: recipient checks (DNS + source page) have their own test.
+  CAREER_OPS_SKIP_RECIPIENT_CHECK: "true",
 };
 
 execFileSync(process.execPath, [path.join(__dirname, "validate-outreach.js")], {
