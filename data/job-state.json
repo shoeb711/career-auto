@@ -6638,9 +6638,9 @@
         "created_at": "2026-12-03T09:59:10.329Z"
       },
       "resume_tailoring_attempts": 2,
-      "contacts_discovered_at": "2026-12-05T13:41:21.903Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-09T18:50:28.484Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "6bbb091806096cc2",
@@ -6930,9 +6930,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-05T13:41:36.219Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-09T18:50:41.396Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "linkedin-876293401",
@@ -7064,9 +7064,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-04T14:19:14.738Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 1
+      "contacts_discovered_at": "2026-12-09T18:50:52.619Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 2
     },
     {
       "id": "linkedin-998237462",
@@ -7212,9 +7212,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-04T14:19:27.312Z",
+      "contacts_discovered_at": "2026-12-09T18:51:00.627Z",
       "contacts_found": 3,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 2
     },
     {
       "id": "linkedin-223498172",
@@ -7354,9 +7354,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-05T13:43:11.691Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 1
+      "contacts_discovered_at": "2026-12-09T18:51:06.014Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 2
     },
     {
       "id": "8b2ff42963ab7f59",
@@ -7943,9 +7943,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-06T14:05:14.853Z",
+      "contacts_discovered_at": "2026-12-09T18:51:17.844Z",
       "contacts_found": 3,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 2
     },
     {
       "id": "fe-riyadh-002",
@@ -8229,9 +8229,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-06T14:05:47.944Z",
-      "contacts_found": 4,
-      "contact_discovery_attempts": 1
+      "contacts_discovered_at": "2026-12-09T18:51:24.739Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 2
     },
     {
       "id": "fe-dubai-004",
@@ -9191,6 +9191,991 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4
+    },
+    {
+      "id": "0cc780c042818ec9",
+      "title": "Frontend Developer",
+      "company": "Datamatics Technologies",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "Full-time",
+      "employment_type": "Full-time",
+      "experience_required": "0–8 Years",
+      "description": "Seeking a passionate and skilled Frontend Developer to build modern, responsive, and high-performance web applications using JavaScript/TypeScript and frameworks like React or Next.js, with focus on scalable UI components.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "Webpack",
+        "Vite",
+        "HTML5",
+        "CSS3",
+        "Responsive Web Design",
+        "REST APIs",
+        "JSON",
+        "Git"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://datamaticstechnologies.applytojob.com/apply/t3lV7KaHz5/Frontend-Developer",
+      "source": "Datamatics Technologies Career Page",
+      "status": "relevant",
+      "discovered_at": "2026-12-09T18:09:45.788Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-09T18:11:49.116Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "Vite",
+        "Webpack",
+        "HTML5",
+        "CSS3",
+        "Responsive Web Design",
+        "REST APIs"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "This is a highly relevant role. The candidate's 5 years of experience in React and Next.js development, combined with their expertise in performance optimization and scalable UI components, makes them an ideal fit for the requirements outlined by Datamatics Technologies.",
+      "relevance_analysed_at": "2026-12-09T18:24:39.979Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Developer",
+        "summary": "Frontend Developer with 5 years of experience in React.js, Next.js, TypeScript, JavaScript, and Responsive Web Design. Built a production appointment booking platform with Next.js and React Hook Form, reducing API response times from 7–10 seconds to under 1 second. Delivered AI-powered CX analytics dashboards using Vite, ApexCharts, and Module Federation. Developed complex dynamic forms and CRUD operations for farm management and medical diagnostic systems. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Responsive Design",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Micro Frontends",
+              "Module Federation"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Vite",
+              "Webpack",
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Developer.pdf",
+        "created_at": "2026-12-09T18:29:12.388Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "9977b18eecafcf14",
+      "title": "Senior Front-End Developer",
+      "company": "BetFoc",
+      "location": "Dubai, UAE",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Seeking a Senior Front-End Developer to build dynamic web applications for the iGaming industry using React, Next.js, and TypeScript, with a focus on high-performance, scalable code and modern UI/UX principles.",
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "WebSockets",
+        "Binary protocols",
+        "Git"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.jobleads.com/ae/job/frontend-developer--dubai--e8b3694729b5bc171d433dd001257f742",
+      "source": "JobLeads",
+      "status": "rejected",
+      "discovered_at": "2026-12-09T18:09:45.788Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-09T18:11:49.116Z"
+    },
+    {
+      "id": "b7a8758eb0ce7328",
+      "title": "Full Stack Developer (Node.js & AI Integration)",
+      "company": "LOGINET GULF COMMERCIAL BROKERS L.L.C S.O.C",
+      "location": "Dubai International Financial Center",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "3–5 years",
+      "description": "Loginet is seeking a proactive Full Stack Developer to help build, maintain, and enhance internal platforms, customer-facing applications, and AI-powered business solutions. The role involves developing scalable web applications using Node.js, managing MongoDB and MySQL databases, designing responsive interfaces with Tailwind CSS, and implementing AI-powered solutions such as LLM integrations and intelligent automation. Responsibilities include building CRM/ERP systems, developing RESTful APIs, automating workflows, and collaborating with management to deliver production-ready features.",
+      "skills": [
+        "Node.js",
+        "JavaScript",
+        "TypeScript",
+        "MongoDB",
+        "MySQL",
+        "Tailwind CSS",
+        "HTML5",
+        "AI APIs (OpenAI, Claude)",
+        "RESTful APIs",
+        "Git",
+        "React.js",
+        "Next.js",
+        "AWS",
+        "Docker",
+        "CI/CD"
+      ],
+      "posted_date": "2026-12-08",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-08T14:15:05.000Z (listed as \"Just posted\")",
+      "job_url": "https://www.logi-net.com/careers",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:225690dcf3f69cd7",
+      "status": "relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=225690dcf3f69cd7",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-09T18:11:48.882Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-09T18:11:49.116Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "3–5 years experience",
+        "React.js",
+        "Next.js",
+        "JavaScript",
+        "TypeScript",
+        "Tailwind CSS",
+        "HTML5",
+        "Node.js",
+        "RESTful APIs",
+        "Docker",
+        "CI/CD",
+        "Full-time Dubai location"
+      ],
+      "missing_requirements": [
+        "MongoDB",
+        "MySQL",
+        "AWS",
+        "Explicit experience with OpenAI/Claude APIs"
+      ],
+      "relevance_reason": "The role matches the candidate's target roles, location (Dubai), experience level (5 years vs 3–5 required), and core technical skills in React, Next.js, TypeScript, Tailwind CSS, and Node.js.",
+      "relevance_analysed_at": "2026-12-09T18:24:39.979Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Full Stack Developer",
+        "summary": "Full Stack Developer with 5 years of experience in React.js, Next.js, TypeScript, and Node.js. Built AI-powered dashboards surfacing sentiment and service metrics, integrating complex data visualizations and responsive interfaces. Developed and maintained backend Report API and Calling Bot services in .NET, ensuring production-ready performance across 11 client environments. Delivered scalable web applications and dynamic forms, optimizing API response times and implementing secure authentication. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "Tailwind CSS",
+              "Responsive Design",
+              "Storybook",
+              "CSS3",
+              "SASS",
+              "Styled Components"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "Axios",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Accessibility (WCAG)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Production Support (11 client environments)",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "LLM APIs (Gemini)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Node.js",
+              "Express.js",
+              "MySQL",
+              "SQL",
+              "Python (Django REST Framework, early career)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-09T18:33:40.749Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "72d95978e659be78",
+      "title": "Senior Full Stack Developer",
+      "company": "TEKZONE INDUSTRIAL CONSTRUCTION COMPANY",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Permanent",
+      "experience_required": "8-10 years",
+      "description": "The Senior Full Stack Developer will design, build, and maintain end-to-end web modules for internal construction operations at TEKZONE INDUSTRIAL CONSTRUCTION COMPANY. Responsibilities include developing both frontend and backend layers for business and enterprise web applications, particularly ERP systems related to inventory, procurement, BOQ/costing, timesheets, and invoicing.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Angular",
+        "Vue",
+        "Node.js",
+        ".NET/C#",
+        "Python",
+        "API design",
+        "Relational databases",
+        "Git",
+        "Azure",
+        "AWS",
+        "GCP",
+        "CI/CD"
+      ],
+      "posted_date": "2026-12-08",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-08T14:15:05.000Z (listed as \"Just posted\")",
+      "job_url": "https://ae.indeed.com/viewjob?jk=5617f13d6c025770",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:5617f13d6c025770",
+      "status": "relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=5617f13d6c025770",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-09T18:11:48.882Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-09T18:11:49.116Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.75,
+      "matched_requirements": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Node.js",
+        ".NET/C#",
+        "Azure",
+        "CI/CD",
+        "API design"
+      ],
+      "missing_requirements": [
+        "Angular",
+        "Vue"
+      ],
+      "relevance_reason": "The candidate is a strong match for this role. Although the job asks for 8-10 years of experience and the candidate has 5, the candidate's specific experience with enterprise-grade applications, .NET/C# backend integration, and React frontend development makes them a highly qualified candidate for this full-stack position.",
+      "relevance_analysed_at": "2026-12-09T18:24:39.979Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "python",
+        "india": false,
+        "title": "Senior Full Stack Developer",
+        "summary": "Senior Full Stack Developer with 5 years of experience building web applications using React, TypeScript, JavaScript, ASP.NET Core (C#), and Python. Developed React interfaces and backend Report API services in ASP.NET Core (C#) across 11 client environments via Azure pipelines. Built operational CRUD application backends with Python, Django REST Framework, and SQL, designing REST endpoints and models. Contributed FastAPI endpoints and delivered responsive Next.js and React dashboards with secure API layers. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "Angular (maintenance)",
+              "Next.js",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Responsive Design",
+              "Micro Frontends",
+              "Storybook",
+              "Vite Module Federation",
+              "ApexCharts"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Context API",
+              "TanStack Query",
+              "Redux-Thunk",
+              "Zustand",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "GraphQL",
+              "Postman",
+              "Swagger",
+              "JWT Auth"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "Azure",
+              "CI/CD",
+              "Azure Pipelines",
+              "GitHub",
+              "GitLab",
+              "Docker (basic)",
+              "Vite",
+              "Webpack",
+              "npm",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Web Security (pen-test fixes)",
+              "Production Support (11 client environments)",
+              "Arabic & English Localization (i18n)",
+              "RTL/LTR",
+              "Core Web Vitals",
+              "OOP"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "ASP.NET Core (C#)",
+              "Node.js",
+              "Python (Django REST Framework, early career)",
+              "SQL",
+              "MySQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-09T18:39:45.625Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "0b99f5e0b9d5b792",
+      "title": "Full Stack Developer (Drupal, React, Node.js & DevOps - mandatory skills)",
+      "company": "Acme Services",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": "6+ years",
+      "description": "We are seeking a skilled and versatile Full Stack Developer to design, build, and maintain scalable web applications and enterprise CMS platforms. The role involves developing custom web applications using React JS, Node.js, and PHP/Drupal, designing PostgreSQL database schemas, and managing CI/CD pipelines and version control using Git. The candidate will support application deployments, configuration management, and troubleshooting across Dev, UAT, and Production environments, while collaborating with infrastructure and DevOps teams to optimize containerized deployments and server performance.",
+      "skills": [
+        "Drupal",
+        "React JS",
+        "Node.js",
+        "PHP",
+        "PostgreSQL",
+        "DevOps",
+        "Git",
+        "CI/CD",
+        "Linux",
+        "Apache",
+        "Nginx",
+        "Varnish",
+        "GitHub Copilot"
+      ],
+      "posted_date": "2026-12-08",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-08T14:15:05.000Z (listed as \"Just posted\")",
+      "job_url": "https://www.glassdoor.com/job-listing/full-stack-developer-drupal-react-node-js-devops-mandatory-skills-acme-services-JV_IC2204498_KO0,65_KE66,79.htm?jl=1010347276142",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:3e7187073c26f6aa",
+      "status": "relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=3e7187073c26f6aa",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-09T18:11:48.882Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-09T18:11:49.116Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.7,
+      "matched_requirements": [
+        "React JS",
+        "Node.js",
+        "CI/CD",
+        "Git",
+        "Full Stack Developer role"
+      ],
+      "missing_requirements": [
+        "Drupal",
+        "PHP",
+        "PostgreSQL",
+        "Linux/Apache/Nginx/Varnish"
+      ],
+      "relevance_reason": "The job is relevant as it matches the candidate's target role and core technology stack (React/Node.js). Although the job requires Drupal and PHP, which are not in the candidate's profile, the candidate's 5 years of experience and proven ability to work across the full stack (including Azure and CI/CD) make them a strong candidate for this position.",
+      "relevance_analysed_at": "2026-12-09T18:24:39.979Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Full Stack Developer",
+        "summary": "Full Stack Developer with 5 years of experience building scalable web applications using React JS, Node.js, PHP, and CI/CD pipelines. Built dynamic web applications backed by Node.js and Express REST APIs while optimizing PHP backend response times from 10s to under 1s. Maintained multi-client Azure CI/CD pipelines across 11 production environments and resolved application penetration-test vulnerabilities. Developed frontend architectures with TypeScript, Redux, and modern AI coding tools like GitHub Copilot. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React JS",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Responsive Design",
+              "Micro Frontends",
+              "Module Federation",
+              "Storybook",
+              "Headless UI",
+              "Styled Components",
+              "Cross-browser Compatibility"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "Redux-Thunk",
+              "Zustand",
+              "React Hooks",
+              "React Router"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "GraphQL",
+              "Apollo Client",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "CI/CD",
+              "Git",
+              "Azure Pipelines",
+              "Azure",
+              "Docker (basic)",
+              "GitHub",
+              "GitLab",
+              "Vite",
+              "Webpack",
+              "ESLint",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "Production Support (11 client environments)",
+              "Incident Troubleshooting",
+              "Web Security (pen-test fixes)",
+              "Performance Optimization",
+              "Agile/Scrum",
+              "Code Reviews",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Node.js",
+              "PHP",
+              "Express.js",
+              "ASP.NET Core (C#)",
+              "SQL",
+              "MySQL",
+              "FastAPI (contributed at Masdr)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-09T18:40:59.834Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "4c24a67696f56809",
+      "title": "AI and Full-Stack Developer",
+      "company": "Jobs for Humanity",
+      "location": "Saudi Arabia",
+      "work_mode": "Hybrid",
+      "employment_type": "Full time",
+      "experience_required": "5+ years",
+      "description": "The AI and Full-Stack Developer is a hands-on engineering role at Edge Services, focused on building, securing, and operating software products with AI at the core. Responsibilities include full-cycle product development (frontend, backend, data, AI), product support (incident response, monitoring, backup), and AI engineering (agent design, RAG, evaluation suites). The role requires implementing security measures like RBAC, data isolation, and secrets management, while maintaining engineering standards for CI/CD and automated testing. It involves collaborating with the Senior Solutions Architect and supporting sales with technical demonstrations. The candidate must handle both English and Arabic, as the products operate in both languages.",
+      "skills": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "PostgreSQL",
+        "React",
+        "TypeScript",
+        "RAG",
+        "LLM",
+        "Agent Orchestration",
+        "Prompt Design",
+        "Google Cloud",
+        "CI/CD",
+        "Containers",
+        "Asynchronous processing",
+        "WebSockets",
+        "RBAC",
+        "Secrets Management",
+        "Unit/Integration/E2E Testing"
+      ],
+      "posted_date": "2026-12-07",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Bayt Job Alert email received 2026-12-07T17:36:59.000Z (listed as \"17 hours ago\")",
+      "job_url": "https://jobs.smartrecruiters.com/jobsforhumanity/744000165534749",
+      "source": "Bayt Job Alert",
+      "alert_key": "bayt:75577011",
+      "status": "relevant",
+      "alert_url": "https://www.bayt.com/en/saudi-arabia/jobs/ai-and-full-stack-developer-75577011/",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-09T18:11:48.882Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-09T18:11:49.116Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.75,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "CI/CD",
+        "Unit/Integration/E2E Testing",
+        "Full-stack development experience",
+        "Arabic/English bilingual support"
+      ],
+      "missing_requirements": [
+        "Python",
+        "Django",
+        "RAG/LLM/Agent Orchestration"
+      ],
+      "relevance_reason": "The candidate is a strong match for this role. Although the backend stack (Python/Django) differs from the candidate's primary backend experience (.NET), the role is explicitly a full-stack position requiring React and TypeScript, which are the candidate's primary strengths. The candidate's experience with Arabic/English multilingual support and complex dashboard development aligns perfectly with the job's requirements.",
+      "relevance_analysed_at": "2026-12-09T18:24:39.979Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "python",
+        "india": false,
+        "title": "AI and Full-Stack Developer",
+        "summary": "AI and Full-Stack Developer with 5 years of experience in React, TypeScript, Python, and Django REST Framework. Built AI-powered call analysis dashboards with ApexCharts and contributed Python FastAPI endpoints to AI analytics services. Developed and maintained backend Report API and Calling Bot services in .NET, supporting production releases across 11 client environments. Implemented full Arabic/English localization with RTL layouts and i18next for bilingual platforms. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "TypeScript",
+              "Next.js",
+              "Tailwind CSS",
+              "ApexCharts",
+              "Storybook",
+              "Micro Frontends",
+              "Responsive Design",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman",
+              "WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Vitest",
+              "React Testing Library",
+              "Jest",
+              "Unit Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "Git",
+              "GitHub",
+              "GitLab",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "LLM APIs (Gemini)",
+              "AI Agents (Hermes)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "ASP.NET Core (C#)",
+              "SQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_AI_and_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-09T18:45:06.069Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "cbbffaa9c62a639f",
+      "title": "Full Stack Developer",
+      "company": "Intelmatix",
+      "location": "Riyadh - Saudi Arabia",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "1-5 years",
+      "description": "Intelmatix is looking for a motivated Full Stack Developer to join their engineering team in Riyadh to build AI-powered application software. The role involves designing, building, and maintaining AI-driven web applications end-to-end, from responsive user interfaces to secure back-end services and APIs. The developer will integrate large language models (LLMs), implement retrieval-augmented generation (RAG), and build chat interfaces and AI agents. Key responsibilities include developing and deploying web applications, ensuring responsive and accessible UIs with support for Arabic (RTL) and English layouts, designing database schemas, writing efficient queries, performing code reviews, writing automated tests, and contributing to CI/CD pipelines and cloud deployments. The developer will work in an Agile/Scrum environment and may mentor junior developers.",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Angular",
+        "Vue.js",
+        "Node.js",
+        "Express",
+        "NestJS",
+        "Java",
+        "Spring Boot",
+        ".NET",
+        "C#",
+        "Python",
+        "Django",
+        "FastAPI",
+        "PHP",
+        "Laravel",
+        "PostgreSQL",
+        "MySQL",
+        "SQL Server",
+        "MongoDB",
+        "Redis",
+        "RESTful API design",
+        "GraphQL",
+        "Git",
+        "Docker",
+        "CI/CD",
+        "GitHub Actions",
+        "GitLab CI",
+        "Azure DevOps",
+        "Jenkins",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "OpenAI API",
+        "Anthropic API",
+        "Azure OpenAI",
+        "RAG"
+      ],
+      "posted_date": "2026-12-07",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Naukrigulf Job Alert email received 2026-12-09T04:29:17.000Z (listed as \"2d\")",
+      "job_url": "https://larajobs.com/jobs/intelmatix-full-stack-developer-8733",
+      "source": "Naukrigulf Job Alert",
+      "alert_key": "naukrigulf:intelmatix|full stack developer",
+      "status": "relevant",
+      "alert_url": "https://ccs-tracking.naukrigulf.com?data=%7B%22deviceType%22%3A%22WEB%22%2C%22additionalParams%22%3A%7B%7D%2C%22communicationId%22%3A%226b18d91655e9a85378d161c7%22%2C%22clickPosition%22%3A15%2C%22communicationType%22%3A%22mail%22%2C%22templateId%22%3A%22ng-reco-mail-tmpl_v2%22%2C%22encRecipientId%22%3A%22412%3ARHc5tDLgElHzT%5C%2F1%2B0Lnt%5C%2F84rSl28daNOZN7oquiZ7aPJWmGMFQOK8w%3D%3D%22%2C%22userId%22%3A%2266684895%22%2C%22eventCode%22%3A%22ng_js_reco_mailer1%22%2C%22encEmail%22%3A%22a2751d74e34bda3f46012dd5f116b4b44b621c5371d5ca57c1e8d253e3fd919fb8197ded423be680%22%2C%22mailType%22%3A%22reco%22%2C%22recipientType%22%3A%22jobseeker%22%2C%22provider%22%3A%22EmailSmtpProviderDRNaukriGulf%22%2C%22mailerId%22%3A%22ng_js_reco_mailer1_20261209%22%2C%22appId%22%3A120%2C%22tenantId%22%3A%222%22%2C%22eventName%22%3A%22communicationClick%22%2C%22initTime%22%3A1796790550204%7D&redirect=https%3A%2F%2Fwww.naukrigulf.com%2Fnglogin%2Fuser%2FmailerLogin%3Fconmailer%3D42b09b9efbef5f7cf034d125b4a60ce4cb406ae1d7a113eb6a3d4c0b5a4e36e6%257C%7E%257Cc2hhaWtoc2hvZWI3MTFAZ21haWwuY29t%257C%252A%252A%252A%252A%257C1%257C%7E%7E%257C1797049753552%26rUrl%3Dhttps%3A%2F%2Fwww.naukrigulf.com%2Ffull-stack-developer-jobs-in-riyadh-saudi-arabia-in-intelmatix-1-to-5-years-n-cd-40001820-jid-071226501700%253Futm_medium%253Demail%2526utm_source%253Dreco%2526utm_campaign%253DrecoEmail%2526mailerId%253Dng_js_reco_mailer1_20261209%2526lang%253Den%2526filename%253D071226501700%2526jobPosition%253D12%2526utm_term%253D9%26utm_medium%3Demail%26utm_source%3Dreco%26utm_campaign%3DrecoEmail%26mailerId%3Dng_js_reco_mailer1_20261209%26lang%3Den%26filename%3D071226501700%26jobPosition%3D12%26utm_term%3D9",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-09T18:11:48.882Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-09T18:11:49.116Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "1-5 years of software development experience",
+        "React, JavaScript, and TypeScript",
+        "HTML5, CSS3, responsive and accessible UI development",
+        "Arabic (RTL) and English layout support",
+        "Node.js, Express, and .NET / C# backend capabilities",
+        "RESTful API design and integration",
+        "Docker, Azure, and CI/CD pipelines",
+        "Redis",
+        "Automated testing (Jest, React Testing Library, Vitest)",
+        "Code reviews and mentoring junior developers",
+        "Agile/Scrum environment experience"
+      ],
+      "missing_requirements": [
+        "Explicit hands-on experience with LLM integration, RAG architectures, and OpenAI/Anthropic APIs",
+        "Specific relational database schema design (PostgreSQL/MySQL/SQL Server)"
+      ],
+      "relevance_reason": "The role matches the candidate's experience level (5 years vs 1-5 years required), target job titles, location preference (Riyadh, Saudi Arabia), and technology stack (React, TypeScript, Node.js, .NET, Docker, Azure). The candidate's past work on an AI-powered customer service platform and Arabic RTL interfaces at Masdr provides direct domain and technical relevance.",
+      "relevance_analysed_at": "2026-12-09T18:24:39.979Z",
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "resume_tailoring_error": "The summary copies claims from the job description that are not in the experience bullets: Riyadh. Use only facts from the experience bullets."
+    },
+    {
+      "id": "20d72a8cbb45d864",
+      "title": "Full stack Developer (10+ yrs ) Flutter & Java",
+      "company": "Sphere IT Consultants DWC LLC",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "10+ years",
+      "description": "Sphere IT Consultants DWC LLC is seeking a talented and motivated Full Stack Developer to design, develop, and maintain scalable applications across web and mobile platforms. Responsibilities include building backend services using Spring Boot and cross-platform mobile applications using Flutter. The role involves integrating frontend and backend systems, collaborating with UI/UX designers and other engineers, writing clean, well-documented code, implementing RESTful APIs, and ensuring application reliability through testing, debugging, and performance tuning.",
+      "skills": [
+        "Spring Boot",
+        "Java",
+        "Flutter",
+        "Dart",
+        "REST APIs",
+        "JSON",
+        "Web Services",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "Git",
+        "CI/CD",
+        "Agile/Scrum"
+      ],
+      "posted_date": "2026-12-06",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Naukrigulf Job Alert email received 2026-12-08T03:22:38.000Z (listed as \"2d\")",
+      "job_url": "https://job-boards.greenhouse.io/sphereit/jobs/4680845008",
+      "source": "Naukrigulf Job Alert",
+      "alert_key": "naukrigulf:sphere it consultants dwc llc|full stack developer (10+ yrs ) flutter & java",
+      "status": "rejected",
+      "alert_url": "https://ccs-tracking.naukrigulf.com?data=%7B%22deviceType%22%3A%22WEB%22%2C%22additionalParams%22%3A%7B%7D%2C%22communicationId%22%3A%226b1777f6363cb40369916c67%22%2C%22clickPosition%22%3A10%2C%22communicationType%22%3A%22mail%22%2C%22templateId%22%3A%22ng-reco-mail-tmpl_v2%22%2C%22encRecipientId%22%3A%22412%3ARHc5tDLgElHzT%5C%2F1%2B0Lnt%5C%2F84rSl28daNOZN7oquiZ7aPJWmGMFQOK8w%3D%3D%22%2C%22userId%22%3A%2266684895%22%2C%22eventCode%22%3A%22ng_js_reco_mailer1%22%2C%22encEmail%22%3A%22a2751d74e34bda3f46012dd5f116b4b44b621c5371d5ca57c1e8d253e3fd919fb8197ded423be680%22%2C%22mailType%22%3A%22reco%22%2C%22recipientType%22%3A%22jobseeker%22%2C%22provider%22%3A%22EmailSmtpProviderDRNaukriGulf%22%2C%22mailerId%22%3A%22ng_js_reco_mailer1_20261208%22%2C%22appId%22%3A120%2C%22tenantId%22%3A%222%22%2C%22eventName%22%3A%22communicationClick%22%2C%22initTime%22%3A1796700150183%7D&redirect=https%3A%2F%2Fwww.naukrigulf.com%2Fnglogin%2Fuser%2FmailerLogin%3Fconmailer%3Db544ecff7560dd20055d0c983b250afe31d8dccb461654b20820d2cc0ce90349%257C%7E%257Cc2hhaWtoc2hvZWI3MTFAZ21haWwuY29t%257C%252A%252A%252A%252A%257C1%257C%7E%7E%257C1796959354789%26rUrl%3Dhttps%3A%2F%2Fwww.naukrigulf.com%2Ffull-stack-developer-flutter-java-jobs-in-dubai-uae-in-sphere-it-consultants-dwc-llc-10-to-12-years-n-cd-182621-jid-051226000035%253Futm_medium%253Demail%2526utm_source%253Dreco%2526utm_campaign%253DrecoEmail%2526mailerId%253Dng_js_reco_mailer1_20261208%2526lang%253Den%2526filename%253D051226000035%2526jobPosition%253D6%2526utm_term%253D9%26utm_medium%3Demail%26utm_source%3Dreco%26utm_campaign%3DrecoEmail%26mailerId%3Dng_js_reco_mailer1_20261208%26lang%3Den%26filename%3D051226000035%26jobPosition%3D6%26utm_term%3D9",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-09T18:11:48.882Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-09T18:11:49.116Z"
     }
   ],
   "contacts": [
@@ -73119,15 +74104,15 @@
       "job_id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
       "name": "Karan Pinto",
       "role": "Studio Director, Chief Technology & Growth Officer",
-      "company": "The Utopia Venture Platform",
+      "company": "The Utopia Studio",
       "email": null,
       "linkedin_url": "https://www.linkedin.com/in/karanpinto/",
-      "source_url": "https://utopia-capital.co",
-      "source": "Utopia Capital Official Website",
-      "contact_type": "hiring_manager",
+      "source_url": "https://www.utopia-capital.co/",
+      "source": "Official company website (The Utopia Venture Platform)",
+      "contact_type": "engineering_manager",
       "email_verified": false,
-      "evidence": "Karan Pinto is listed as Studio Director and Chief Technology & Growth Officer at The Utopia Studio. As a Studio Director, he is a primary hiring authority for engineering roles within the studio.",
-      "status": "validated",
+      "evidence": "Karan Pinto is listed as Studio Director and Chief Technology & Growth Officer at The Utopia Studio, which manages the venture platform. As a leader overseeing technology and growth, he is highly relevant to a Founding Product Engineer role.",
+      "status": "discovered",
       "validation_reason": null
     },
     {
@@ -73449,6 +74434,201 @@
       "evidence": "Gurjyot Singh is a Senior Engineering Manager | KYC at Binance since February 2023, based in Singapore. His email gurjyot.singh@binance.com is verified as the most updated email found in 2026. He works on KYC and compliance initiatives at Binance, scaling systems to support next billion users and optimizing AI-driven verification processes. He previously led engineering teams at Grab, worked on communication platform handling 300M+ daily messages, and has AWS Certified Solutions Architect and Certified Scrum Master certifications. His LinkedIn profile shows current role at Binance, previous roles at OKX, Grab, Snapdeal, and Amadeus Labs.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "f4e1b09966ec4691",
+      "job_id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "name": "Abdelrahman Mattar",
+      "role": "Founding Engineer",
+      "company": "The Utopia Studio",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/abdelrahman-mattar/",
+      "source_url": "https://www.utopia-capital.co/",
+      "source": "Official company website (The Utopia Venture Platform)",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Abdelrahman Mattar is a Founding Engineer at The Utopia Studio. As a current engineer in the same team the candidate is applying for, he is a highly relevant contact.",
+      "status": "discovered"
+    },
+    {
+      "id": "580e94a0a340b36f",
+      "job_id": "8011f5d3-1279-4206-92b3-5a4c01a98c89",
+      "name": "James Cannan",
+      "role": "Founding Engineer",
+      "company": "The Utopia Studio",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/jamescannan/",
+      "source_url": "https://www.utopia-capital.co/",
+      "source": "Official company website (The Utopia Venture Platform)",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "James Cannan is a Founding Engineer at The Utopia Studio, holding a PhD in Computer Science and working on rapid prototyping and AI/automation, making him a relevant peer contact for this role.",
+      "status": "discovered"
+    },
+    {
+      "id": "1a0c991bc6584ea1",
+      "job_id": "linkedin-876293401",
+      "name": "Charles de Puybaudet",
+      "role": "Technical Talent Acquisition Specialist",
+      "company": "Chalhoub Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/charles-de-puybaudet-9a5051204",
+      "source_url": "https://linkedin.com/in/charles-de-puybaudet-9a5051204",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Charles de Puybaudet is listed as a Technical Talent Acquisition Specialist at Chalhoub Group, which is directly relevant to the Senior Frontend Developer job opening.",
+      "status": "discovered"
+    },
+    {
+      "id": "b4c8113f63bf71be",
+      "job_id": "linkedin-876293401",
+      "name": "Joelle El Hajj",
+      "role": "Talent Acquisition Manager",
+      "company": "Chalhoub Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/joelle-el-hajj-5977b064",
+      "source_url": "https://linkedin.com/in/joelle-el-hajj-5977b064",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Joelle El Hajj is a Talent Acquisition Manager at Chalhoub Group, managing recruitment across regional roles.",
+      "status": "discovered"
+    },
+    {
+      "id": "f074c7e1c3fd8ab8",
+      "job_id": "linkedin-998237462",
+      "name": "Kagiso Rangaka",
+      "role": "Manager, Talent Acquisition (Tech)",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/kagisorangaka",
+      "source_url": "https://linkedin.com/in/kagisorangaka",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Kagiso Rangaka is a Talent Acquisition Manager (Tech) at Talabat based in Dubai, currently active in recruiting for engineering roles, as shown on their official LinkedIn profile.",
+      "status": "discovered"
+    },
+    {
+      "id": "d5171c4e733eaa92",
+      "job_id": "linkedin-998237462",
+      "name": "Thierry Lunetta",
+      "role": "Snr Manager Tech & Product Talent Acquisition",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/thierry-lunetta",
+      "source_url": "https://linkedin.com/in/thierry-lunetta",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Thierry Lunetta is the Senior Manager of Tech & Product Talent Acquisition at Talabat, as listed on their professional LinkedIn profile.",
+      "status": "discovered"
+    },
+    {
+      "id": "4a1158c30c1b3272",
+      "job_id": "linkedin-998237462",
+      "name": "Samir Mohamed",
+      "role": "Engineering Manager",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/samir-mohamed-a811a7b7",
+      "source_url": "https://linkedin.com/in/samir-mohamed-a811a7b7",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Samir Mohamed is an Engineering Manager at Talabat currently leading cross-functional teams including frontend engineers, as detailed on his professional LinkedIn profile.",
+      "status": "discovered"
+    },
+    {
+      "id": "1283ce05dbe47aa7",
+      "job_id": "fe-dubai-001",
+      "name": "Joe Merhej",
+      "role": "Senior Software Engineering Manager",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/joemerhej",
+      "source_url": "https://linkedin.com/in/joemerhej",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Senior Software Engineering Manager at Careem in Dubai, managing Mobile teams including Discovery + Ads and Global Experiences, which are highly relevant to the Senior Frontend Engineer position.",
+      "status": "discovered"
+    },
+    {
+      "id": "49f3aa93a51738f7",
+      "job_id": "fe-dubai-001",
+      "name": "Yogita Sharma",
+      "role": "Senior Software Engineering Manager",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/yogita-sharma-83400b55",
+      "source_url": "https://linkedin.com/in/yogita-sharma-83400b55",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Senior Software Engineering Manager at Careem in Dubai, leading Grocery, Global Search & Search Platform Teams, relevant for scalable web and frontend-heavy search architectures.",
+      "status": "discovered"
+    },
+    {
+      "id": "59dd1b5f0d2f8524",
+      "job_id": "fe-dubai-001",
+      "name": "Salman Shaikh",
+      "role": "Senior Engineering Manager",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/salman-shaikh92",
+      "source_url": "https://linkedin.com/in/salman-shaikh92",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Senior Engineering Manager at Careem in Dubai, managing the Payments Platform and previously the Super App wallet migration and ride-hailing/delivery verticals.",
+      "status": "discovered"
+    },
+    {
+      "id": "7af8814e04dfe316",
+      "job_id": "fe-doha-003",
+      "name": "Hamad Al Nuaimi",
+      "role": "Senior Manager Talent Sourcing & Succession Planning",
+      "company": "Ooredoo Qatar",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/hamad-al-nuaimi-cipd-833123159",
+      "source_url": "https://linkedin.com/in/hamad-al-nuaimi-cipd-833123159",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Hamad Al Nuaimi serves as the Senior Manager of Talent Sourcing & Succession Planning at Ooredoo Qatar, overseeing recruitment strategies and hiring processes.",
+      "status": "discovered"
+    },
+    {
+      "id": "161da4bf5591be58",
+      "job_id": "fe-doha-003",
+      "name": "Shahid Karangadan",
+      "role": "Talent Sourcing Specialist",
+      "company": "Ooredoo Qatar",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://www.zoominfo.com/p/Shahid-Karangadan/1930967816",
+      "source": "ZoomInfo",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Shahid Karangadan is listed as a Talent Sourcing Specialist (Recruitment & Selection) at Ooredoo Qatar, responsible for identifying and attracting technical talent.",
+      "status": "discovered"
+    },
+    {
+      "id": "f8989410c7b9f2af",
+      "job_id": "fe-doha-003",
+      "name": "Darine El Bizri",
+      "role": "Group Talent Acquisition Manager",
+      "company": "Ooredoo Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/darine-el-bizri",
+      "source_url": "https://linkedin.com/in/darine-el-bizri",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Darine El Bizri is the Group Talent Acquisition Manager at Ooredoo Group, managing talent strategy and executive recruitment.",
+      "status": "discovered"
     }
   ],
   "outreach": [
@@ -111834,6 +113014,110 @@
     {
       "id": "imap:1883932870322228158",
       "processed_at": "2026-12-07T15:56:58.571Z"
+    },
+    {
+      "id": "imap:1883933606362938814",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883938890696885104",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883939819392197542",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883946441950951402",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883976665875102029",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883981550476998191",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883984190169132929",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883991740339567503",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1883999289657177522",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884004132473032362",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884005309382614115",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884006837693403132",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884014391040083513",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884017713791951402",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884019299070107048",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884021939437855117",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884071455464514074",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884074784752010132",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884082336202245541",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884088006011400756",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884089884553198744",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884097436971342186",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884103773615942031",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884104515751529297",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884116139285986846",
+      "processed_at": "2026-12-09T18:11:49.009Z"
+    },
+    {
+      "id": "imap:1884117289304201667",
+      "processed_at": "2026-12-09T18:11:49.009Z"
     }
   ],
   "bounced_emails": [
