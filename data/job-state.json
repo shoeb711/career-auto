@@ -3684,10 +3684,10 @@
       "title": "Software Engineer - Frontend",
       "company": "AI71",
       "location": "Abu Dhabi, UAE",
-      "work_mode": "On-site",
-      "employment_type": "Full-time",
+      "work_mode": null,
+      "employment_type": null,
       "experience_required": "8+ years",
-      "description": "Frontend engineering role for AI-powered applications using React/Vue/Next.js. Build responsive interfaces, integrate APIs, optimize performance and accessibility.",
+      "description": "Design, develop, and enhance user interfaces for AI-powered applications, collaborating with backend, UX/UI, and ML engineers.",
       "skills": [
         "React",
         "Vue.js",
@@ -3697,13 +3697,11 @@
         "CSS",
         "JavaScript",
         "TypeScript",
-        "REST APIs",
+        "RESTful APIs",
         "GraphQL",
         "WebSockets",
         "Jest",
-        "Cypress",
-        "Git",
-        "CI/CD"
+        "Cypress"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -3712,8 +3710,140 @@
       "posting_time_verified": false,
       "posting_source_evidence": null,
       "job_url": "https://job-boards.eu.greenhouse.io/ai71jobs/jobs/4830182101",
-      "source": "Greenhouse",
-      "status": "discovered"
+      "source": "Greenhouse ATS",
+      "status": "relevant",
+      "rechecked": true,
+      "discovered_at": "2026-12-11T21:09:59.031Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-11T21:10:31.544Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.75,
+      "matched_requirements": [
+        "Frontend engineering focus",
+        "React",
+        "Next.js",
+        "JavaScript",
+        "TypeScript",
+        "HTML5",
+        "CSS",
+        "RESTful APIs",
+        "Jest",
+        "Experience building user interfaces for AI-powered applications",
+        "UAE location (Abu Dhabi / Dubai)"
+      ],
+      "missing_requirements": [
+        "8+ years of experience (candidate has ~5 years)",
+        "Vue.js",
+        "Angular",
+        "GraphQL",
+        "WebSockets",
+        "Cypress"
+      ],
+      "relevance_reason": "The role aligns strongly with the candidate's target role, primary frontend tech stack (React, Next.js, TypeScript), domain experience building AI-powered application UIs, and UAE location. While the job requests 8+ years of experience compared to the candidate's 5 years, the role scope and technical responsibilities are a substantial match.",
+      "relevance_analysed_at": "2026-12-11T21:14:44.823Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Software Engineer",
+        "summary": "Software Engineer with 5 years of experience engineering web applications using React, Next.js, TypeScript, JavaScript, HTML5, and CSS. Built React and ApexCharts dashboards for AI-powered call analysis, surfacing sentiment, customer satisfaction, and resolution rates. Delivered modular micro-frontends via Vite Module Federation, integrated RESTful APIs and GraphQL, and built responsive forms with full RTL localization. Based in Dubai, available immediately and open to relocating to Abu Dhabi.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS",
+              "Tailwind CSS",
+              "Micro Frontends",
+              "Module Federation",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Storybook",
+              "ApexCharts",
+              "Angular (maintenance)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks",
+              "Redux-Thunk",
+              "Zustand"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "RESTful APIs",
+              "GraphQL",
+              "WebSockets",
+              "React Hook Form",
+              "Zod",
+              "Axios",
+              "Apollo Client",
+              "Formik",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "React Testing Library",
+              "Vitest",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "Vite",
+              "Webpack",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Arabic & English Localization (i18n)",
+              "RTL/LTR",
+              "Code Splitting",
+              "Agile/Scrum",
+              "Accessibility (WCAG)",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "LLM APIs (Gemini)",
+              "Mentoring",
+              "Code Reviews"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Software_Engineer.pdf",
+        "created_at": "2026-12-11T21:15:52.256Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-11T21:19:20.558Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1
     },
     {
       "id": "6e96922171d8cf44",
@@ -7064,9 +7194,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-09T18:50:52.619Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-11T21:19:26.680Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "linkedin-998237462",
@@ -7212,9 +7342,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-09T18:51:00.627Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-11T21:19:37.702Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "linkedin-223498172",
@@ -7354,9 +7484,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-09T18:51:06.014Z",
-      "contacts_found": 0,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-11T21:19:49.813Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "8b2ff42963ab7f59",
@@ -7943,9 +8073,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-09T18:51:17.844Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-11T21:20:23.611Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "fe-riyadh-002",
@@ -8229,9 +8359,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-09T18:51:24.739Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-11T21:20:36.776Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "fe-dubai-004",
@@ -10347,7 +10477,10 @@
         "created_at": "2026-12-10T20:04:39.672Z"
       },
       "resume_tailoring_attempts": 1,
-      "resume_tailoring_version": 4
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-11T21:20:46.839Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 1
     },
     {
       "id": "2",
@@ -10595,6 +10728,540 @@
       "discovered_at": "2026-12-10T19:58:10.699Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
       "validated_at": "2026-12-10T19:58:13.421Z"
+    },
+    {
+      "id": "dff30839018986ca",
+      "title": "Senior Frontend Engineer (Next.js 16 & React 19)",
+      "company": "ZeroQueries",
+      "location": "Riyadh, Saudi Arabia / Remote",
+      "work_mode": "Remote / Hybrid",
+      "employment_type": "Full-time",
+      "experience_required": "5+ Years",
+      "description": "Architect high-performance web applications using Next.js 16 App Router, React 19 Server Components, and Tailwind CSS v4, focusing on conversational UI components and interactive data visualizations.",
+      "skills": [
+        "Next.js 16",
+        "React 19",
+        "Tailwind CSS v4",
+        "TypeScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://zeroqueries.com/careers",
+      "source": "ZeroQueries Official Careers Page",
+      "status": "relevant",
+      "discovered_at": "2026-12-11T21:09:59.031Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-11T21:10:31.544Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.9,
+      "matched_requirements": [
+        "5+ Years experience",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Interactive data visualizations",
+        "High-performance web application development"
+      ],
+      "missing_requirements": [
+        "Explicit Next.js 16 and React 19 release-specific experience"
+      ],
+      "relevance_reason": "Exceptional alignment across technical stack (React, Next.js, TypeScript, Tailwind CSS), role focus (Senior Frontend Engineer), required experience level (5 years), and key responsibilities including data visualizations and performance optimization.",
+      "relevance_analysed_at": "2026-12-11T21:14:44.823Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience building high-performance web applications using Next.js, React, TypeScript, and Tailwind CSS. Built interactive data visualization dashboards with React and ApexCharts to surface AI call analytics, customer sentiment, and efficiency metrics. Engineered production booking flows and reusable Tailwind UI components with Next.js, React Hook Form, and Zod, delivering full Arabic and English RTL localization. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "Next.js",
+              "React",
+              "TypeScript",
+              "Tailwind CSS",
+              "ApexCharts",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Responsive Design",
+              "Micro Frontends",
+              "Storybook",
+              "Headless UI",
+              "Module Federation",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "TanStack Query",
+              "Redux Toolkit",
+              "Context API",
+              "React Hooks",
+              "Redux",
+              "Zustand",
+              "React Router",
+              "Redux-Thunk"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "REST APIs",
+              "GraphQL",
+              "Axios",
+              "Formik",
+              "Yup",
+              "Apollo Client",
+              "SSE/WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Vitest",
+              "Jest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "Vite",
+              "Webpack",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "SonarQube",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Core Web Vitals",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "i18next",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "Agile/Scrum",
+              "Code Reviews"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-11T21:17:14.517Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-11T21:20:58.625Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "a27609d5c94f84c6",
+      "title": "Senior Frontend Engineer",
+      "company": "Halian",
+      "location": "Abu Dhabi, UAE",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Lead frontend development of premium, data-intensive user experiences including high-level executive risk dashboards, interactive 3D geospatial risk maps, and conversational AI assistant interfaces.",
+      "skills": [
+        "React (v19)",
+        "TypeScript",
+        "TanStack Router",
+        "TanStack Query",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3",
+        "Three.js",
+        "React Three Fiber",
+        "MapLibre GL",
+        "Mapbox",
+        "Apache ECharts",
+        "D3.js",
+        "Node.js",
+        "NestJS",
+        "RESTful API",
+        "WebSockets",
+        "Zustand",
+        "Redux Toolkit",
+        "React Query",
+        "OAuth2",
+        "JWT"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://halian.com/jobs/senior-frontend-engineer-241142",
+      "source": "Halian Careers Page",
+      "status": "relevant",
+      "discovered_at": "2026-12-11T21:09:59.031Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-11T21:10:31.544Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "TanStack Router",
+        "TanStack Query",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3",
+        "Apache ECharts",
+        "D3.js",
+        "Node.js",
+        "RESTful API",
+        "Redux Toolkit",
+        "JWT",
+        "Data-intensive executive dashboard UI development",
+        "AI interface development"
+      ],
+      "missing_requirements": [
+        "Three.js",
+        "React Three Fiber",
+        "MapLibre GL",
+        "Mapbox",
+        "NestJS",
+        "Zustand",
+        "WebSockets",
+        "OAuth2"
+      ],
+      "relevance_reason": "The role is highly relevant due to strong alignment in core technologies (React, TypeScript, TanStack, ECharts, D3.js), location compatibility (Abu Dhabi, UAE), and proven experience in building complex data visualization dashboards and AI-integrated frontends.",
+      "relevance_analysed_at": "2026-12-11T21:14:44.823Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience building data-intensive web applications using React, TypeScript, TanStack Query, and Tailwind CSS. Built analytics dashboards with ApexCharts on AI-powered call analysis, surfacing sentiment, efficiency metrics, and resolution rates. Delivered micro-frontend architectures with Vite Module Federation, managed complex state with Redux Toolkit, and integrated REST APIs with token authentication. Based in Dubai, available immediately and open to relocating to Abu Dhabi.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "Tailwind CSS",
+              "HTML5",
+              "CSS3",
+              "Next.js",
+              "JavaScript (ES6+)",
+              "ApexCharts",
+              "Micro Frontends",
+              "Module Federation",
+              "Responsive Design",
+              "Storybook",
+              "Headless UI",
+              "Styled Components",
+              "React Table"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "TanStack Query",
+              "Zustand",
+              "Redux Toolkit",
+              "TanStack Router",
+              "Redux-Thunk",
+              "Context API",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "RESTful APIs",
+              "WebSockets",
+              "JWT Auth",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "GraphQL",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "Vite",
+              "Webpack",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Core Web Vitals",
+              "Web Security (pen-test fixes)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Arabic & English Localization (i18n)",
+              "RTL/LTR",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "LLM APIs (Gemini)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-11T21:19:12.629Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-11T21:21:06.521Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "ec0a79714e60d3f9",
+      "title": "Senior Engineer - Frontend",
+      "company": "Inception",
+      "location": "Abu Dhabi, UAE",
+      "work_mode": null,
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Design, develop, and optimize web applications focusing on user experience, scalability, and performance for AI-powered platforms.",
+      "skills": [
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "Vue.js",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Redux",
+        "Zustand",
+        "Context API",
+        "REST APIs",
+        "GraphQL",
+        "WebSockets",
+        "SSE",
+        "Jest",
+        "React Testing Library",
+        "Playwright",
+        "Cypress"
+      ],
+      "posted_date": "2026-10-14",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Posted 14 Oct 2026",
+      "job_url": "https://jobsduniya.ae/jobs/a3c2f745-5ea8-44f8-b506-d5945b6ef9fd",
+      "source": "JobsDuniya",
+      "status": "rejected",
+      "discovered_at": "2026-12-11T21:09:59.031Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-11T21:10:31.544Z"
+    },
+    {
+      "id": "5d4c696faff79b74",
+      "title": "AI Full-Stack Engineer - Corporate Information System - CIS",
+      "company": "ByteDance",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Regular",
+      "experience_required": "1+ years",
+      "description": "The Corporate Information System (CIS) department at ByteDance plans and develops internal enterprise systems, tools, and AI-driven applications for employees and business units worldwide (HR, finance, procurement, etc.). This role focuses on the AI-native transformation of these systems, building enterprise-grade agent ecosystems, and AI Coding solutions. Responsibilities include: delivering end-to-end full-stack features for business systems and AI-native products; building high-performance web applications; developing backend APIs, service logic, and system integrations; and contributing to the development of AI Agent capabilities and engineering implementation. Candidates are expected to take ownership from implementation through release, monitoring, and troubleshooting, while collaborating across frontend, backend, and AI disciplines.",
+      "skills": [
+        "Golang",
+        "Java",
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Vue",
+        "Distributed Systems",
+        "AI Agents",
+        "LLM Applications",
+        "RAG",
+        "Prompt Engineering"
+      ],
+      "posted_date": "2026-12-11",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-11T13:30:35.000Z (listed as \"Just posted\")",
+      "job_url": "https://joinbytedance.com/search/7717266495273863429",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:c222506dd8b8a61f",
+      "status": "rejected",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=c222506dd8b8a61f",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-11T21:10:31.375Z",
+      "rejection_reason": "EMPLOYMENT_TYPE_NOT_ALLOWED",
+      "validated_at": "2026-12-11T21:10:31.544Z"
+    },
+    {
+      "id": "84d8c826850ca8df",
+      "title": "Full Stack Developer (AI-Assisted Development)",
+      "company": "Vesta Care",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "3+ years",
+      "description": "Vesta Care is seeking a Full Stack Developer to lead the development cycle for multiple digital products across different industries. The role involves turning briefs and rough ideas into technical blueprints, then building, shipping, and maintaining web apps, platforms, landing pages, and internal tools end to end. A core part of the workflow is utilizing AI coding tools (Claude Code, OpenAI Codex) to speed up development, alongside reviewing, testing, and debugging the generated code. Key responsibilities include setting up infrastructure (hosting, CI/CD, databases, monitoring, backups), integrating third-party APIs (payments, messaging, CRM, analytics, LLMs), prototyping new product ideas, and ensuring system security and performance.",
+      "skills": [
+        "Full-stack development",
+        "AI coding tools (Claude Code, OpenAI Codex)",
+        "AWS/GCP/Azure",
+        "Docker",
+        "Git",
+        "CI/CD",
+        "Linux",
+        "LLM APIs",
+        "Web development"
+      ],
+      "posted_date": "2026-12-11",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-11T13:30:35.000Z (listed as \"Just posted\")",
+      "job_url": "https://ae.indeed.com/viewjob?jk=cc2acebd003da473",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:7ee1dfe831199d8c",
+      "status": "not_relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=7ee1dfe831199d8c",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-11T21:10:31.375Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-11T21:10:31.544Z",
+      "relevance": "not_relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "Full-stack / Web development",
+        "Azure (from AWS/GCP/Azure)",
+        "Docker",
+        "CI/CD",
+        "Git"
+      ],
+      "missing_requirements": [
+        "AI coding tools (Claude Code, OpenAI Codex)",
+        "Linux system administration",
+        "LLM APIs integration",
+        "Infrastructure setup (hosting, databases, monitoring, backups)"
+      ],
+      "relevance_reason": "The role is an AI-assisted full-stack and infrastructure-heavy position without a dedicated focus on frontend development or React/TypeScript technologies.",
+      "relevance_analysed_at": "2026-12-11T21:14:44.823Z"
+    },
+    {
+      "id": "e449ed49fe6647b6",
+      "title": "Full Stack Engineer (Python / React) with Agentic AI Experience",
+      "company": "Intelligence Experts",
+      "location": "Qatar · Doha",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Seeking an experienced Full Stack Engineer with 5+ years of experience to design, develop, and deploy production-grade AI applications for the pharmaceutical industry. The role involves working with Python, React, Agentic AI, and RAG. Responsibilities include building backend services (FastAPI), responsive frontend (React), developing Agentic AI systems (LangGraph, LangChain), implementing RAG pipelines, managing multi-agent workflows, integrating LLMs, and optimizing performance. Must be able to take ownership of features from design to production.",
+      "skills": [
+        "Python",
+        "React",
+        "Agentic AI",
+        "Retrieval-Augmented Generation (RAG)",
+        "FastAPI",
+        "REST APIs",
+        "TypeScript",
+        "JavaScript",
+        "LangGraph",
+        "LangChain",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "OpenAI",
+        "Anthropic",
+        "AWS Bedrock"
+      ],
+      "posted_date": "2026-12-09",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Bayt Job Alert email received 2026-12-11T14:56:32.000Z (listed as \"2 days ago\")",
+      "job_url": "https://qatar.fr/emploi/full-stack-engineer-python-react-with-agentic-ai-experience-intelligence-experts/",
+      "source": "Bayt Job Alert",
+      "alert_key": "bayt:5512038",
+      "status": "not_relevant",
+      "alert_url": "https://www.bayt.com/en/qa-1-0/jobs/full-stack-engineer-python-react-with-agentic-ai-experience-5512038/",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-11T21:10:31.375Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-11T21:10:31.544Z",
+      "relevance": "not_relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "REST APIs",
+        "Docker",
+        "CI/CD"
+      ],
+      "missing_requirements": [
+        "Python",
+        "Agentic AI",
+        "Retrieval-Augmented Generation (RAG)",
+        "FastAPI",
+        "LangGraph",
+        "LangChain",
+        "SQL / PostgreSQL",
+        "LLM integrations (OpenAI, Anthropic, AWS Bedrock)"
+      ],
+      "relevance_reason": "Although the job mentions React, it is primarily a Python-based Agentic AI and backend engineering role with heavy emphasis on RAG pipelines and multi-agent workflows, making it not relevant to a frontend-focused profile.",
+      "relevance_analysed_at": "2026-12-11T21:14:44.823Z"
     }
   ],
   "contacts": [
@@ -40208,7 +40875,7 @@
       "source": "LinkedIn",
       "contact_type": "recruiter",
       "email_verified": false,
-      "evidence": "Profile states 'Senior Technical Recruiter @ AI71' (Apr 2025 - Present), recruiting for SWE/GenAI/LLM/ML roles at AI71, Abu Dhabi. Reposts AI71 engineering hiring posts.",
+      "evidence": "Alex Frohlick is listed as a Senior Technical Recruiter at AI71 on LinkedIn, actively recruiting for Software Engineering roles.",
       "status": "validated",
       "validation_reason": null
     },
@@ -40216,15 +40883,15 @@
       "id": "8a944f35f22a979d",
       "job_id": "5480a2466030069e",
       "name": "Shane Edwards",
-      "role": "Senior Recruiter / Talent Acquisition",
+      "role": "Senior Talent Partner",
       "company": "AI71",
       "email": null,
       "linkedin_url": "https://linkedin.com/in/shane-edwards-68849010b",
       "source_url": "https://linkedin.com/in/shane-edwards-68849010b",
       "source": "LinkedIn",
-      "contact_type": "talent_acquisition",
+      "contact_type": "recruiter",
       "email_verified": false,
-      "evidence": "LinkedIn: 'Senior Talent Partner - ai71 (Current)... specialize in hiring... across EMEA and Middle East... driving full-cycle hiring for Software Engineers, Engineering Managers, and Staff Engineers.' No public email verified.",
+      "evidence": "Shane Edwards is listed as a Senior Talent Partner at AI71 on LinkedIn, specializing in hiring for tech roles.",
       "status": "validated",
       "validation_reason": null
     },
@@ -43521,7 +44188,7 @@
       "source": "LinkedIn",
       "contact_type": "talent_acquisition",
       "email_verified": false,
-      "evidence": "Profile lists 'Senior Manager Talent Acquisition - ai71' (Jun 2026 - Present), heading TA at AI71 with growth plan; previously Talent Acquisition at MGX (Abu Dhabi).",
+      "evidence": "Thomas Bennett is the Senior Manager of Talent Acquisition at AI71, leading the recruitment function for the company.",
       "status": "validated",
       "validation_reason": null
     },
@@ -75285,6 +75952,230 @@
       "evidence": "The official CAMB.AI LinkedIn page lists help@camb.ai as a contact email for the company.",
       "status": "rejected",
       "validation_reason": "EMAIL_NOT_VERIFIED"
+    },
+    {
+      "id": "e41f82963f08991d",
+      "job_id": "linkedin-876293401",
+      "name": "Daniel Rosiak",
+      "role": "Director of Software Engineering",
+      "company": "Chalhoub Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/daniel-rosiak",
+      "source_url": "https://linkedin.com/in/daniel-rosiak",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Daniel Rosiak is the Director of Software Engineering at Chalhoub Group, directly overseeing engineering organizations and software development teams that include digital commerce, which is the team responsible for the Senior Frontend Developer role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "d8dec2f30848ee85",
+      "job_id": "linkedin-876293401",
+      "name": "Rowan Farah",
+      "role": "Director Talent Acquisition",
+      "company": "Chalhoub Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/rowan-farah-a274b7bb",
+      "source_url": "https://linkedin.com/in/rowan-farah-a274b7bb",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Rowan Farah is the Director of Talent Acquisition at Chalhoub Group, responsible for leading recruitment strategies and hiring practices for commercial roles across the GCC, including Dubai.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "878e018eff19b398",
+      "job_id": "linkedin-876293401",
+      "name": "Nancy Dagher",
+      "role": "Global Talent Acquisition Director",
+      "company": "Chalhoub Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/nancy-dagher",
+      "source_url": "https://linkedin.com/in/nancy-dagher",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Nancy Dagher is the Global Talent Acquisition Director at Chalhoub Group, responsible for the operating model of talent acquisition across the group, including the Digital and Tech job families.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "3d2cc049017f416b",
+      "job_id": "linkedin-998237462",
+      "name": "Niall Seweify",
+      "role": "Manager Talent Acquisition",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://ae.linkedin.com/in/niall-seweify",
+      "source_url": "https://ae.linkedin.com/in/niall-seweify",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Niall Seweify is identified as a Manager of Talent Acquisition at Talabat based on his public LinkedIn profile, which directly relates to the hiring needs of the company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "6857c7f2aceeb358",
+      "job_id": "linkedin-998237462",
+      "name": "Natalia Dsousa",
+      "role": "Senior Talent Acquisition Specialist",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://ae.linkedin.com/in/natalia-dsousa-795797159",
+      "source_url": "https://ae.linkedin.com/in/natalia-dsousa-795797159",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Natalia Dsousa is a Senior Talent Acquisition Specialist at Talabat, as evidenced by her public LinkedIn profile.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "1c1faabf2563f747",
+      "job_id": "linkedin-223498172",
+      "name": "Nourah Al Subaie",
+      "role": "Lead Talent Attraction Analyst",
+      "company": "stc",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/nourah-al-subaie-11a907168",
+      "source_url": "https://www.linkedin.com/in/nourah-al-subaie-11a907168",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Nourah Al Subaie is a Lead Talent Attraction Analyst at stc, explicitly active in hiring and sharing STC job opportunities on her professional profile.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "902795d1ff571d85",
+      "job_id": "linkedin-223498172",
+      "name": "Ahmed Alkathbi",
+      "role": "Senior Technical Recruiter",
+      "company": "solutions by stc",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/ahmed-alkathbi-41b78946",
+      "source_url": "https://www.linkedin.com/in/ahmed-alkathbi-41b78946",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Ahmed Alkathbi is a Senior Technical Recruiter at solutions by stc, a major subsidiary/player in the stc ecosystem, with extensive experience in technical requisition handling.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "42973d5de42ab9dd",
+      "job_id": "fe-dubai-001",
+      "name": "Neha Khan",
+      "role": "Senior Manager - Talent Acquisition",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/nehanadeemkhan",
+      "source_url": "https://theorg.com/org/careem/org-chart/neha-khan",
+      "source": "The Org",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Neha Khan is an experienced talent acquisition professional currently serving as the Senior Manager - Talent Acquisition at Careem since October 2021, where leadership of TA teams and hiring for various divisions, including Food, DineOut, Careem Plus+, and Grocery (Quik), is a primary focus. Her LinkedIn profile shows she leads TA teams and hiring for mid-senior level roles across multiple domains at Careem in Dubai.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "ca7aeb9900f01514",
+      "job_id": "fe-dubai-001",
+      "name": "Shadi Sleiman",
+      "role": "Engineering Leader",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/shadi-sleiman",
+      "source_url": "https://www.linkedin.com/in/shadi-sleiman",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Shadi Sleiman has over 18 years of engineering leadership experience at Careem/Uber and Microsoft, based in Dubai, United Arab Emirates. This extensive experience suggests she is likely involved in engineering leadership and hiring decisions at Careem, making her relevant for a Senior Frontend Engineer role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "5b9f168fad7df95a",
+      "job_id": "fe-doha-003",
+      "name": "Ooredoo Qatar Recruitment Team",
+      "role": "Recruitment Team",
+      "company": "Ooredoo Qatar",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://www.ooredoo.qa/web/en/careers",
+      "source": "Ooredoo Qatar Official Careers Page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "The official Ooredoo Qatar careers page serves as the primary and authorized channel for all job applications and recruitment inquiries for roles within the company.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "e01f781b43c972a7",
+      "job_id": "dff30839018986ca",
+      "name": "Imran Khan",
+      "role": "Regional Head",
+      "company": "ZeroQueries / Ether Gulf Digital Solutions",
+      "email": "imran.khan@ethergulf.com",
+      "linkedin_url": null,
+      "source_url": "https://zeroqueries.com/about",
+      "source": "ZeroQueries Official Website",
+      "contact_type": "relevant_employee",
+      "email_verified": true,
+      "evidence": "Imran Khan is listed as the contact for the Saudi Regional Headquarters of ZeroQueries/Ether Gulf Digital Solutions, the regional partner handling enterprise operations and engineering delivery in Saudi Arabia.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "620d6b41d3804941",
+      "job_id": "dff30839018986ca",
+      "name": "Technical Support Hub",
+      "role": "Technical Support",
+      "company": "ZeroQueries",
+      "email": "info@zeroqueries.com",
+      "linkedin_url": null,
+      "source_url": "https://zeroqueries.com/about",
+      "source": "ZeroQueries Official Website",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "Official company contact channel listed for the India Technology & Innovation Hub, responsible for core engineering operations.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "4c86233652c6871e",
+      "job_id": "a27609d5c94f84c6",
+      "name": "Jordan Naicker",
+      "role": "Client Executive",
+      "company": "Halian",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/jordan-naicker-01b241212",
+      "source_url": "https://linkedin.com/in/jordan-naicker-01b241212",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Jordan Naicker is a Client Executive at Halian specializing in IT and technology recruitment across the UAE, including Abu Dhabi, and managing recruitment lifecycles for strategic clients.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "e7f5a2c0a28bf2e0",
+      "job_id": "a27609d5c94f84c6",
+      "name": "Syed Kumail Kazmi",
+      "role": "Senior Technical Recruiter",
+      "company": "Halian",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/kumail-kazmi-arthurlawrence",
+      "source_url": "https://linkedin.com/in/kumail-kazmi-arthurlawrence",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Syed Kumail Kazmi is a Global Senior Technical Recruiter at Halian based in Dubai, focused on connecting tech talent with employers across the Middle East.",
+      "status": "validated",
+      "validation_reason": null
     }
   ],
   "outreach": [
@@ -111050,6 +111941,203 @@
       "generated_at": "2026-12-10T20:10:48.885Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "linkedin-876293401",
+      "contact_id": "e41f82963f08991d",
+      "recipient_name": "Daniel Rosiak",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.chalhoubgroup.com/jobs/senior-frontend-developer-dubai-12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "linkedin-876293401:e41f82963f08991d",
+      "generated_at": "2026-12-11T21:21:10.497Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "linkedin-876293401",
+      "contact_id": "d8dec2f30848ee85",
+      "recipient_name": "Rowan Farah",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.chalhoubgroup.com/jobs/senior-frontend-developer-dubai-12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "linkedin-876293401:d8dec2f30848ee85",
+      "generated_at": "2026-12-11T21:21:20.885Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "linkedin-876293401",
+      "contact_id": "878e018eff19b398",
+      "recipient_name": "Nancy Dagher",
+      "recipient_email": null,
+      "subject": "Referral request: Senior Frontend Developer at Chalhoub Group | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Nancy,\n\nI came across the Senior Frontend Developer opening at Chalhoub Group. If you think my background could be a fit, I'd really appreciate a referral. I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built high-performance CX analytics dashboards and multi-tenant platforms at Masdr\n\nStrong points for this role:\n- Extensive experience building scalable e-commerce frontend architectures\n- Proven track record optimizing performance with Lighthouse and Web Vitals\n- Deep expertise in React, Next.js, TypeScript and Tailwind CSS\n\nJob posting: https://careers.chalhoubgroup.com/jobs/senior-frontend-developer-dubai-12345\n\nThank you,\nShoeb Shaikh",
+      "job_url": "https://careers.chalhoubgroup.com/jobs/senior-frontend-developer-dubai-12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "linkedin-876293401:878e018eff19b398",
+      "generated_at": "2026-12-11T21:21:24.049Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "linkedin-998237462",
+      "contact_id": "3d2cc049017f416b",
+      "recipient_name": "Niall Seweify",
+      "recipient_email": null,
+      "subject": "Referral request: Frontend Engineer at Talabat | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Niall,\n\nI came across the Frontend Engineer opening at Talabat. If you feel my background could be a fit, I'd really appreciate a referral for the role. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered customer service platforms at Masdr\n\nStrong points for this role:\n- Extensive experience with React and Redux state management\n- Advanced knowledge of web accessibility (WCAG) standards\n- Proven ability to build responsive and interactive user interfaces\n\nJob posting: https://talabat.wd3.myworkdayjobs.com/en-US/talabat_careers/job/Dubai-UAE/Frontend-Engineer_JR12345\n\nThank you,\nShoeb Shaikh",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat_careers/job/Dubai-UAE/Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "linkedin-998237462:3d2cc049017f416b",
+      "generated_at": "2026-12-11T21:21:27.179Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "linkedin-998237462",
+      "contact_id": "6857c7f2aceeb358",
+      "recipient_name": "Natalia Dsousa",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat_careers/job/Dubai-UAE/Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "linkedin-998237462:6857c7f2aceeb358",
+      "generated_at": "2026-12-11T21:21:29.871Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "linkedin-223498172",
+      "contact_id": "1c1faabf2563f747",
+      "recipient_name": "Nourah Al Subaie",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://stc.referrals.selectminds.com/jobs/react-js-developer-riyadh-54321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "linkedin-223498172:1c1faabf2563f747",
+      "generated_at": "2026-12-11T21:21:33.412Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "linkedin-223498172",
+      "contact_id": "902795d1ff571d85",
+      "recipient_name": "Ahmed Alkathbi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://stc.referrals.selectminds.com/jobs/react-js-developer-riyadh-54321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "linkedin-223498172:902795d1ff571d85",
+      "generated_at": "2026-12-11T21:21:36.810Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fe-dubai-001",
+      "contact_id": "42973d5de42ab9dd",
+      "recipient_name": "Neha Khan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/job/12345678",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fe-dubai-001:42973d5de42ab9dd",
+      "generated_at": "2026-12-11T21:21:40.340Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fe-dubai-001",
+      "contact_id": "ca7aeb9900f01514",
+      "recipient_name": "Shadi Sleiman",
+      "recipient_email": null,
+      "subject": "Referral request: Senior Frontend Engineer at Careem | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Shadi,\n\nI came across the Senior Frontend Engineer opening at Careem. If you're comfortable doing so, I would really appreciate a referral for the role. I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered customer service platforms at Masdr\n\nStrong points for this role:\n- Extensive experience with micro-frontend architectures on scalable platforms\n- Proven expertise in frontend performance optimization using Lighthouse and Web Vitals\n- Strong background in React, Next.js, and TypeScript development\n\nJob posting: https://www.careem.com/careers/job/12345678\n\nThank you,\nShoeb Shaikh",
+      "job_url": "https://www.careem.com/careers/job/12345678",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fe-dubai-001:ca7aeb9900f01514",
+      "generated_at": "2026-12-11T21:21:43.353Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "dff30839018986ca",
+      "contact_id": "e01f781b43c972a7",
+      "recipient_name": "Imran Khan",
+      "recipient_email": "imran.khan@ethergulf.com",
+      "subject": "Referral request: Senior Frontend Engineer at ZeroQueries | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Imran,\n\nI came across the Senior Frontend Engineer opening at ZeroQueries. If you're comfortable doing so, I would really appreciate a referral. I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered customer service platforms at Masdr (Riyadh)\n\nStrong points for this role:\n- High-performance web development with Next.js and React\n- Interactive data visualization dashboards with charts and drill-downs\n- 85%+ test coverage with Jest, Vitest and React Testing Library\n\nJob posting: https://zeroqueries.com/careers\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://zeroqueries.com/careers",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "dff30839018986ca:e01f781b43c972a7",
+      "generated_at": "2026-12-11T21:21:46.496Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "dff30839018986ca",
+      "contact_id": "620d6b41d3804941",
+      "recipient_name": "Technical Support Hub",
+      "recipient_email": "info@zeroqueries.com",
+      "subject": "Referral request: Senior Frontend Engineer (Next.js 16 & React 19) at ZeroQueries | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Technical Support Hub,\n\nI came across the Senior Frontend Engineer (Next.js 16 & React 19) opening at ZeroQueries. If you are comfortable doing so, I would really appreciate a referral. I have attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Built performance-focused UI and data dashboards for a multi-tenant platform at Masdr\n\nStrong points for this role:\n- Architecting high-performance web applications using React and Next.js\n- Building interactive data visualizations and complex dashboard UI components\n- Extensive experience with TypeScript and modern state management patterns\n\nJob posting: https://zeroqueries.com/careers\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://zeroqueries.com/careers",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "dff30839018986ca:620d6b41d3804941",
+      "generated_at": "2026-12-11T21:21:51.349Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "a27609d5c94f84c6",
+      "contact_id": "4c86233652c6871e",
+      "recipient_name": "Jordan Naicker",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://halian.com/jobs/senior-frontend-engineer-241142",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "a27609d5c94f84c6:4c86233652c6871e",
+      "generated_at": "2026-12-11T21:21:55.144Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "a27609d5c94f84c6",
+      "contact_id": "e7f5a2c0a28bf2e0",
+      "recipient_name": "Syed Kumail Kazmi",
+      "recipient_email": null,
+      "subject": "Referral request: Senior Frontend Engineer at Halian | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Syed Kumail Kazmi,\n\nI came across the Senior Frontend Engineer opening at Halian. If you're comfortable doing so, I would really appreciate a referral for the role. I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built frontends for multi-tenant and AI-powered platforms at Masdr\n\nStrong points for this role:\n- Extensive experience building data-intensive executive dashboards and visualization UIs\n- Proficiency in React, TypeScript, TanStack Query, and data visualization tools like ECharts\n- Proven track record in frontend performance optimization and building RTL-supported interfaces\n\nJob posting: https://halian.com/jobs/senior-frontend-engineer-241142\n\nThank you,\nShoeb Shaikh",
+      "job_url": "https://halian.com/jobs/senior-frontend-engineer-241142",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "a27609d5c94f84c6:e7f5a2c0a28bf2e0",
+      "generated_at": "2026-12-11T21:21:58.585Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -114245,6 +115333,58 @@
     {
       "id": "imap:1884218231326394026",
       "processed_at": "2026-12-10T19:58:13.329Z"
+    },
+    {
+      "id": "imap:1884250249556929269",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884255980643954678",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884263530951126946",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884271079985103509",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884278630453238070",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884286179140464640",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884286705493899847",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884290202754032592",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884292112738831029",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884293730740640816",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884295995053070829",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884301279486183868",
+      "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884308826546087502",
+      "processed_at": "2026-12-11T21:10:31.462Z"
     }
   ],
   "bounced_emails": [
