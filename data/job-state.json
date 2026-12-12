@@ -5518,37 +5518,35 @@
       "id": "6756e1b885dabd84",
       "title": "Senior React Developer",
       "company": "FRESME",
-      "location": "Riyadh / Remote",
-      "work_mode": "Remote",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "Remote (GCC)",
       "employment_type": "Full-time",
       "experience_required": "4+ years",
-      "description": "Senior React Developer to build and maintain high-performance React applications for Tadbir ERP, FinTech dashboards, and customer-facing platforms. Collaborate with product designers to translate Figma designs into pixel-perfect, accessible UI, write clean TypeScript/JavaScript code, contribute to architecture decisions, and optimize applications for speed, SEO, and accessibility (WCAG 2.1).",
+      "description": "Senior React Developer to build enterprise web applications for ERP and FinTech product suites, optimizing for performance, accessibility, and bilingual Arabic RTL support.",
       "skills": [
         "React",
         "TypeScript",
-        "Figma",
+        "JavaScript",
+        "Zustand",
+        "Redux Toolkit",
         "REST APIs",
         "Vite",
         "Webpack",
-        "Git",
-        "State Management (Zustand, Redux Toolkit)",
-        "Performance Optimization",
-        "WCAG 2.1",
-        "Cloud Deployment (AWS, Vercel, Netlify)"
+        "Git"
       ],
-      "posted_date": "19 October 2026",
+      "posted_date": "2026-10-19",
       "posted_time": null,
       "posted_at": null,
-      "posting_date_verified": false,
+      "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": "https://www.fresme.com/sa/careers/senior-react-developer",
+      "posting_source_evidence": "Page mentions posted date 19 October 2026",
       "job_url": "https://www.fresme.com/sa/careers/senior-react-developer",
-      "source": "FRESME",
+      "source": "FRESME Careers",
       "status": "rejected",
       "rechecked": true,
-      "discovered_at": "2026-12-07T15:54:03.439Z",
-      "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-07T15:56:58.644Z"
+      "discovered_at": "2026-12-12T19:56:30.285Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-12T19:56:33.593Z"
     },
     {
       "id": "17df01e8ba5998f9",
@@ -6113,33 +6111,152 @@
     },
     {
       "id": "434ba80ac8f2eca4",
-      "title": "Senior Front-End Developer",
+      "title": "Senior Front-end Developer",
       "company": "Adree",
       "location": "Riyadh, Saudi Arabia",
-      "work_mode": "On-site",
-      "employment_type": "Full time",
+      "work_mode": "Hybrid",
+      "employment_type": "Full-time",
       "experience_required": "5+ years",
-      "description": "Architect component systems, mentor junior developers, and collaborate with designers to ship pixel-perfect responsive interfaces using React and Next.js.",
+      "description": "Leading the development of modern and responsive web interfaces using React and Next.js, mentoring developers, and collaborating with designers to deliver precision UI.",
       "skills": [
         "React",
         "TypeScript",
         "CSS",
-        "Next.js",
-        "Web performance",
-        "Accessibility"
+        "Next.js"
       ],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": "https://adree.com/en/career/senior-front-end-developer/",
-      "job_url": "https://adree.com/en/career/senior-front-end-developer/",
-      "source": "adree.com",
-      "status": "rejected",
-      "discovered_at": "2026-12-02T22:42:44.278Z",
-      "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-02T22:42:47.363Z"
+      "posting_source_evidence": null,
+      "job_url": "https://adree.com/career/senior-front-end-developer-ar/",
+      "source": "Adree Careers",
+      "status": "relevant",
+      "discovered_at": "2026-12-12T19:56:30.285Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-12T19:56:33.593Z",
+      "rechecked": true,
+      "relevance": "relevant",
+      "relevance_confidence": 0.92,
+      "matched_requirements": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "CSS",
+        "5+ years experience",
+        "Mentoring developers",
+        "Responsive web interface development",
+        "Precision UI delivery with designers"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job perfectly matches the candidate's technical profile, experience level, leadership experience, and preferred geographic location.",
+      "relevance_analysed_at": "2026-12-12T19:59:57.774Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Front-end Developer",
+        "summary": "Senior Front-end Developer with 5 years of experience building modern, responsive web applications using React, Next.js, TypeScript, and CSS. Led frontend architecture from scratch while guiding a team of two developers to deliver modular layout systems and utilities. Built production Next.js platforms and micro-frontend dashboards integrated with shared Storybook components and Tailwind CSS. Implemented dynamic form workflows, full Arabic RTL localization, and secure API layers. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "Next.js",
+              "TypeScript",
+              "CSS",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "Tailwind CSS",
+              "Responsive Design",
+              "Storybook",
+              "Micro Frontends",
+              "Module Federation",
+              "Headless UI",
+              "ApexCharts",
+              "React Table",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "Zustand",
+              "React Router",
+              "Redux-Thunk"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "GraphQL",
+              "Apollo Client",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "Vite",
+              "Webpack",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Mentoring",
+              "Performance Optimization",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "Core Web Vitals",
+              "Arabic & English Localization (i18n)",
+              "RTL/LTR",
+              "Code Reviews",
+              "Agile/Scrum",
+              "Web Security (pen-test fixes)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Front_end_Developer.pdf",
+        "created_at": "2026-12-12T20:01:40.302Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-12T20:06:13.909Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1
     },
     {
       "id": "008587fb1c28e48d",
@@ -8504,9 +8621,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-10T20:05:59.824Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 2
+      "contacts_discovered_at": "2026-12-12T20:06:18.780Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 3
     },
     {
       "id": "6a59732061982e4b",
@@ -11262,6 +11379,374 @@
       ],
       "relevance_reason": "Although the job mentions React, it is primarily a Python-based Agentic AI and backend engineering role with heavy emphasis on RAG pipelines and multi-agent workflows, making it not relevant to a frontend-focused profile.",
       "relevance_analysed_at": "2026-12-11T21:14:44.823Z"
+    },
+    {
+      "id": "senior-frontend-engineer-justlife",
+      "title": "Senior Frontend Engineer",
+      "company": "Justlife",
+      "location": "Dubai, UAE",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "Experienced",
+      "description": "Senior Frontend Engineer to design and develop web applications for both consumer and internal operations, collaborating with product managers and designers to implement high-quality, maintainable features.",
+      "skills": [
+        "Vue.js",
+        "Nuxt.js",
+        "Node.js",
+        "Express",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "SASS",
+        "Git",
+        "SEO"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://career.justlife.com/apply/UTzEn9bwVH/Senior-Frontend-Engineer",
+      "source": "Justlife Careers",
+      "status": "blocked_fit_check",
+      "discovered_at": "2026-12-12T19:56:30.285Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-12T19:56:33.593Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.65,
+      "matched_requirements": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Node.js",
+        "Express",
+        "Git"
+      ],
+      "missing_requirements": [
+        "Vue.js",
+        "Nuxt.js",
+        "SASS",
+        "SEO"
+      ],
+      "relevance_reason": "The role aligns strongly on role type, responsibilities, location (Dubai, UAE), employment type, and core web engineering technologies (JavaScript, TypeScript, Node.js, Express). Confidence is moderated to 0.65 due to the framework difference between Vue.js/Nuxt.js and the candidate's React/Next.js background.",
+      "relevance_analysed_at": "2026-12-12T19:59:57.774Z",
+      "fit_check": {
+        "hard_blockers": [
+          "The role's core frontend stack is Vue.js and Nuxt.js, which Shoeb has never used."
+        ],
+        "notes": "The JD specifies Vue.js and Nuxt.js as the core frontend framework requirement, whereas Shoeb's experience is centered on React.js and Next.js.",
+        "checked_at": "2026-12-12T20:02:35.930Z"
+      }
+    },
+    {
+      "id": "senior-fullstack-engineer-qeemah",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Qeemah",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "Hybrid",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Senior Full-Stack Engineer to craft high-performance financial web applications using modern React, TypeScript, and Node.js, with a strong focus on RTL/Arabic localization and complex data grids.",
+      "skills": [
+        "React 19",
+        "TypeScript",
+        "TanStack Query",
+        "Tailwind CSS",
+        "Node.js",
+        "Drizzle ORM",
+        "Vitest",
+        "Playwright"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://qeemahcloud.com/en/careers/senior-fullstack-engineer/",
+      "source": "Qeemah Careers",
+      "status": "relevant",
+      "discovered_at": "2026-12-12T19:56:30.285Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-12T19:56:33.593Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.88,
+      "matched_requirements": [
+        "5+ years of experience",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "TanStack Query",
+        "Tailwind CSS",
+        "Vitest",
+        "RTL/Arabic localization",
+        "Complex data grids"
+      ],
+      "missing_requirements": [
+        "Drizzle ORM",
+        "Playwright"
+      ],
+      "relevance_reason": "Strong alignment across technology stack, years of experience, Riyadh location preference, and key domain requirements including Arabic RTL localization and data-heavy interfaces.",
+      "relevance_analysed_at": "2026-12-12T19:59:57.774Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Full-Stack Engineer",
+        "summary": "Senior Full-Stack Engineer with 5 years of experience building web applications using React, TypeScript, Node.js, Tailwind CSS, and TanStack Query. Delivered Node.js and Express REST APIs paired with sortable, searchable data tables using React Table for operational reporting. Implemented full Arabic and English localization with RTL layouts across production Next.js and React platforms. Tested component workflows using Vitest and React Testing Library while optimizing API performance. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "Tailwind CSS",
+              "Next.js",
+              "JavaScript (ES6+)",
+              "React Table",
+              "HTML5",
+              "CSS3",
+              "Responsive Design",
+              "ApexCharts",
+              "Headless UI",
+              "Micro Frontends",
+              "Storybook",
+              "Cross-browser Compatibility"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "TanStack Query",
+              "Redux Toolkit",
+              "Redux",
+              "Context API",
+              "React Hooks",
+              "React Router",
+              "Redux-Thunk"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "GraphQL",
+              "Apollo Client",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Vitest",
+              "React Testing Library",
+              "Jest",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "Vite",
+              "CI/CD",
+              "Azure Pipelines",
+              "Azure",
+              "Docker (basic)",
+              "ESLint",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Arabic & English Localization (i18n)",
+              "RTL/LTR",
+              "Performance Optimization",
+              "Code Splitting",
+              "Core Web Vitals",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Web Security (pen-test fixes)",
+              "Accessibility (WCAG)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Node.js",
+              "Express.js",
+              "ASP.NET Core (C#)",
+              "SQL",
+              "MySQL",
+              "FastAPI (contributed at Masdr)",
+              "PHP"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Full_Stack_Engineer.pdf",
+        "created_at": "2026-12-12T20:02:57.152Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-12T20:06:28.340Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "frontend-developer-ark47",
+      "title": "Frontend Developer (React)",
+      "company": "ARK47 Studio",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "3+ years",
+      "description": "Frontend Developer to build and improve web screens for ARK47 Studio using React and TypeScript, focusing on accessible, bilingual (Arabic/English) UI.",
+      "skills": [
+        "React",
+        "TypeScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://careers.apexops.sa/jobs/8607727-frontend-developer-react",
+      "source": "ARK47 Careers",
+      "status": "relevant",
+      "discovered_at": "2026-12-12T19:56:30.285Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-12T19:56:33.593Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "3+ years experience requirement",
+        "Accessible UI design",
+        "Bilingual (Arabic/English) UI development"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "Strong alignment across target role, core technologies (React, TypeScript), domain requirements (accessible, bilingual Arabic/English UI), experience level, and preferred location (Riyadh).",
+      "relevance_analysed_at": "2026-12-12T19:59:57.774Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Developer",
+        "summary": "Frontend Developer with 5 years of experience in React, TypeScript, and building accessible, bilingual Arabic/English user interfaces. Built complex CX analytics dashboards using React and ApexCharts, delivering them as Vite Module Federation remotes with full RTL support. Developed production appointment booking platforms with Next.js, implementing dynamic forms and i18next localization. Optimized performance through route-level code splitting and API response tracing. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "Next.js",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Micro Frontends",
+              "Module Federation",
+              "Responsive Design",
+              "Cross-browser Compatibility"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "i18next",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Developer.pdf",
+        "created_at": "2026-12-12T20:06:04.402Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-12T20:06:38.771Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1
     }
   ],
   "contacts": [
@@ -76176,6 +76661,70 @@
       "evidence": "Syed Kumail Kazmi is a Global Senior Technical Recruiter at Halian based in Dubai, focused on connecting tech talent with employers across the Middle East.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "02c7f275a60926f2",
+      "job_id": "434ba80ac8f2eca4",
+      "name": "Adree Company Recruiting",
+      "role": "Recruiting Channel",
+      "company": "Adree",
+      "email": "info@adree.com",
+      "linkedin_url": "https://www.linkedin.com/company/adree-company",
+      "source_url": "https://adree.com/career/senior-front-end-developer-ar/",
+      "source": "Adree Careers Page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "The company careers page provides this email address specifically for inquiries and communication regarding job opportunities.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "945b90a9c54a0db2",
+      "job_id": "fe-dubai-004",
+      "name": "Raya Madsamun",
+      "role": "Senior Technical Recruiter - Engineering",
+      "company": "talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/raya-madsamun-9859728b",
+      "source_url": "https://linkedin.com/in/raya-madsamun-9859728b",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Raya Madsamun is identified as a Senior Technical Recruiter at talabat, with documented experience in sourcing and hiring Software Engineers (including Frontend) for talabat offices in the Middle East.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "81fe65ce2303e11c",
+      "job_id": "senior-fullstack-engineer-qeemah",
+      "name": "Qeemah Careers Team",
+      "role": "Recruiting Team",
+      "company": "Qeemah",
+      "email": "careers@qeemahcloud.com",
+      "linkedin_url": "https://linkedin.com/company/qeemahcloud",
+      "source_url": "https://qeemahcloud.com/en/careers/senior-fullstack-engineer/",
+      "source": "Qeemah Careers",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "The Qeemah careers page explicitly directs applicants to send their resume and portfolio to this email address for the Senior Full-Stack Engineer position.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "ad9b488df86a6dd8",
+      "job_id": "frontend-developer-ark47",
+      "name": "Apex Operations Company Recruiting Team",
+      "role": "Recruiting",
+      "company": "Apex Operations Company",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://careers.apexops.sa/jobs/8607727-frontend-developer-react",
+      "source": "ARK47 Careers Page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "Apex Operations Company is the employer for the Frontend Developer role at ARK47 Studio as stated on their official careers page. All applications must be submitted through their official portal.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
     }
   ],
   "outreach": [
@@ -112138,6 +112687,55 @@
       "generated_at": "2026-12-11T21:21:58.585Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "434ba80ac8f2eca4",
+      "contact_id": "02c7f275a60926f2",
+      "recipient_name": "Adree Company Recruiting",
+      "recipient_email": "info@adree.com",
+      "subject": "Referral request: Senior Front-end Developer at Adree | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Adree Team,\n\nI came across the Senior Front-end Developer opening at Adree. If you feel my background could be a fit, I'd really appreciate a referral. I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant platforms and performance-focused dashboards at Masdr\n\nStrong points for this role:\n- Advanced React and Next.js development for multi-tenant web platforms\n- Experience mentoring junior developers and leading frontend architecture\n- Precision UI delivery with RTL support and 85%+ test coverage\n\nJob posting: https://adree.com/career/senior-front-end-developer-ar/\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://adree.com/career/senior-front-end-developer-ar/",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "434ba80ac8f2eca4:02c7f275a60926f2",
+      "generated_at": "2026-12-12T20:06:43.859Z",
+      "send_status": "sent",
+      "validation_reason": null,
+      "sent_at": "2026-12-12T20:07:01.232Z",
+      "gmail_message_id": "<f7ba2945-45a8-edfc-9136-970635cb6803@gmail.com>",
+      "gmail_thread_id": null
+    },
+    {
+      "job_id": "fe-dubai-004",
+      "contact_id": "945b90a9c54a0db2",
+      "recipient_name": "Raya Madsamun",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://talabat.lever.co/jobs/frontend-engineer-dxb",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fe-dubai-004:945b90a9c54a0db2",
+      "generated_at": "2026-12-12T20:06:46.657Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "senior-fullstack-engineer-qeemah",
+      "contact_id": "81fe65ce2303e11c",
+      "recipient_name": "Qeemah Careers Team",
+      "recipient_email": "careers@qeemahcloud.com",
+      "subject": "Referral request: Senior Full-Stack Engineer at Qeemah | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Qeemah Careers Team,\n\nI came across the Senior Full-Stack Engineer opening at Qeemah. If you feel my background could be a fit, I'd really appreciate your consideration. I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered platforms at Masdr (Riyadh)\n\nStrong points for this role:\n- Deep experience with RTL/Arabic localization and complex data-heavy interfaces\n- Expert in React, TypeScript, and Node.js for high-performance applications\n- Proven background in building and maintaining enterprise-grade REST APIs\n\nJob posting: https://qeemahcloud.com/en/careers/senior-fullstack-engineer/\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://qeemahcloud.com/en/careers/senior-fullstack-engineer/",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "senior-fullstack-engineer-qeemah:81fe65ce2303e11c",
+      "generated_at": "2026-12-12T20:06:51.331Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
     }
   ],
   "sent": [
@@ -114935,6 +115533,19 @@
       "gmail_thread_id": null,
       "sent_at": "2026-12-10T20:10:57.415Z",
       "status": "sent"
+    },
+    {
+      "send_key": "434ba80ac8f2eca4|02c7f275a60926f2|info@adree.com",
+      "id": "434ba80ac8f2eca4:02c7f275a60926f2:sent",
+      "job_id": "434ba80ac8f2eca4",
+      "contact_id": "02c7f275a60926f2",
+      "outreach_id": "434ba80ac8f2eca4:02c7f275a60926f2",
+      "recipient_email": "info@adree.com",
+      "subject": "Referral request: Senior Front-end Developer at Adree | 5 yrs | Dubai, immediate joiner",
+      "gmail_message_id": "<f7ba2945-45a8-edfc-9136-970635cb6803@gmail.com>",
+      "gmail_thread_id": null,
+      "sent_at": "2026-12-12T20:07:01.232Z",
+      "status": "sent"
     }
   ],
   "processed_alert_emails": [
@@ -115385,6 +115996,54 @@
     {
       "id": "imap:1884308826546087502",
       "processed_at": "2026-12-11T21:10:31.462Z"
+    },
+    {
+      "id": "imap:1884316376430394762",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884323929354505589",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884339091668633868",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884346577301625520",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884349683264624418",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884354127531640609",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884361676121873964",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884369225970135005",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884376775432115663",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884380476233300812",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884383516293189639",
+      "processed_at": "2026-12-12T19:56:33.494Z"
+    },
+    {
+      "id": "imap:1884384326024579570",
+      "processed_at": "2026-12-12T19:56:33.494Z"
     }
   ],
   "bounced_emails": [
