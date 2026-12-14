@@ -82,6 +82,16 @@ const quiet = { log: console.log, warn: console.warn };
     assert.deepStrictEqual(calls, ["q"], "exhausted Gemini is skipped");
     _exhausted.clear();
 
+    // fast: Flash-Lite is tried first.
+    const lite = { name: "Gemini Lite", url: "l", key: "k3", model: "lite-x" };
+    calls = [];
+    out = await invokeAI("p", { fast: true }, {
+      providers: [gemini, lite, groq], sleep: noWait,
+      fetch: async (url) => { calls.push(url); return answer(url); },
+    });
+    assert.strictEqual(out, "l");
+    assert.deepStrictEqual(calls, ["l"]);
+
     // Empty answer counts as a failure.
     out = await invokeAI("p", {}, {
       providers: [gemini, groq], sleep: noWait,

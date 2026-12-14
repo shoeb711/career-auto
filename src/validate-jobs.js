@@ -364,6 +364,8 @@ function validateJob(job, windowStart, windowEnd) {
 }
 
 module.exports = {
+  ATS_HOSTS,
+  JOB_BOARD_HOSTS,
   isGccLocation,
   isCompanyOrAtsPosting,
   isDealBreakerTitle,
