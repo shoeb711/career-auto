@@ -72,7 +72,16 @@ function extractJsonObject(text) {
 function runHermes(prompt) {
   return invokeHermes(prompt, {
     cwd: JOB_AGENT_DIR,
+    fast: true,
   });
+}
+
+const { pastDeadline } = require("./run-budget");
+
+// Drafting always runs, but never so long that the email step misses the
+// job timeout: stop 10 minutes after the time budget, the rest wait.
+function outOfTime() {
+  return pastDeadline(-10 * 60 * 1000);
 }
 
 function saveRawResponse(jobId, contactId, response) {
@@ -245,6 +254,11 @@ async function main() {
     const drafts = [];
 
     for (const job of jobs) {
+      if (outOfTime()) {
+        console.log("\nOut of time - the remaining drafts are written next run.");
+        break;
+      }
+
       const jobContacts = validatedContacts.filter(
         (contact) => contact.job_id === job.id,
       );
@@ -260,6 +274,8 @@ async function main() {
       console.log(`\n${job.title} — ${job.company}`);
 
       for (const contact of jobContacts) {
+        if (outOfTime()) break;
+
         const outreachId = createOutreachId(job.id, contact.id);
 
         const existing = (state.outreach || []).find(

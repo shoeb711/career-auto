@@ -29,7 +29,14 @@ const exhausted = new Set();
 
 function providers() {
   return [
-    { name: "Gemini", url: GEMINI_URL, key: process.env.GEMINI_API_KEY, model: geminiModel() },
+    {
+      name: "Gemini",
+      url: GEMINI_URL,
+      key: process.env.GEMINI_API_KEY,
+      model: geminiModel(),
+      // Flash sometimes thinks for minutes; give up sooner and use Flash-Lite.
+      timeoutMs: Number(process.env.GEMINI_TIMEOUT_MS) || 75000,
+    },
     { name: "Gemini Lite", url: GEMINI_URL, key: process.env.GEMINI_API_KEY, model: geminiLiteModel() },
     {
       name: "Groq",
@@ -44,7 +51,8 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function callOnce(provider, prompt, fetchImpl) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+  const timeoutMs = provider.timeoutMs || TIMEOUT_MS;
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
 
   try {
     const response = await fetchImpl(provider.url, {
@@ -80,7 +88,7 @@ async function callOnce(provider, prompt, fetchImpl) {
     return String(content);
   } catch (error) {
     if (error.name === "AbortError") {
-      throw new Error(`${provider.name} timed out after ${TIMEOUT_MS / 1000}s`);
+      throw new Error(`${provider.name} timed out after ${timeoutMs / 1000}s`);
     }
     throw error;
   } finally {
@@ -112,7 +120,14 @@ async function invokeAI(prompt, options = {}, deps = {}) {
   const wait = deps.sleep || sleep;
   const errors = [];
 
-  for (const provider of deps.providers || providers()) {
+  // options.fast: short, simple answers (e.g. email drafts) try the quick
+  // Flash-Lite model first; the slower Flash model is the backup.
+  let list = deps.providers || providers();
+  if (options.fast) {
+    list = [...list.filter((p) => p.name === "Gemini Lite"), ...list.filter((p) => p.name !== "Gemini Lite")];
+  }
+
+  for (const provider of list) {
     const id = `${provider.name}:${provider.model}`;
 
     if (exhausted.has(id)) continue;

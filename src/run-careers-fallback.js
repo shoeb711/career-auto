@@ -88,7 +88,8 @@ function companyWords(company) {
 
 /** True when a domain looks like the company's own (contains a name word). */
 function belongsToCompany(domain, company) {
-  const labels = domain.split(".").slice(0, -1).join(".");
+  // Compare without dots/hyphens: "logi-net.com" belongs to "LOGINET".
+  const labels = domain.split(".").slice(0, -1).join("").replace(/[^a-z0-9]/g, "");
   return companyWords(company).some((word) => labels.includes(word));
 }
 

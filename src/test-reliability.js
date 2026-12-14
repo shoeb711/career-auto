@@ -64,6 +64,9 @@ assert.deepStrictEqual(
   "only the company's own site, never boards/news/directories",
 );
 
+assert.ok(fallback.belongsToCompany("logi-net.com", "LOGINET GULF COMMERCIAL BROKERS L.L.C S.O.C"));
+assert.ok(!fallback.belongsToCompany("example.com", "Careem"));
+
 assert.deepStrictEqual(
   fallback.extractCareersEmails(
     `<a href="mailto:careers@careem.com">Careers</a> info@careem.com
