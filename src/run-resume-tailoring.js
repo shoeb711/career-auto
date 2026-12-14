@@ -33,12 +33,23 @@ function numberFromEnv(name, fallback) {
   return Number.isFinite(value) && value >= 0 ? Math.floor(value) : fallback;
 }
 
-const MAX_PER_RUN = numberFromEnv("MAX_TAILOR_PER_RUN", 10);
+const MAX_PER_RUN = numberFromEnv("MAX_TAILOR_PER_RUN", 6);
+
+const { pastDeadline } = require("./run-budget");
 
 // Attempts count per plan version: when the rules change (new PLAN_VERSION),
 // every job gets a fresh 2 tries instead of keeping an outdated resume.
 function attemptsFor(job) {
   return job.resume_tailoring_version === tailor.PLAN_VERSION ? job.resume_tailoring_attempts || 0 : 0;
+}
+
+/** Still waiting for its tailored resume (current rules, tries left). */
+function awaitingResume(job) {
+  return (
+    String(process.env.TAILOR_RESUME || "true").trim().toLowerCase() !== "false" &&
+    (!job.resume_plan || job.resume_plan.version !== tailor.PLAN_VERSION) &&
+    attemptsFor(job) < 2
+  );
 }
 
 function extractJsonObject(text) {
@@ -205,6 +216,12 @@ async function main(deps = {}) {
   console.log(`Jobs needing a tailored resume: ${jobs.length} (max ${MAX_PER_RUN} per run)`);
 
   for (const [index, job] of jobs.slice(0, MAX_PER_RUN).entries()) {
+    // Stop with ~4 minutes left: one tailoring can take a few AI calls.
+    if (pastDeadline(4 * 60 * 1000)) {
+      console.log("\nTime budget nearly used up - the remaining resumes wait for the next run.");
+      break;
+    }
+
     console.log(`\n[${index + 1}/${Math.min(jobs.length, MAX_PER_RUN)}] ${job.title} — ${job.company}`);
 
     try {
@@ -270,4 +287,4 @@ const done =
       })
     : null;
 
-module.exports = { main, tailorJob, buildPrompt, attemptsFor, done };
+module.exports = { main, tailorJob, buildPrompt, attemptsFor, awaitingResume, done };

@@ -14,6 +14,28 @@ const { emailedJobIds } = require("./job-history");
 const RETRY_HOURS = 48;
 const MAX_ATTEMPTS = 3;
 
+const { pastDeadline } = require("./run-budget");
+
+// At most this many jobs get a contact search per run (each search is a
+// slow web search); the rest wait for the next run.
+const MAX_PER_RUN = (() => {
+  const value = Number(process.env.MAX_CONTACT_JOBS_PER_RUN);
+  return process.env.MAX_CONTACT_JOBS_PER_RUN && Number.isFinite(value) && value >= 0 ? Math.floor(value) : 6;
+})();
+
+// A job whose tailored resume isn't ready yet gets its contacts later, so its
+// email never goes out with the standard resume just because the run ran out
+// of time before tailoring it.
+function waitingForResume(job) {
+  try {
+    const tailor = require("./resume-tailor");
+    if (!tailor.hasChrome()) return false;
+    return require("./run-resume-tailoring").awaitingResume(job);
+  } catch {
+    return false;
+  }
+}
+
 function needsContactDiscovery(job, contacts, now) {
   if (!job.contacts_discovered_at) {
     return true;
@@ -122,11 +144,17 @@ async function main() {
     const eligibleJobs = storedJobs.filter(isJobEligibleForOutreach);
     const emailed = emailedJobIds(state);
     const now = Date.now();
-    const jobs = eligibleJobs.filter(
+    const due = eligibleJobs.filter(
       (job) =>
         !emailed.has(job.id) &&
         needsContactDiscovery(job, state.contacts || [], now),
     );
+    const waiting = due.filter(waitingForResume);
+    const jobs = due.filter((job) => !waitingForResume(job)).slice(0, MAX_PER_RUN);
+
+    if (waiting.length) {
+      console.log(`Waiting for a tailored resume first: ${waiting.length}`);
+    }
 
     console.log(`Stored jobs: ${storedJobs.length}`);
     console.log(`Relevant GCC jobs: ${eligibleJobs.length}`);
@@ -141,6 +169,12 @@ async function main() {
     const allContacts = [];
 
     for (const [index, job] of jobs.entries()) {
+      // A contact search can take a few minutes; stop with ~3 minutes left.
+      if (pastDeadline(3 * 60 * 1000)) {
+        console.log("\nTime budget nearly used up - the remaining contact searches wait for the next run.");
+        break;
+      }
+
       console.log(
         `\n[${index + 1}/${jobs.length}] ${job.title} — ${job.company}`,
       );

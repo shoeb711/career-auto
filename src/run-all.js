@@ -3,9 +3,28 @@ const path = require("path");
 
 const JOB_AGENT_DIR = path.resolve(__dirname, "..");
 
+const { pastDeadline } = require("./run-budget");
+
+// Time budget for the whole pipeline, so it always reaches the email step
+// before the workflow's 45-minute timeout (setup takes ~3 minutes).
+const BUDGET_MINUTES = Number(process.env.CAREER_OPS_BUDGET_MINUTES) > 0
+  ? Number(process.env.CAREER_OPS_BUDGET_MINUTES)
+  : 25;
+
+// Slow steps that are skipped once the budget is used up; their work is
+// picked up by the next run. The steps after them (validation, drafts,
+// emails) are quick and always run.
+const SKIP_WHEN_LATE = new Set([
+  "Job Discovery",
+  "Job Alerts",
+  "Resume Tailoring",
+  "Contact Discovery",
+  "Careers Email Fallback",
+]);
+
 // Steps marked optional: if they fail, the run continues (e.g. the AI web
 // search failing must not stop job alerts, resumes and emails).
-const OPTIONAL_STEPS = new Set(["Job Discovery"]);
+const OPTIONAL_STEPS = new Set(["Job Discovery", "Careers Email Fallback"]);
 
 const STEPS = [
   ["Job Discovery", "run-hermes.js"],
@@ -17,6 +36,9 @@ const STEPS = [
   // blocked jobs don't use contact searches). Never fails.
   ["Resume Tailoring", "run-resume-tailoring.js"],
   ["Contact Discovery", "run-contact-discovery.js"],
+  // Jobs with no usable personal email: the company's own published
+  // careers/HR address, if its website lists one. Never fails.
+  ["Careers Email Fallback", "run-careers-fallback.js"],
   ["Contact Validation", "run-contact-validation.js"],
   ["Referral Outreach Generation", "run-referral-outreach.js"],
   ["Outreach Validation", "validate-outreach.js"],
@@ -67,7 +89,25 @@ async function main() {
   console.log("      CAREER OPS AUTOMATION");
   console.log("========================================\n");
 
+  if (!process.env.CAREER_OPS_DEADLINE) {
+    process.env.CAREER_OPS_DEADLINE = String(Date.now() + BUDGET_MINUTES * 60 * 1000);
+  }
+
+  console.log(`Time budget: ${BUDGET_MINUTES} minutes`);
+
+  // Scheduled runs: record the start so the schedule gate runs each slot once.
+  if (process.env.GITHUB_EVENT_NAME === "schedule") {
+    const { getState, saveState } = require("./job-state");
+    const state = getState();
+    saveState({ ...state, last_scheduled_run_at: new Date().toISOString() });
+  }
+
   for (const [name, script] of STEPS) {
+    if (SKIP_WHEN_LATE.has(name) && pastDeadline()) {
+      console.log(`\n========== ${name} SKIPPED (time budget used up - next run continues) ==========\n`);
+      continue;
+    }
+
     try {
       await runStep(name, script);
     } catch (error) {

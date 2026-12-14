@@ -125,6 +125,12 @@ when an individual contact name is available.
 
 Do not invent or modify the contact's name.
 
+When the contact is a team inbox rather than a person (contact_type is "company_recruiting_contact", or the name is not a person's name, e.g. "Wassel Recruiting Contact" or "Careem Hiring Team"), greet the team by company name:
+
+"Hello {{companyName}} hiring team,"
+
+Never use a role or inbox label as if it were a person's name (not "Hi Wassel Recruiting Contact").
+
 ---
 
 ## Personalization

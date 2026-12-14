@@ -110,6 +110,8 @@ function invokeHermes(prompt, options = {}) {
         cwd,
         stdio: ["ignore", "pipe", "pipe"],
         shell: false,
+        // Own process group, so a timeout can stop Hermes and its helpers.
+        detached: process.platform !== "win32",
         env: {
           ...process.env,
         },
@@ -118,6 +120,24 @@ function invokeHermes(prompt, options = {}) {
 
     let stdout = "";
     let stderr = "";
+
+    // One Hermes call may not run forever: default 8 minutes, and never past
+    // the run's time budget (at least 1 minute).
+    const { timeLeftMs } = require("./run-budget");
+    const limitMs = Math.max(
+      60 * 1000,
+      Math.min(Number(process.env.HERMES_TIMEOUT_MS) || 8 * 60 * 1000, timeLeftMs()),
+    );
+    let timedOut = false;
+    const timer = setTimeout(() => {
+      timedOut = true;
+      try {
+        if (process.platform !== "win32") process.kill(-child.pid, "SIGKILL");
+        else child.kill("SIGKILL");
+      } catch {
+        child.kill("SIGKILL");
+      }
+    }, limitMs);
 
     child.stdout.on("data", (data) => {
       stdout += data.toString();
@@ -128,6 +148,7 @@ function invokeHermes(prompt, options = {}) {
     });
 
     child.on("error", (error) => {
+      clearTimeout(timer);
       reject(
         new Error(
           `Failed to start Hermes:\n${error.message}`,
@@ -136,6 +157,13 @@ function invokeHermes(prompt, options = {}) {
     });
 
     child.on("close", (code) => {
+      clearTimeout(timer);
+
+      if (timedOut) {
+        reject(new Error(`Hermes timed out after ${Math.round(limitMs / 1000)}s`));
+        return;
+      }
+
       if (code !== 0) {
         reject(
           new Error(

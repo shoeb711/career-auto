@@ -39,6 +39,8 @@ function numberFromEnv(name, fallback) {
 const LOOKBACK_DAYS = numberFromEnv("ALERT_LOOKBACK_DAYS", 3);
 const MAX_ENRICH = numberFromEnv("MAX_ALERT_JOBS_PER_RUN", 10);
 
+const { pastDeadline } = require("./run-budget");
+
 function normalize(value) {
   return String(value ?? "").trim().toLowerCase().replace(/\s+/g, " ");
 }
@@ -328,6 +330,13 @@ async function main() {
   const output = [];
 
   for (const [index, job] of toEnrich.entries()) {
+    // Out of time: the rest wait (their emails stay unprocessed for next run).
+    if (pastDeadline(3 * 60 * 1000)) {
+      toEnrich.slice(index).forEach((rest) => deferred.add(rest.id));
+      console.log("\nTime budget nearly used up - the remaining alert jobs wait for the next run.");
+      break;
+    }
+
     console.log(`\n[${index + 1}/${toEnrich.length}] ${job.title} — ${job.company}`);
 
     let enriched;
