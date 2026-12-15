@@ -2477,15 +2477,22 @@
       "location": "Dubai, UAE",
       "work_mode": "On-site",
       "employment_type": "Full-time",
-      "experience_required": "5+ years",
-      "description": "Senior Full-Stack Engineer with deeper web/frontend expertise, building features across Next.js/React/TypeScript frontend and Node.js/Nest.js backend; based in or open to relocating to UAE.",
+      "experience_required": null,
+      "description": "Senior Full-Stack Engineer role responsible for developing web applications from design to production. Focuses on frontend ownership with React, Next.js, and TypeScript, and backend support in Node.js/Nest.js.",
       "skills": [
         "React",
         "Next.js",
         "TypeScript",
         "Node.js",
         "Nest.js",
-        "REST APIs"
+        "GraphQL",
+        "PostgreSQL",
+        "Redis",
+        "Elasticsearch",
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Git"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -2493,9 +2500,152 @@
       "posting_date_verified": false,
       "posting_time_verified": false,
       "posting_source_evidence": null,
-      "job_url": "https://jobs.ashbyhq.com/ziina/e1f0f84a-2867-45a6-967d-44462c66ce59/application",
-      "source": "Ashby",
-      "status": "discovered"
+      "job_url": "https://jobs.ashbyhq.com/Ziina/e1f0f84a-2867-45a6-967d-44462c66ce59",
+      "source": "AshbyHQ",
+      "status": "relevant",
+      "rechecked": true,
+      "discovered_at": "2026-12-15T12:56:45.886Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-15T12:56:59.720Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Redis"
+      ],
+      "missing_requirements": [
+        "GraphQL",
+        "PostgreSQL",
+        "Elasticsearch",
+        "AWS",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "relevance_reason": "The job is highly relevant as it explicitly prioritizes frontend ownership using the candidate's primary technology stack. The candidate's 5 years of experience and background in both frontend and backend development (Node.js/Azure) make them a strong fit for this Senior Full-Stack position at Ziina in Dubai.",
+      "relevance_analysed_at": "2026-12-15T12:58:56.691Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Full-Stack Engineer",
+        "summary": "Senior Full-Stack Engineer with 5 years of experience in React, Next.js, TypeScript, and Node.js. Built a production appointment booking platform with Next.js and integrated REST APIs for business-specific workflows. Developed and maintained backend Report API and Calling Bot services in .NET and contributed to Node.js/Express REST APIs for time-critical systems. Resolved penetration-test findings across 11 client environments to ensure secure production deployments. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "i18next",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Node.js",
+              "Express.js",
+              "ASP.NET Core (C#)",
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "SQL",
+              "MySQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Full_Stack_Engineer.pdf",
+        "created_at": "2026-12-15T12:59:40.113Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-15T13:04:46.521Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-15T13:06:35.281Z",
+      "careers_email": null
     },
     {
       "id": "3a297876f0ba0c39",
@@ -6710,7 +6860,9 @@
       "resume_tailoring_attempts": 2,
       "contacts_discovered_at": "2026-12-07T16:24:20.639Z",
       "contacts_found": 3,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-15T13:06:37.014Z",
+      "careers_email": null
     },
     {
       "id": "fe2b2d1f21bcb79b",
@@ -6887,7 +7039,9 @@
       "resume_tailoring_attempts": 2,
       "contacts_discovered_at": "2026-12-09T18:50:28.484Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-15T13:06:37.091Z",
+      "careers_email": null
     },
     {
       "id": "6bbb091806096cc2",
@@ -7179,7 +7333,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-09T18:50:41.396Z",
       "contacts_found": 3,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-15T13:06:38.291Z",
+      "careers_email": null
     },
     {
       "id": "linkedin-876293401",
@@ -7313,7 +7469,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-11T21:19:26.680Z",
       "contacts_found": 3,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-15T13:06:53.303Z",
+      "careers_email": null
     },
     {
       "id": "linkedin-998237462",
@@ -7461,7 +7619,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-11T21:19:37.702Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-15T13:06:53.393Z",
+      "careers_email": null
     },
     {
       "id": "linkedin-223498172",
@@ -10595,9 +10755,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-11T21:20:46.839Z",
-      "contacts_found": 0,
-      "contact_discovery_attempts": 1
+      "contacts_discovered_at": "2026-12-15T13:05:05.355Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 2
     },
     {
       "id": "2",
@@ -11173,9 +11333,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-11T21:21:06.521Z",
+      "contacts_discovered_at": "2026-12-15T13:05:23.700Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 2
     },
     {
       "id": "ec0a79714e60d3f9",
@@ -11746,9 +11906,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-12T20:06:38.771Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 1
+      "contacts_discovered_at": "2026-12-15T13:05:38.442Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 2
     },
     {
       "id": "12345",
@@ -11944,9 +12104,9 @@
       "missing_requirements": [],
       "relevance_reason": "Strong alignment across role title, required years of experience, core technical stack, and responsibilities, located in one of the candidate's preferred locations (Riyadh).",
       "relevance_analysed_at": "2026-12-13T19:22:34.508Z",
-      "resume_tailoring_attempts": 1,
+      "resume_tailoring_attempts": 2,
       "resume_tailoring_version": 4,
-      "resume_tailoring_error": "The summary contains numbers that are not in the achievements list (60). Use only the facts given. The summary copies claims from the job description that are not in the experience bullets: Riyadh. Use only facts from the experience bullets.",
+      "resume_tailoring_error": "The summary copies claims from the job description that are not in the experience bullets: Riyadh. Use only facts from the experience bullets.",
       "contacts_discovered_at": "2026-12-13T19:32:24.012Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 1
@@ -12093,7 +12253,208 @@
         "created_at": "2026-12-13T19:28:46.156Z"
       },
       "resume_tailoring_attempts": 1,
-      "resume_tailoring_version": 4
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-15T13:06:05.410Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "11830ecb7711a061",
+      "title": "Senior React Developer",
+      "company": "FRESME Global",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "Hybrid/Remote",
+      "employment_type": "Full-time",
+      "experience_required": "4+ years",
+      "description": "Frontend engineering role focused on enterprise web applications, ERP, and FinTech product suites. Includes building high-performance React applications, optimizing UI performance, and mentoring junior developers.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Zustand",
+        "Redux Toolkit",
+        "REST APIs",
+        "Vite",
+        "Webpack",
+        "Git",
+        "WCAG 2.1",
+        "Cloud platforms"
+      ],
+      "posted_date": "2026-10-20",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Posted 20 October 2026",
+      "job_url": "https://www.fresme.com/global/careers/senior-react-developer",
+      "source": "FRESME Global Career Page",
+      "status": "rejected",
+      "discovered_at": "2026-12-15T12:56:45.886Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-15T12:56:59.720Z"
+    },
+    {
+      "id": "6d45c7d64285b381",
+      "title": "Full Stack Developer",
+      "company": "Ashiqsalama Packaging",
+      "location": "Ajman - United Arab Emirates (UAE)",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "1-5 years",
+      "description": "Design and implement responsive user interfaces, develop robust backend services and APIs, collaborate with UX/UI designers to transform wireframes into functional applications, and manage code using Git. Requires proficiency in front-end frameworks (React, Angular, or Vue.js) and server-side languages (Node.js, Python, or Java).",
+      "skills": [
+        "Web Developer",
+        "Debugging",
+        "Node.js",
+        "Solutions Developer",
+        "React",
+        "Full Stack Engineer",
+        "System Developer",
+        "Git",
+        "Typescript",
+        "Supabase",
+        "Angular",
+        "Vue.js",
+        "Python",
+        "Java"
+      ],
+      "posted_date": "2026-12-13",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Naukrigulf Job Alert email received 2026-12-14T03:31:09.000Z (listed as \"1d\")",
+      "job_url": "https://www.naukrigulf.com/full-stack-developer-jobs-in-ajman-uae-in-ashiqsalama-packaging-1-to-3-years-n-cd-385585-jid-121226000071",
+      "source": "Naukrigulf Job Alert",
+      "alert_key": "naukrigulf:ashiqsalama packaging|full stack developer",
+      "status": "relevant",
+      "alert_url": "https://ccs-tracking.naukrigulf.com?data=%7B%22deviceType%22%3A%22WEB%22%2C%22additionalParams%22%3A%7B%7D%2C%22communicationId%22%3A%226b1f619cad1f33ee3f79a783%22%2C%22clickPosition%22%3A10%2C%22communicationType%22%3A%22mail%22%2C%22templateId%22%3A%22ng-reco-mail-tmpl_v2%22%2C%22encRecipientId%22%3A%22412%3ARHc5tDLgElHzT%5C%2F1%2B0Lnt%5C%2F84rSl28daNOZN7oquiZ7aPJWmGMFQOK8w%3D%3D%22%2C%22userId%22%3A%2266684895%22%2C%22eventCode%22%3A%22ng_js_reco_mailer1%22%2C%22encEmail%22%3A%22a2751d74e34bda3f46012dd5f116b4b44b621c5371d5ca57c1e8d253e3fd919fb8197ded423be680%22%2C%22mailType%22%3A%22reco%22%2C%22recipientType%22%3A%22jobseeker%22%2C%22provider%22%3A%22EmailSmtpProviderDRNaukriGulf%22%2C%22mailerId%22%3A%22ng_js_reco_mailer1_20261214%22%2C%22appId%22%3A120%2C%22tenantId%22%3A%222%22%2C%22eventName%22%3A%22communicationClick%22%2C%22initTime%22%3A1797218716355%7D&redirect=https%3A%2F%2Fwww.naukrigulf.com%2Fnglogin%2Fuser%2FmailerLogin%3Fconmailer%3D3b63c181970add0dfdede7837070f663b9e689eac74e20b9cd22eff835d316b5%257C%7E%257Cc2hhaWtoc2hvZWI3MTFAZ21haWwuY29t%257C%252A%252A%252A%252A%257C1%257C%7E%7E%257C1797477924770%26rUrl%3Dhttps%3A%2F%2Fwww.naukrigulf.com%2Ffull-stack-developer-jobs-in-ajman-uae-in-ashiqsalama-packaging-1-to-3-years-n-cd-385585-jid-121226000071%253Futm_medium%253Demail%2526utm_source%253Dreco%2526utm_campaign%253DrecoEmail%2526mailerId%253Dng_js_reco_mailer1_20261214%2526lang%253Den%2526filename%253D121226000071%2526jobPosition%253D5%2526utm_term%253D9%26utm_medium%3Demail%26utm_source%3Dreco%26utm_campaign%3DrecoEmail%26mailerId%3Dng_js_reco_mailer1_20261214%26lang%3Den%26filename%3D121226000071%26jobPosition%3D5%26utm_term%3D9",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-15T12:56:59.532Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-15T12:56:59.720Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.9,
+      "matched_requirements": [
+        "React",
+        "Node.js",
+        "TypeScript",
+        "Full Stack development",
+        "Responsive UI design",
+        "API development"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job is highly relevant as it matches the candidate's target roles, technical stack (React, Node.js, TypeScript), and experience level. The candidate's background in both frontend and backend development makes them well-suited for this Full Stack Developer role in Ajman.",
+      "relevance_analysed_at": "2026-12-15T12:58:56.691Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "python",
+        "india": false,
+        "title": "Full Stack Developer",
+        "summary": "Full Stack Developer with 5 years of experience in React, TypeScript, Node.js, and Python. Built a production appointment booking platform with Next.js and .NET, integrating Microsoft Teams and SMS notifications. Developed AI-powered analytics dashboards using React, Vite, and FastAPI, delivering high-performance data visualizations. Resolved complex penetration-test findings and optimized API response times across 11 client environments. Based in Dubai, available immediately and open to relocating to Ajman.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "TypeScript",
+              "Next.js",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Responsive Design",
+              "Storybook",
+              "Micro Frontends",
+              "Module Federation",
+              "Figma (design handoff)",
+              "Cross-browser Compatibility"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "React Hooks",
+              "Context API",
+              "React Router"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman",
+              "SSE/WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "Node.js",
+              "ASP.NET Core (C#)",
+              "SQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-15T13:04:29.554Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-15T13:06:33.918Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1
     }
   ],
   "contacts": [
@@ -43411,15 +43772,15 @@
       "id": "a2eef0d72b42a466",
       "job_id": "55279eaa8552e11b",
       "name": "Talal Toukan",
-      "role": "Head of Engineering",
+      "role": "Co-Founder & CTO",
       "company": "Ziina",
       "email": null,
       "linkedin_url": "https://linkedin.com/in/ttoukan",
-      "source_url": "https://theorg.com/org/ziina/teams/engineering-and-finance",
-      "source": "The Org / LinkedIn",
-      "contact_type": "engineering_manager",
+      "source_url": "https://linkedin.com/in/ttoukan",
+      "source": "LinkedIn",
+      "contact_type": "hiring_manager",
       "email_verified": false,
-      "evidence": "Listed as Head of Engineering at Ziina; LinkedIn confirms 'Head of Engineering Ziina' in Dubai (2024-). Relevant to Senior Full-Stack Engineer hire on engineering team.",
+      "evidence": "Talal Toukan is identified as the Co-Founder & CTO of Ziina, previously serving as the Head of Engineering, and leads the technical strategy and engineering team, making him highly relevant for a Senior Full-Stack Engineer role.",
       "status": "validated",
       "validation_reason": null
     },
@@ -77326,6 +77687,150 @@
       "contact_type": "talent_acquisition",
       "email_verified": false,
       "evidence": "Omar Mohsen is the Talent Acquisition Manager (Tech) at Tamara (since Feb 2025) and is actively involved in hiring for technical roles in the region, as indicated by his profile and recent activity regarding Tamara's hiring initiatives.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "14897aeb125f1095",
+      "job_id": "55279eaa8552e11b",
+      "name": "Harshad Manglani",
+      "role": "Engineering Lead",
+      "company": "Ziina",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://linkedin.com/company/ziina",
+      "source": "LinkedIn (Ziina Company Page)",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Harshad Manglani is explicitly mentioned in official Ziina engineering communications as an Engineering Lead who shares technical insights and architectural decisions for the company's platform, identifying him as a key manager for engineering roles.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "6a5b0e2aee0f9c71",
+      "job_id": "1",
+      "name": "Usman Azim",
+      "role": "Co-Founder / CTO",
+      "company": "Numi",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://linkedin.com/company/numi-app",
+      "source": "LinkedIn",
+      "contact_type": "hiring_manager",
+      "email_verified": false,
+      "evidence": "Listed as Co-Founder and CTO of Numi, an AI-powered personal finance platform, responsible for technical leadership.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "d2f398f8c4a7e355",
+      "job_id": "1",
+      "name": "Leni Andronicos",
+      "role": "Co-Founder & CEO",
+      "company": "Numi",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/leni-andronicos-154a642a",
+      "source_url": "https://linkedin.com/company/numi-app",
+      "source": "LinkedIn",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "Co-Founder and CEO of Numi, overseeing the company's growth and hiring.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "b66501dfdfa1714d",
+      "job_id": "a27609d5c94f84c6",
+      "name": "Imam Al Mahadhi S",
+      "role": "Global Technical Recruiter",
+      "company": "Halian",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/imam-al-mahadhi-s-b076a0227",
+      "source_url": "https://linkedin.com/in/imam-al-mahadhi-s-b076a0227",
+      "source": "LinkedIn Profile",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Imam Al Mahadhi S is a Global Technical Recruiter at Halian specializing in AI, Data, Software, and Cloud hiring in the UAE. His profile indicates he actively recruits for technical roles in Abu Dhabi and Dubai and partners with hiring managers for recruitment outcomes.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "f2581dc071a92170",
+      "job_id": "a27609d5c94f84c6",
+      "name": "Udit Ekbote",
+      "role": "Talent Acquisition Consultant",
+      "company": "Halian",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/uditekbote",
+      "source_url": "https://linkedin.com/in/uditekbote",
+      "source": "LinkedIn Profile",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Udit Ekbote is a Talent Acquisition Consultant at Halian based in Dubai, UAE. His profile confirms he connects with potential candidates for IT job prospects within the GCC and manages recruitment for technical roles.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "a2bded36ffa9b4e7",
+      "job_id": "54321",
+      "name": "Baber Shaikh",
+      "role": "Head of Engineering",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://ae.linkedin.com/in/babershaikh",
+      "source_url": "https://www.careem.com/en-ae/engineering-at-careem/",
+      "source": "Official company careers page",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Listed as Head of Engineering at Careem on the official 'Engineering at Careem' page, making him highly relevant for engineering roles including React Frontend Engineer.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "191dde6198a6ff34",
+      "job_id": "54321",
+      "name": "Neha Khan",
+      "role": "Talent Acquisition Partner",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/nehanadeemkhan",
+      "source_url": "https://linkedin.com/in/nehanadeemkhan",
+      "source": "Public professional profile (LinkedIn)",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Verified Talent Acquisition Partner at Careem, actively recruiting for mid-senior level roles in the Middle East and GCC region.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "dbde6e1afdced6e4",
+      "job_id": "6d45c7d64285b381",
+      "name": "Ashiq Salama",
+      "role": "Founder / Owner",
+      "company": "Ashiqsalama Packaging",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://www.google.com/maps/place?q=place_id:ChIJgw4ObjlZXz4RyFVZKvkOY_w",
+      "source": "Google Maps Customer Reviews",
+      "contact_type": "hiring_manager",
+      "email_verified": false,
+      "evidence": "Customer reviews on Google Maps explicitly mention receiving exceptional service from 'Ashiq Salama' and credit him for managing design and production requests directly.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "0317b0584239ac22",
+      "job_id": "6d45c7d64285b381",
+      "name": "Ashiqsalama Packaging Official Channel",
+      "role": "Company Contact",
+      "company": "Ashiqsalama Packaging",
+      "email": null,
+      "linkedin_url": "https://ae.linkedin.com/company/ashiq-salama-packaging",
+      "source_url": "https://ashiqsalama.com/",
+      "source": "Official Company Website",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "Official company website and LinkedIn page provide contact options (phone, WhatsApp) for business inquiries and custom order coordination.",
       "status": "validated",
       "validation_reason": null
     }
@@ -113573,6 +114078,111 @@
       "generated_at": "2026-12-13T19:34:48.519Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "55279eaa8552e11b",
+      "contact_id": "f057598ad18bec0b",
+      "recipient_name": "Ziina hiring team",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/Ziina/e1f0f84a-2867-45a6-967d-44462c66ce59",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "55279eaa8552e11b:f057598ad18bec0b",
+      "generated_at": "2026-12-15T13:06:58.054Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1",
+      "contact_id": "d2f398f8c4a7e355",
+      "recipient_name": "Leni Andronicos",
+      "recipient_email": null,
+      "subject": "Referral request: Frontend Engineer at Numi | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://numi.finance/job-frontend-engineer",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1:d2f398f8c4a7e355",
+      "generated_at": "2026-12-15T13:06:59.073Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "a27609d5c94f84c6",
+      "contact_id": "b66501dfdfa1714d",
+      "recipient_name": "Imam Al Mahadhi S",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://halian.com/jobs/senior-frontend-engineer-241142",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "a27609d5c94f84c6:b66501dfdfa1714d",
+      "generated_at": "2026-12-15T13:07:00.248Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "a27609d5c94f84c6",
+      "contact_id": "f2581dc071a92170",
+      "recipient_name": "Udit Ekbote",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://halian.com/jobs/senior-frontend-engineer-241142",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "a27609d5c94f84c6:f2581dc071a92170",
+      "generated_at": "2026-12-15T13:07:01.078Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "54321",
+      "contact_id": "a2bded36ffa9b4e7",
+      "recipient_name": "Baber Shaikh",
+      "recipient_email": null,
+      "subject": "Referral request: React Frontend Engineer at Careem | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://jobs.lever.co/careem/54321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "54321:a2bded36ffa9b4e7",
+      "generated_at": "2026-12-15T13:07:05.384Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "54321",
+      "contact_id": "191dde6198a6ff34",
+      "recipient_name": "Neha Khan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/careem/54321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "54321:191dde6198a6ff34",
+      "generated_at": "2026-12-15T13:07:06.306Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "6d45c7d64285b381",
+      "contact_id": "0317b0584239ac22",
+      "recipient_name": "Ashiqsalama Packaging hiring team",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.naukrigulf.com/full-stack-developer-jobs-in-ajman-uae-in-ashiqsalama-packaging-1-to-3-years-n-cd-385585-jid-121226000071",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "6d45c7d64285b381:0317b0584239ac22",
+      "generated_at": "2026-12-15T13:07:09.876Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -116951,6 +117561,62 @@
     {
       "id": "imap:1884482472165824380",
       "processed_at": "2026-12-13T19:21:02.921Z"
+    },
+    {
+      "id": "imap:1884490022283823193",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884497571948285250",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884520782860833519",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884527770374802992",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884535321018545164",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884542870347751010",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884557850648968327",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884559208496596744",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884570378725031369",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884610951564414529",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884618369031827580",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884625918082938850",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884633468896978407",
+      "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884641017326687427",
+      "processed_at": "2026-12-15T12:56:59.619Z"
     }
   ],
   "bounced_emails": [
@@ -116959,5 +117625,6 @@
     "hello@ruya.ai",
     "info@wassel.re",
     "recruitment.sg@circles.asia"
-  ]
+  ],
+  "last_scheduled_run_at": "2026-12-15T12:56:25.730Z"
 }
