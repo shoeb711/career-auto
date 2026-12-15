@@ -24,7 +24,7 @@ const SKIP_WHEN_LATE = new Set([
 
 // Steps marked optional: if they fail, the run continues (e.g. the AI web
 // search failing must not stop job alerts, resumes and emails).
-const OPTIONAL_STEPS = new Set(["Job Discovery", "Careers Email Fallback"]);
+const OPTIONAL_STEPS = new Set(["Job Discovery", "Careers Email Fallback", "Daily Digest"]);
 
 const STEPS = [
   ["Job Discovery", "run-hermes.js"],
@@ -43,6 +43,9 @@ const STEPS = [
   ["Referral Outreach Generation", "run-referral-outreach.js"],
   ["Outreach Validation", "validate-outreach.js"],
   ["Gmail Outreach", "run-gmail-outreach.js"],
+  // One email a day to the candidate: jobs, people's LinkedIn profiles and
+  // ready-to-paste messages. Never fails.
+  ["Daily Digest", "run-daily-digest.js"],
 ];
 
 function runStep(name, script) {

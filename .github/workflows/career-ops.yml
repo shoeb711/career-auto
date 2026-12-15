@@ -77,6 +77,8 @@ jobs:
       # Minutes of pipeline work before the slow steps stop and the run goes
       # straight to emails (keeps it under the 45-minute job timeout).
       CAREER_OPS_BUDGET_MINUTES: ${{ vars.CAREER_OPS_BUDGET_MINUTES || '25' }}
+      # Where the daily LinkedIn list goes (default: the candidate's own email).
+      DIGEST_TO: ${{ vars.DIGEST_TO }}
 
     steps:
       - name: Checkout repository
@@ -218,6 +220,7 @@ jobs:
           # The email preview plus the tailored resume PDFs it would attach.
           path: |
             data/outreach-preview.txt
+            data/digest-preview.html
             data/tailored-resumes/
           if-no-files-found: ignore
           retention-days: 7
