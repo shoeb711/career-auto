@@ -2645,7 +2645,8 @@
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
       "careers_fallback_checked_at": "2026-12-15T13:06:35.281Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "3a297876f0ba0c39",
@@ -3993,7 +3994,8 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-11T21:19:20.558Z",
       "contacts_found": 3,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 1,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "6e96922171d8cf44",
@@ -6862,7 +6864,8 @@
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-15T13:06:37.014Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "fe2b2d1f21bcb79b",
@@ -7041,7 +7044,8 @@
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-15T13:06:37.091Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "6bbb091806096cc2",
@@ -7335,7 +7339,8 @@
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-15T13:06:38.291Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "linkedin-876293401",
@@ -7471,7 +7476,8 @@
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-15T13:06:53.303Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "linkedin-998237462",
@@ -7621,7 +7627,8 @@
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-15T13:06:53.393Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "linkedin-223498172",
@@ -7763,7 +7770,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-11T21:19:49.813Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-16T06:45:34.025Z",
+      "careers_email": null
     },
     {
       "id": "8b2ff42963ab7f59",
@@ -8352,7 +8361,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-11T21:20:23.611Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-16T06:45:35.345Z",
+      "careers_email": null
     },
     {
       "id": "fe-riyadh-002",
@@ -8638,7 +8649,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-11T21:20:36.776Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-16T06:45:49.977Z",
+      "careers_email": null
     },
     {
       "id": "fe-dubai-004",
@@ -8783,7 +8796,10 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-12T20:06:18.780Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 3
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-16T06:45:50.061Z",
+      "careers_email": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "6a59732061982e4b",
@@ -9754,9 +9770,11 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-13T19:29:00.045Z",
+      "contacts_discovered_at": "2026-12-16T06:44:33.784Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 2
+      "contact_discovery_attempts": 3,
+      "careers_fallback_checked_at": "2026-12-16T06:45:50.127Z",
+      "careers_email": null
     },
     {
       "id": "9977b18eecafcf14",
@@ -9953,7 +9971,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-13T19:29:16.322Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 2
+      "contact_discovery_attempts": 2,
+      "careers_fallback_checked_at": "2026-12-16T06:45:52.449Z",
+      "careers_email": null
     },
     {
       "id": "72d95978e659be78",
@@ -10560,9 +10580,9 @@
       "resume_tailoring_attempts": 2,
       "resume_tailoring_version": 4,
       "resume_tailoring_error": "The summary copies claims from the job description that are not in the experience bullets: Riyadh. Use only facts from the experience bullets.",
-      "contacts_discovered_at": "2026-12-13T19:31:54.238Z",
+      "contacts_discovered_at": "2026-12-16T06:45:06.263Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 2
+      "contact_discovery_attempts": 3
     },
     {
       "id": "20d72a8cbb45d864",
@@ -12055,9 +12075,10 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-13T19:32:07.124Z",
+      "contacts_discovered_at": "2026-12-16T06:45:20.352Z",
       "contacts_found": 4,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 2,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "67890",
@@ -12107,9 +12128,9 @@
       "resume_tailoring_attempts": 2,
       "resume_tailoring_version": 4,
       "resume_tailoring_error": "The summary copies claims from the job description that are not in the experience bullets: Riyadh. Use only facts from the experience bullets.",
-      "contacts_discovered_at": "2026-12-13T19:32:24.012Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 1
+      "contacts_discovered_at": "2026-12-16T06:45:33.513Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 2
     },
     {
       "id": "54321",
@@ -12455,6 +12476,40 @@
       "contacts_discovered_at": "2026-12-15T13:06:33.918Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1
+    },
+    {
+      "id": "rased-software-engineer-frontend",
+      "title": "Software Engineer Frontend",
+      "company": "Rased",
+      "location": "Riyadh - Saudi Arabia",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "2 - 5 Years",
+      "description": "Frontend developer focused on React.js and Next.js for building scalable, high-performance web applications, including complex enterprise-level dashboards and CRM systems.",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "REST APIs",
+        "Git",
+        "D3.js"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://naukrigulf.com/software-engineer-frontend-jobs-in-riyadh-saudi-arabia-in-rased-2-to-5-years-n-cd-381690-jid-011126000033",
+      "source": "Naukrigulf",
+      "status": "rejected",
+      "discovered_at": "2026-12-16T06:44:14.401Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-16T06:44:17.628Z"
     }
   ],
   "contacts": [
@@ -29022,7 +29077,8 @@
       "evidence": "Tariq Khatri is the Engineering Manager at AI71, responsible for leading the engineering squad and overseeing the engineering pipeline including front-end, back-end, and AI development.",
       "status": "validated",
       "validation_reason": null,
-      "source": "LinkedIn profile showing Tariq Khatri as Engineering Manager at AI71 (Mar 2025 – Present, Abu Dhabi, UAE)"
+      "source": "LinkedIn profile showing Tariq Khatri as Engineering Manager at AI71 (Mar 2025 – Present, Abu Dhabi, UAE)",
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "41563fbc18705531",
@@ -29038,7 +29094,8 @@
       "evidence": "Munadel Jaitawi's LinkedIn profile shows he is a Software Engineering Manager at AI71 in Abu Dhabi, United Arab Emirates, with experience leading AI solutions teams. Engineering managers oversee hiring for technical roles including frontend positions.",
       "status": "validated",
       "validation_reason": null,
-      "source": "LinkedIn Profile"
+      "source": "LinkedIn Profile",
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "e3ece7839ff8c535",
@@ -32133,7 +32190,8 @@
       "email_verified": false,
       "evidence": "Bernard Santos is listed as Senior Frontend Engineering Manager at Binance (Jun 2022 - Present) on his LinkedIn profile. He leads the frontend engineering team at Binance, making him a relevant contact for a Senior Frontend Engineer role.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "2c32bb4109cecddf",
@@ -33141,7 +33199,8 @@
       "email_verified": false,
       "evidence": "LinkedIn profile lists 'Recruiter at Ziina زينة' (May 2025–Present, Dubai); direct recruiting contact for Ziina roles.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "bfbd3e80d2bde0a9",
@@ -33509,7 +33568,8 @@
       "email_verified": false,
       "evidence": "Kevin Thackray is listed as Lead Engineer at Binance Dubai since Sep 2022, Department: Engineering and Technical, Level: Head. Relevant because the Stablecoin/Web3 Wallet engineering role is a Binance Dubai-based engineering position and this contact leads engineering in the same office.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "348dec5bb31f6d67",
@@ -33557,7 +33617,8 @@
       "email_verified": false,
       "evidence": "Ankush Singhal is Lead Engineer at Binance Dubai (current since Apr 2022), Department: Engineering and Technical, Level: Head. Relevant as an engineering leader in the same Dubai office where the Stablecoin/Web3 Wallet engineering role is based.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "c02cea583d8bce3f",
@@ -35141,7 +35202,8 @@
       "email_verified": false,
       "evidence": "Listed as Talent Acquisition Director on official Chalhoub Group People & Culture page; oversees TA for Dubai/UAE roles including tech positions.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "7ef938bc81686391",
@@ -38213,7 +38275,8 @@
       "email_verified": false,
       "evidence": "Engineering Lead at Ziina (YC-backed); previously at ByteDance/PhonePe; active on Ziina engineering posts — relevant engineering manager contact.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "5f3625116aed687e",
@@ -42422,7 +42485,8 @@
       "email_verified": false,
       "evidence": "Talal Toukan is currently the Co-Founder & Head of Engineering at Ziina in Dubai, United Arab Emirates, with this role starting September 2024 and continuing to present (2 years and 1 month duration). Prior to this, he served as Engineering Manager at Ziina from January 2023 to September 2024. As the Head of Engineering, he oversees the engineering organization and would be involved in hiring decisions for engineering roles such as the Full-Stack Engineer position. This makes him a relevant hiring manager contact for the job.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "ec824b0bce646bd3",
@@ -62479,7 +62543,8 @@
       "source_url": "https://linkedin.com/in/mark-hughes-796b9014",
       "source": "LinkedIn",
       "status": "rejected",
-      "validation_reason": "EVIDENCE_MISSING"
+      "validation_reason": "EVIDENCE_MISSING",
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "4e5ae9cefdf422db",
@@ -68408,7 +68473,8 @@
       "email_verified": false,
       "evidence": "Public LinkedIn profile states 'Manager - Tech Architecture | Ecommerce Innovation Leader | Level Shoes, Chalhoub Group' since March 2020 in Dubai; directly tied to Level Shoes technology leadership.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "c351128da8ac36d3",
@@ -68424,7 +68490,8 @@
       "email_verified": false,
       "evidence": "Public LinkedIn profile shows 'Head of Software Engineering at Chalhoub Group' since October 2025 and prior 'Senior Software Engineering Manager' since October 2023 in Dubai, UAE.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "cf503334f5ad83ec",
@@ -76200,7 +76267,8 @@
       "email_verified": false,
       "evidence": "Karan Pinto is listed as the Chief Technology & Growth Officer at The Utopia Studio, the entity hosting the founding engineering job posting. As the technical lead, he is directly relevant to the hiring process for a Founding Product Engineer.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "a272a2766360ab07",
@@ -76376,7 +76444,8 @@
       "email_verified": false,
       "evidence": "Oliver Graham-Yooll is listed as Studio Director and Chief Product & Operations Officer at The Utopia Studio, which is the entity hiring the Founding Product Engineer. The job description explicitly states the role reports to the Studio Director.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "2f4b071ed96a1684",
@@ -76728,7 +76797,8 @@
       "email_verified": false,
       "evidence": "Abdelrahman Mattar is a Founding Engineer at The Utopia Studio. As a current engineer in the same team the candidate is applying for, he is a highly relevant contact.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "580e94a0a340b36f",
@@ -76824,7 +76894,8 @@
       "email_verified": false,
       "evidence": "Samir Mohamed is an Engineering Manager at Talabat currently leading cross-functional teams including frontend engineers, as detailed on his professional LinkedIn profile.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "1283ce05dbe47aa7",
@@ -77400,7 +77471,8 @@
       "email_verified": false,
       "evidence": "Raya Madsamun is identified as a Senior Technical Recruiter at talabat, with documented experience in sourcing and hiring Software Engineers (including Frontend) for talabat offices in the Middle East.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
     },
     {
       "id": "81fe65ce2303e11c",
@@ -77831,6 +77903,167 @@
       "contact_type": "company_recruiting_contact",
       "email_verified": false,
       "evidence": "Official company website and LinkedIn page provide contact options (phone, WhatsApp) for business inquiries and custom order coordination.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "3ee47bdcee8e6e9e",
+      "job_id": "0cc780c042818ec9",
+      "name": "Yasir Sohrab Abbasi",
+      "role": "Sr. Director, Enterprise Sales MEA & HoD Delivery Excellence (Data & AI)",
+      "company": "Datamatics Technologies",
+      "email": null,
+      "linkedin_url": "https://sa.linkedin.com/in/yasirabbasi",
+      "source_url": "https://linkedin.com/company/82090102",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Yasir Sohrab Abbasi is listed as the Head of Delivery Excellence and Sr. Director at Datamatics Technologies (Riyadh), which oversees the technical delivery teams where the Frontend Developer role would report.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "1e27a03d7de2b386",
+      "job_id": "0cc780c042818ec9",
+      "name": "Burhan Khan",
+      "role": "CEO/MD",
+      "company": "Datamatics Technologies",
+      "email": null,
+      "linkedin_url": "https://ae.linkedin.com/in/burhan-khan-7230995",
+      "source_url": "https://linkedin.com/company/82090102",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Burhan Khan is the CEO/Managing Director of Datamatics Technologies and is actively involved in technical team growth and regional operations in the Middle East.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "119579ff236ca58e",
+      "job_id": "cbbffaa9c62a639f",
+      "name": "Hasham Rasheed",
+      "role": "Software Engineering Manager",
+      "company": "Intelmatix",
+      "email": null,
+      "linkedin_url": "https://theorg.com/org/intelmatix/org-chart/hasham-rasheed",
+      "source_url": "https://theorg.com/org/intelmatix/org-chart/hasham-rasheed",
+      "source": "The Org",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Hasham Rasheed is listed as a Software Engineering Manager at Intelmatix on The Org, a business organization directory.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "4fdd28ac3e499568",
+      "job_id": "cbbffaa9c62a639f",
+      "name": "Ahmad Alabdulkareem",
+      "role": "Co-Founder and Chief Technology Officer",
+      "company": "Intelmatix",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/ahmadkareem",
+      "source_url": "https://linkedin.com/in/ahmadkareem",
+      "source": "LinkedIn",
+      "contact_type": "hiring_manager",
+      "email_verified": false,
+      "evidence": "Ahmad Alabdulkareem is the co-Founder and Chief Technology Officer of Intelmatix, as verified by his public professional profile.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "d90a0d35223ac7a9",
+      "job_id": "12345",
+      "name": "Ahmed Al Lamki",
+      "role": "Talent Acquisition Recruiter",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/ahmed-al-lamki-b5984b1b1",
+      "source_url": "https://linkedin.com/in/ahmed-al-lamki-b5984b1b1",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Listed as a Talent Acquisition Recruiter at talabat on his official LinkedIn profile, currently based in Dubai.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "03d597f8f512451d",
+      "job_id": "12345",
+      "name": "Genevieve Owens",
+      "role": "Director Talent Acquisition",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/genevieveowens",
+      "source_url": "https://linkedin.com/in/genevieveowens",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Director of Talent Acquisition at talabat, leading hiring initiatives in the Middle East region as per her LinkedIn profile.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "1c5a41b2c04fb6d1",
+      "job_id": "12345",
+      "name": "Nada Hamad",
+      "role": "Talent Acquisition Manager",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/nada-hamad-a033ba15b",
+      "source_url": "https://linkedin.com/in/nada-hamad-a033ba15b",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Talent Acquisition Manager at talabat based in Dubai, with extensive experience in the company's recruiting department.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "0554acce256ac088",
+      "job_id": "12345",
+      "name": "Alaa Salah",
+      "role": "Engineering Manager",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/asalah7731",
+      "source_url": "https://linkedin.com/in/asalah7731",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Engineering Manager at talabat, leading Design Experience and Release & Automation for the mobile domain. Relevant for frontend-heavy engineering roles.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-16T06:46:54.992Z"
+    },
+    {
+      "id": "ccc2c2684a0591b8",
+      "job_id": "67890",
+      "name": "Philipp Carl B.",
+      "role": "Engineering Manager II",
+      "company": "Tamara",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/pcbaecker",
+      "source_url": "https://linkedin.com/in/pcbaecker",
+      "source": "Public professional profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Philipp Carl B. is an Engineering Manager II at Tamara based in Riyadh, leading cross-functional teams delivering core checkout experiences across web and backend, which aligns directly with the requirements for the Frontend Developer role for the Buy Now, Pay Later platform.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "aeaae01daa14cde2",
+      "job_id": "67890",
+      "name": "Harits F.",
+      "role": "Engineering Manager",
+      "company": "Tamara",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/haritsfahreza",
+      "source_url": "https://linkedin.com/in/haritsfahreza",
+      "source": "Public professional profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Harits F. is an Engineering Manager at Tamara based in Riyadh, specializing in tech leadership and scaling engineering teams, making him a relevant contact for engineering hiring inquiries.",
       "status": "validated",
       "validation_reason": null
     }
@@ -114183,6 +114416,156 @@
       "generated_at": "2026-12-15T13:07:09.876Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "0cc780c042818ec9",
+      "contact_id": "3ee47bdcee8e6e9e",
+      "recipient_name": "Yasir Sohrab Abbasi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://datamaticstechnologies.applytojob.com/apply/t3lV7KaHz5/Frontend-Developer",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "0cc780c042818ec9:3ee47bdcee8e6e9e",
+      "generated_at": "2026-12-16T06:45:53.952Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "0cc780c042818ec9",
+      "contact_id": "1e27a03d7de2b386",
+      "recipient_name": "Burhan Khan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://datamaticstechnologies.applytojob.com/apply/t3lV7KaHz5/Frontend-Developer",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "0cc780c042818ec9:1e27a03d7de2b386",
+      "generated_at": "2026-12-16T06:45:56.642Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "cbbffaa9c62a639f",
+      "contact_id": "119579ff236ca58e",
+      "recipient_name": "Hasham Rasheed",
+      "recipient_email": null,
+      "subject": "Referral request: Full Stack Developer at Intelmatix | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://larajobs.com/jobs/intelmatix-full-stack-developer-8733",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "cbbffaa9c62a639f:119579ff236ca58e",
+      "generated_at": "2026-12-16T06:45:59.119Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "cbbffaa9c62a639f",
+      "contact_id": "4fdd28ac3e499568",
+      "recipient_name": "Ahmad Alabdulkareem",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://larajobs.com/jobs/intelmatix-full-stack-developer-8733",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "cbbffaa9c62a639f:4fdd28ac3e499568",
+      "generated_at": "2026-12-16T06:46:01.798Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "12345",
+      "contact_id": "d90a0d35223ac7a9",
+      "recipient_name": "Ahmed Al Lamki",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat/job/Dubai-UAE/Senior-Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "12345:d90a0d35223ac7a9",
+      "generated_at": "2026-12-16T06:46:09.940Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "12345",
+      "contact_id": "03d597f8f512451d",
+      "recipient_name": "Genevieve Owens",
+      "recipient_email": null,
+      "subject": "Referral request: Senior Frontend Engineer at Talabat | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat/job/Dubai-UAE/Senior-Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "12345:03d597f8f512451d",
+      "generated_at": "2026-12-16T06:46:19.842Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "12345",
+      "contact_id": "1c5a41b2c04fb6d1",
+      "recipient_name": "Nada Hamad",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat/job/Dubai-UAE/Senior-Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "12345:1c5a41b2c04fb6d1",
+      "generated_at": "2026-12-16T06:46:26.413Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "12345",
+      "contact_id": "0554acce256ac088",
+      "recipient_name": "Alaa Salah",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat/job/Dubai-UAE/Senior-Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "12345:0554acce256ac088",
+      "generated_at": "2026-12-16T06:46:31.246Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "67890",
+      "contact_id": "ccc2c2684a0591b8",
+      "recipient_name": "Philipp Carl B.",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://tamara.co/careers/jobs/67890",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "67890:ccc2c2684a0591b8",
+      "generated_at": "2026-12-16T06:46:32.804Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "67890",
+      "contact_id": "aeaae01daa14cde2",
+      "recipient_name": "Harits F.",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://tamara.co/careers/jobs/67890",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "67890:aeaae01daa14cde2",
+      "generated_at": "2026-12-16T06:46:34.403Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -117617,6 +118000,50 @@
     {
       "id": "imap:1884641017326687427",
       "processed_at": "2026-12-15T12:56:59.619Z"
+    },
+    {
+      "id": "imap:1884647949459873823",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884648566201556940",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884656115788272357",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884657756683635597",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884658232848029820",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884658382592612848",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884663668548991864",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884671216841098200",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884678766410185112",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884705156659217970",
+      "processed_at": "2026-12-16T06:44:17.523Z"
+    },
+    {
+      "id": "imap:1884708963635886627",
+      "processed_at": "2026-12-16T06:44:17.523Z"
     }
   ],
   "bounced_emails": [
@@ -117626,5 +118053,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-15T12:56:25.730Z"
+  "last_scheduled_run_at": "2026-12-16T06:43:29.959Z"
 }
