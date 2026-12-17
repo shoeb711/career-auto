@@ -5670,11 +5670,11 @@
       "id": "6756e1b885dabd84",
       "title": "Senior React Developer",
       "company": "FRESME",
-      "location": "Riyadh, Saudi Arabia",
-      "work_mode": "Remote (GCC)",
+      "location": "Riyadh, Saudi Arabia / Remote",
+      "work_mode": "Hybrid/Remote",
       "employment_type": "Full-time",
       "experience_required": "4+ years",
-      "description": "Senior React Developer to build enterprise web applications for ERP and FinTech product suites, optimizing for performance, accessibility, and bilingual Arabic RTL support.",
+      "description": "Building high-performance React applications for ERP and FinTech product suites, including enterprise-grade dashboards and customer-facing platforms.",
       "skills": [
         "React",
         "TypeScript",
@@ -5686,19 +5686,19 @@
         "Webpack",
         "Git"
       ],
-      "posted_date": "2026-10-19",
+      "posted_date": "2026-10-20",
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": "Page mentions posted date 19 October 2026",
+      "posting_source_evidence": "20 October 2026",
       "job_url": "https://www.fresme.com/sa/careers/senior-react-developer",
       "source": "FRESME Careers",
       "status": "rejected",
       "rechecked": true,
-      "discovered_at": "2026-12-12T19:56:30.285Z",
+      "discovered_at": "2026-12-17T16:47:55.832Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
-      "validated_at": "2026-12-12T19:56:33.593Z"
+      "validated_at": "2026-12-17T16:48:25.179Z"
     },
     {
       "id": "17df01e8ba5998f9",
@@ -10903,11 +10903,12 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-15T13:05:05.355Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-17T16:54:31.913Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-16T18:18:47.905Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-17T16:58:34.738Z"
     },
     {
       "id": "2",
@@ -11485,9 +11486,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-15T13:05:23.700Z",
+      "contacts_discovered_at": "2026-12-17T16:54:44.485Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-16T18:19:01.497Z",
       "careers_email": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
@@ -12063,9 +12064,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-15T13:05:38.442Z",
+      "contacts_discovered_at": "2026-12-17T16:55:25.187Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-17T07:38:50.812Z",
       "careers_email": null
     },
@@ -12419,9 +12420,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-15T13:06:05.410Z",
+      "contacts_discovered_at": "2026-12-17T16:55:47.370Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "digested_at": "2026-12-16T18:19:18.509Z",
       "careers_fallback_checked_at": "2026-12-17T07:38:52.858Z",
       "careers_email": null
@@ -12620,11 +12621,12 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-15T13:06:33.918Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contacts_discovered_at": "2026-12-17T16:56:14.991Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-17T07:38:54.891Z",
-      "careers_email": null
+      "careers_email": null,
+      "digested_at": "2026-12-17T16:58:34.738Z"
     },
     {
       "id": "rased-software-engineer-frontend",
@@ -12885,7 +12887,9 @@
       "contacts_discovered_at": "2026-12-16T18:18:33.469Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-17T07:39:00.985Z"
+      "digested_at": "2026-12-17T07:39:00.985Z",
+      "careers_fallback_checked_at": "2026-12-17T16:58:04.018Z",
+      "careers_email": null
     },
     {
       "id": "f0626e8f7a4354da",
@@ -13090,7 +13094,9 @@
       "contacts_discovered_at": "2026-12-17T07:38:35.351Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-17T07:39:00.985Z"
+      "digested_at": "2026-12-17T07:39:00.985Z",
+      "careers_fallback_checked_at": "2026-12-17T16:58:04.449Z",
+      "careers_email": null
     },
     {
       "id": "059ecb13e6582c73",
@@ -13236,7 +13242,9 @@
       "contacts_discovered_at": "2026-12-17T07:38:42.275Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-17T07:39:00.985Z"
+      "digested_at": "2026-12-17T07:39:00.985Z",
+      "careers_fallback_checked_at": "2026-12-17T16:58:05.768Z",
+      "careers_email": null
     },
     {
       "id": "61bf214a2035e604",
@@ -13394,7 +13402,306 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-17T07:38:49.765Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-17T16:58:05.842Z",
+      "careers_email": null
+    },
+    {
+      "id": "3722153",
+      "title": "Frontend Developer",
+      "company": "Micronisus Systems",
+      "location": "Dubai, UAE",
+      "work_mode": "Onsite",
+      "employment_type": "Full-time",
+      "experience_required": "3 years",
+      "description": "Frontend Developer to design and build modern, scalable, and user-centric web interfaces for enterprise platforms and AI-powered applications, working with React.js.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Jest",
+        "Webpack",
+        "GraphQL",
+        "Redux",
+        "Material UI",
+        "HTML5",
+        "CSS3",
+        "REST APIs",
+        "Tailwind"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://wellfound.com/jobs/3722153-frontend-developer",
+      "source": "Wellfound",
+      "status": "rejected",
+      "discovered_at": "2026-12-17T16:47:55.832Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-17T16:48:25.179Z"
+    },
+    {
+      "id": "7wyexvei",
+      "title": "Front End Developer",
+      "company": "Headrace Apps W.L.L.",
+      "location": "Doha, Qatar",
+      "work_mode": "Onsite",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Frontend role integrating REST and GraphQL APIs, managing build tooling (Vite/webpack), and maintaining a shared component library in Storybook.",
+      "skills": [
+        "TypeScript",
+        "CSS",
+        "Vite",
+        "Webpack",
+        "ESLint",
+        "Prettier",
+        "Jest",
+        "React Testing Library",
+        "Playwright",
+        "Cypress"
+      ],
+      "posted_date": "2026-11-19",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "19 Nov 2026",
+      "job_url": "https://11jobs.co/job/front-end-developer-headrace-apps-w-l-l-doha-7wyexvei",
+      "source": "11jobs.co",
+      "status": "rejected",
+      "discovered_at": "2026-12-17T16:47:55.832Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-17T16:48:25.179Z"
+    },
+    {
+      "id": "f2d54e8c89220b59",
+      "title": "Frontend Developer",
+      "company": "Qatar Insurance Company (QIC)",
+      "location": "Doha, Qatar",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Frontend developer for the QIC Loyalty team to develop new features, maintain existing functionality, and create internal admin panels.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "Vue 3",
+        "React",
+        "WebView",
+        "CI/CD",
+        "GitHub Actions",
+        "GitLab CI",
+        "Redux",
+        "Zustand",
+        "REST APIs",
+        "OpenAPI",
+        "JWT"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://qic.digital/careers/frontend-developer",
+      "source": "QIC Digital Careers",
+      "status": "relevant",
+      "discovered_at": "2026-12-17T16:47:55.832Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-17T16:48:25.179Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "REST APIs",
+        "JWT",
+        "CI/CD"
+      ],
+      "missing_requirements": [
+        "Vue 3"
+      ],
+      "relevance_reason": "The job is a strong match for the candidate's profile. The candidate possesses the core technical stack (React, TypeScript, Redux) and has relevant experience in building complex UI components and dashboards. The location (Doha) is within the candidate's preferred regions.",
+      "relevance_analysed_at": "2026-12-17T16:53:09.633Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Developer",
+        "summary": "Frontend Developer with 5 years of experience building web applications and internal admin panels using React, TypeScript, JavaScript, Redux, and REST APIs. Architected admin portals and customer platforms featuring role-based access control, dynamic form validation, and interactive data tables. Engineered micro-frontend analytics dashboards and booking systems with secure JWT authentication, Axios interceptors, and automated CI/CD pipelines. Based in Dubai, available immediately and open to relocating to Doha.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "Next.js",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Micro Frontends",
+              "Responsive Design",
+              "React Table",
+              "ApexCharts",
+              "Storybook",
+              "Headless UI",
+              "Cross-browser Compatibility"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux",
+              "Zustand",
+              "Redux Toolkit",
+              "TanStack Query",
+              "Context API",
+              "React Hooks",
+              "React Router",
+              "Redux-Thunk"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "OpenAPI",
+              "JWT Auth",
+              "Axios",
+              "GraphQL",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Vite",
+              "CI/CD",
+              "Git",
+              "GitHub",
+              "GitLab",
+              "Azure Pipelines",
+              "Azure",
+              "Docker (basic)",
+              "Webpack",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Agile/Scrum",
+              "Web Security (pen-test fixes)",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "i18next",
+              "RTL/LTR",
+              "Code Reviews",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Developer.pdf",
+        "created_at": "2026-12-17T16:54:21.706Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-17T16:58:02.376Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "digested_at": "2026-12-17T16:58:34.738Z"
+    },
+    {
+      "id": "50bbb47cecb45bb0",
+      "title": "Lead Full-Stack Developer – Mobile & Platform",
+      "company": "MYNTED",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Lead Full-Stack Developer – Mobile & Platform for MYNTED, a collectibles marketplace in Dubai. You will own the technology, reporting directly to the CEO. Key responsibilities include taking over and launching the iOS and Android mobile app, leading the platform's migration away from Shopify to a custom-built, unified system (combining marketplace, auctions, grading, and seller portal), and building new features for scalability and reliability. You will be responsible for the full lifecycle: architecture, build, testing, deployment, and maintenance, ensuring a clean codebase and thorough documentation.",
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "iOS development",
+        "Android development",
+        "React Native",
+        "Expo",
+        "Supabase",
+        "PostgreSQL",
+        "Vercel",
+        "GitHub",
+        "CI/CD",
+        "Shopify",
+        "GraphQL",
+        "AI coding tools"
+      ],
+      "posted_date": "2026-12-17",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-17T14:19:23.000Z (listed as \"Just posted\")",
+      "job_url": "https://ae.indeed.com/viewjob?jk=d831e98c662b34e5",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:d831e98c662b34e5",
+      "status": "not_relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=d831e98c662b34e5",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-17T16:48:24.934Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-17T16:48:25.179Z",
+      "relevance": "not_relevant",
+      "relevance_confidence": 0.55,
+      "matched_requirements": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "CI/CD",
+        "GitHub",
+        "Vercel"
+      ],
+      "missing_requirements": [
+        "iOS development",
+        "Android development",
+        "React Native",
+        "Expo",
+        "Supabase",
+        "PostgreSQL",
+        "Shopify",
+        "GraphQL",
+        "AI coding tools"
+      ],
+      "relevance_reason": "While the candidate meets the years‑of‑experience threshold and shares several core frontend technologies, the lead full‑stack and mobile development focus of the role, along with required backend and mobile-specific skills, are not evidenced in the candidate's profile, making the job not relevant.",
+      "relevance_analysed_at": "2026-12-17T16:53:09.633Z"
     }
   ],
   "contacts": [
@@ -79113,6 +79420,137 @@
       "evidence": "Listed as the HR contact on job postings for Azure Arc Creative Project Management Co LLC SOC on Naukrigulf.",
       "status": "rejected",
       "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "4ea79189db7c316c",
+      "job_id": "1",
+      "name": "Pablo López Sorroche",
+      "role": "Frontend Lead Engineer",
+      "company": "Numi",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/pablolopezsorroche",
+      "source_url": "https://linkedin.com/in/pablolopezsorroche",
+      "source": "Public professional profile",
+      "contact_type": "team_lead",
+      "email_verified": false,
+      "evidence": "Pablo López Sorroche is listed as the Frontend Lead Engineer at Numi (numisalud) on his LinkedIn profile. As a lead in the engineering department, he is directly relevant to the Frontend Engineer role.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-17T16:58:34.738Z"
+    },
+    {
+      "id": "109ab8bf43d67302",
+      "job_id": "a27609d5c94f84c6",
+      "name": "Jazz Surema",
+      "role": "Principal Talent Acquisition Partner",
+      "company": "Halian",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/jazzsurema",
+      "source_url": "https://linkedin.com/in/jazzsurema",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Jazz Surema is a Principal Talent Acquisition Partner at Halian, based in Dubai, as identified on their public LinkedIn profile.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "54f3203ab2adbaed",
+      "job_id": "a27609d5c94f84c6",
+      "name": "Rasim Rasheed",
+      "role": "Recruitment Manager",
+      "company": "Halian",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/rasim-rasheed-1357b33a",
+      "source_url": "https://linkedin.com/in/rasim-rasheed-1357b33a",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Rasim Rasheed is a Recruitment Manager at Halian, based in Dubai, as identified on their public LinkedIn profile, and is explicitly involved in hiring for Halian's technology roles.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "7e16d81cb2523989",
+      "job_id": "54321",
+      "name": "Fatima Khalil",
+      "role": "Senior Talent Acquisition Specialist - Pakistan & MENA",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/fatimak96",
+      "source_url": "https://linkedin.com/in/fatimak96",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Fatima Khalil is a Senior Talent Acquisition Specialist at Careem based in Dubai, with a proven track record of managing full-cycle recruitment for tech roles in the MENA region.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "ed6a6feb08a3226a",
+      "job_id": "54321",
+      "name": "Zak Ravat",
+      "role": "Talent Acquisition Specialist - Lead",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.gulftalent.com/people/zak-ravat-6880021",
+      "source_url": "https://www.gulftalent.com/people/zak-ravat-6880021",
+      "source": "GulfTalent",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Zak Ravat is a Talent Acquisition Specialist - Lead at Careem in Dubai, focusing on tech recruitment.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "3689fd01c3725a5a",
+      "job_id": "6d45c7d64285b381",
+      "name": "Shahala Razak",
+      "role": "Office Administrator",
+      "company": "Ashiqsalama Packaging",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/shahala-razak-4b31992a4",
+      "source_url": "https://www.linkedin.com/in/shahala-razak-4b31992a4",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Shahala Razak is currently listed as the Office Administrator at Ashiqsalama Packaging since July 2026. As an administrator in a small company (10-20 employees), she is a relevant point of contact for inquiries regarding job openings and organizational hiring.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-17T16:58:34.738Z"
+    },
+    {
+      "id": "317c6f8ca8b2e196",
+      "job_id": "f2d54e8c89220b59",
+      "name": "Marina Avdeeva",
+      "role": "Talent Acquisition & Business Partner",
+      "company": "QIC Digital Hub",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/imarinavdeeva",
+      "source_url": "https://linkedin.com/in/imarinavdeeva",
+      "source": "LinkedIn profile",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Marina Avdeeva is Talent Acquisition & Business Partner at QIC digital hub, with over 5 years in HR and four years in IT recruitment. She served as Talent Recruiter (Jan–Dec 2025) managing recruitment for tech & product teams at QIC digital hub, Doha, Qatar. Her LinkedIn profile confirms her role and experience sourcing technical talent, making her relevant for the Frontend Developer role at QIC.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-17T16:58:34.738Z"
+    },
+    {
+      "id": "7004e67352c4868b",
+      "job_id": "f2d54e8c89220b59",
+      "name": "QIC Group Recruiting",
+      "role": "Recruiting Contact",
+      "company": "Qatar Insurance Company (QIC)",
+      "email": "careers@qic.com.qa",
+      "linkedin_url": null,
+      "source_url": "https://qic-group.com/career-with-us",
+      "source": "QIC Group career page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "The official QIC Group career page lists the recruiting email careers@qic.com.qa for candidates to submit their CVs. This is the official company contact for job inquiries.",
+      "status": "validated",
+      "validation_reason": null
     }
   ],
   "outreach": [
@@ -115673,6 +116111,127 @@
       "generated_at": "2026-12-16T18:19:07.226Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1",
+      "contact_id": "4ea79189db7c316c",
+      "recipient_name": "Pablo López Sorroche",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://numi.finance/job-frontend-engineer",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1:4ea79189db7c316c",
+      "generated_at": "2026-12-17T16:58:08.090Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "a27609d5c94f84c6",
+      "contact_id": "109ab8bf43d67302",
+      "recipient_name": "Jazz Surema",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://halian.com/jobs/senior-frontend-engineer-241142",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "a27609d5c94f84c6:109ab8bf43d67302",
+      "generated_at": "2026-12-17T16:58:09.131Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "a27609d5c94f84c6",
+      "contact_id": "54f3203ab2adbaed",
+      "recipient_name": "Rasim Rasheed",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://halian.com/jobs/senior-frontend-engineer-241142",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "a27609d5c94f84c6:54f3203ab2adbaed",
+      "generated_at": "2026-12-17T16:58:10.644Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "54321",
+      "contact_id": "7e16d81cb2523989",
+      "recipient_name": "Fatima Khalil",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/careem/54321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "54321:7e16d81cb2523989",
+      "generated_at": "2026-12-17T16:58:11.629Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "54321",
+      "contact_id": "ed6a6feb08a3226a",
+      "recipient_name": "Zak Ravat",
+      "recipient_email": null,
+      "subject": "Referral request: React Frontend Engineer at Careem | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://jobs.lever.co/careem/54321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "54321:ed6a6feb08a3226a",
+      "generated_at": "2026-12-17T16:58:12.820Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "6d45c7d64285b381",
+      "contact_id": "3689fd01c3725a5a",
+      "recipient_name": "Shahala Razak",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.naukrigulf.com/full-stack-developer-jobs-in-ajman-uae-in-ashiqsalama-packaging-1-to-3-years-n-cd-385585-jid-121226000071",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "6d45c7d64285b381:3689fd01c3725a5a",
+      "generated_at": "2026-12-17T16:58:13.900Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "f2d54e8c89220b59",
+      "contact_id": "317c6f8ca8b2e196",
+      "recipient_name": "Marina Avdeeva",
+      "recipient_email": null,
+      "subject": "Referral request: Frontend Developer at Qatar Insurance Company (QIC) | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://qic.digital/careers/frontend-developer",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "f2d54e8c89220b59:317c6f8ca8b2e196",
+      "generated_at": "2026-12-17T16:58:16.561Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "f2d54e8c89220b59",
+      "contact_id": "7004e67352c4868b",
+      "recipient_name": "QIC Group Recruiting",
+      "recipient_email": "careers@qic.com.qa",
+      "subject": "Referral request: Frontend Developer at Qatar Insurance Company (QIC) | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi QIC Group hiring team,\n\nI am interested in the Frontend Developer opening at Qatar Insurance Company (QIC). If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant platforms and analytics dashboards at Masdr\n\nStrong points for this role:\n- Extensive experience building complex admin panels and data-driven dashboards\n- Strong proficiency in React, TypeScript, Redux, and REST API integration\n- Proven track record with CI/CD pipelines and secure JWT authentication\n\nJob posting: https://qic.digital/careers/frontend-developer\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://qic.digital/careers/frontend-developer",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "f2d54e8c89220b59:7004e67352c4868b",
+      "generated_at": "2026-12-17T16:58:21.656Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
     }
   ],
   "sent": [
@@ -119215,6 +119774,42 @@
     {
       "id": "imap:1884807111656732727",
       "processed_at": "2026-12-17T07:29:25.924Z"
+    },
+    {
+      "id": "imap:1884808313338269841",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884814660704544102",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884822210930702256",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884825126849479483",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884829761286598566",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884833356904381435",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884836518217337813",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884837310754346454",
+      "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884839576619655185",
+      "processed_at": "2026-12-17T16:48:25.083Z"
     }
   ],
   "bounced_emails": [
@@ -119224,5 +119819,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-17T07:28:45.016Z"
+  "last_scheduled_run_at": "2026-12-17T16:47:13.180Z"
 }
