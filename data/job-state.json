@@ -13741,6 +13741,323 @@
       "discovered_at": "2026-12-18T06:54:03.974Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
       "validated_at": "2026-12-18T06:54:07.817Z"
+    },
+    {
+      "id": "acf2f9b01ea5f0f6",
+      "title": "React Developer",
+      "company": "Careem",
+      "location": "Dubai, UAE",
+      "work_mode": "Hybrid",
+      "employment_type": "Full-time",
+      "experience_required": "4+ years",
+      "description": "Building and maintaining core features of the Super App using React and modern web technologies to enhance user experience.",
+      "skills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "REST APIs",
+        "Tailwind CSS"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "source": "Careem Careers",
+      "status": "relevant",
+      "discovered_at": "2026-12-18T14:12:03.566Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-18T14:12:22.014Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "REST APIs",
+        "Tailwind CSS"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "This is a highly relevant role. The candidate meets all experience requirements, possesses the exact technology stack requested, and has a proven track record in the specific type of frontend development (React/TypeScript) required by Careem.",
+      "relevance_analysed_at": "2026-12-18T14:17:25.956Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "React Developer",
+        "summary": "React Developer with 5 years of experience in React, JavaScript, TypeScript, REST APIs, and Tailwind CSS. Built high-performance CX analytics dashboards using React and ApexCharts, managing complex state with Redux Toolkit and optimizing API layers. Delivered scalable frontend architectures for medical diagnostics and NFT platforms, implementing secure authentication and responsive UI components. Expert in performance tuning, code splitting, and cross-browser compatibility. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "Tailwind CSS",
+              "HTML5",
+              "CSS3",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Postman",
+              "SSE/WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_React_Developer.pdf",
+        "created_at": "2026-12-18T14:18:51.707Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-18T14:20:18.229Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-18T14:20:34.735Z",
+      "careers_email": null,
+      "digested_at": "2026-12-18T14:23:05.181Z"
+    },
+    {
+      "id": "0c3ac53147a6b06d",
+      "title": "Frontend Software Engineer",
+      "company": "noon",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Developing robust and scalable e-commerce frontend interfaces using React, focusing on performance, accessibility, and seamless user interaction.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Accessibility",
+        "Responsive Design"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://careers.noon.com/job/frontend-software-engineer-ruh-789",
+      "source": "noon Careers",
+      "status": "relevant",
+      "discovered_at": "2026-12-18T14:12:03.566Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-18T14:12:22.014Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Accessibility",
+        "Responsive Design"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job is a perfect match for the candidate's seniority, technical stack (React/Next.js/TypeScript), and professional focus on performance and accessibility. The location (Riyadh) is also within the candidate's preferred regions.",
+      "relevance_analysed_at": "2026-12-18T14:17:25.956Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Software Engineer",
+        "summary": "Frontend Software Engineer with 5 years of experience in React, TypeScript, Next.js, Accessibility, and Responsive Design. Built a production appointment booking platform with Next.js and React, ensuring seamless user interaction and performance. Led frontend development for medical diagnostics and NFT marketplace platforms, implementing complex forms and data-driven dashboards. Delivered high-performance interfaces with code splitting and optimized API layers. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "Next.js",
+              "Responsive Design",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Micro Frontends"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "React Context",
+              "React Hooks",
+              "React Router"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Vite",
+              "Webpack",
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Accessibility (WCAG)",
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Web Security (pen-test fixes)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Software_Engineer.pdf",
+        "created_at": "2026-12-18T14:20:09.909Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-18T14:20:33.433Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-18T14:22:54.830Z",
+      "careers_email": null,
+      "digested_at": "2026-12-18T14:23:05.181Z"
+    },
+    {
+      "id": "b9e23195613ba7d9",
+      "title": "Full Stack Developer",
+      "company": "Centennial Finance",
+      "location": "Dubai",
+      "work_mode": "",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "",
+      "skills": [],
+      "posted_date": "2026-12-18",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-18T14:11:19.000Z (listed as \"Just posted\")",
+      "job_url": "https://ae.indeed.com/viewjob?jk=ca2c255dc081f749",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:ca2c255dc081f749",
+      "status": "not_relevant",
+      "enrichment_status": "not_found",
+      "discovered_at": "2026-12-18T14:12:21.790Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-18T14:12:22.014Z",
+      "relevance": "insufficient_information",
+      "relevance_confidence": 0,
+      "matched_requirements": [],
+      "missing_requirements": [],
+      "relevance_reason": "The provided job JSON contains no description, skills, or requirements. Without this information, it is impossible to determine if the role is relevant to the candidate's profile.",
+      "relevance_analysed_at": "2026-12-18T14:17:25.956Z"
     }
   ],
   "contacts": [
@@ -78189,7 +78506,8 @@
       "email_verified": false,
       "evidence": "Senior Engineering Manager at Careem in Dubai, managing the Payments Platform and previously the Super App wallet migration and ride-hailing/delivery verticals.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-18T14:23:05.181Z"
     },
     {
       "id": "7af8814e04dfe316",
@@ -78610,7 +78928,8 @@
       "email_verified": false,
       "evidence": "Shadi Sleiman has over 18 years of engineering leadership experience at Careem/Uber and Microsoft, based in Dubai, United Arab Emirates. This extensive experience suggests she is likely involved in engineering leadership and hiring decisions at Careem, making her relevant for a Senior Frontend Engineer role.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-18T14:23:05.181Z"
     },
     {
       "id": "5b9f168fad7df95a",
@@ -79114,7 +79433,8 @@
       "email_verified": false,
       "evidence": "Listed as Head of Engineering at Careem on the official 'Engineering at Careem' page, making him highly relevant for engineering roles including React Frontend Engineer.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-18T14:23:05.181Z"
     },
     {
       "id": "191dde6198a6ff34",
@@ -79654,6 +79974,88 @@
       "evidence": "Shuaa Alsubaie is a Talent Acquisition Associate at Tamara in Riyadh, responsible for full-cycle recruitment and collaborating with hiring managers.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "a78559bc3be1c98f",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Fawaad Balkhi",
+      "role": "Tech and Product Recruiter",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/fawaad-balkhi",
+      "source_url": "https://www.linkedin.com/posts/careem_careem-uae-activity-7369275444451364864-lbPt",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Fawaad Balkhi is identified as part of the Careem Talent Acquisition team in the UAE, with specific responsibility for managing tech and product recruitment for the company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "84025c8948cedf36",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Neha Khan",
+      "role": "Talent Acquisition Partner",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/nehanadeemkhan",
+      "source_url": "https://www.linkedin.com/in/nehanadeemkhan",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Neha Khan is a Talent Acquisition Partner at Careem based in Dubai, leading the TA team and handling mid-senior level recruitment across the organization.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "979ba3395d34db75",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Fatima Khalil",
+      "role": "Senior Talent Acquisition Specialist",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/fatimak96",
+      "source_url": "https://www.linkedin.com/in/fatimak96",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Fatima Khalil is a Senior Talent Acquisition Specialist at Careem managing full-cycle recruitment and partnering with senior stakeholders for critical engineering roles.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "35d8dd58cc304eda",
+      "job_id": "0c3ac53147a6b06d",
+      "name": "Arathi N V",
+      "role": "Talent Acquisition Partner",
+      "company": "noon",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/arathi-n-v-253610185",
+      "source_url": "https://linkedin.com/in/arathi-n-v-253610185",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Arathi N V is currently a Talent Acquisition Partner at noon in Riyadh, Saudi Arabia, specializing in hiring for the company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-18T14:23:05.181Z"
+    },
+    {
+      "id": "c0baaf23926a9193",
+      "job_id": "0c3ac53147a6b06d",
+      "name": "Donia Tawfiq",
+      "role": "Manager, People Experience",
+      "company": "noon",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/donia-tawfiq-233455165",
+      "source_url": "https://linkedin.com/in/donia-tawfiq-233455165",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Donia Tawfiq is a Manager of People Experience at noon in Riyadh, with extensive experience in talent acquisition and hiring for the company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-18T14:23:05.181Z"
     }
   ],
   "outreach": [
@@ -116395,6 +116797,81 @@
       "generated_at": "2026-12-18T06:54:44.634Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "a78559bc3be1c98f",
+      "recipient_name": "Fawaad Balkhi",
+      "recipient_email": null,
+      "subject": "Referral request: React Developer at Careem | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:a78559bc3be1c98f",
+      "generated_at": "2026-12-18T14:22:56.260Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "84025c8948cedf36",
+      "recipient_name": "Neha Khan",
+      "recipient_email": null,
+      "subject": "Referral request: React Developer at Careem | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:84025c8948cedf36",
+      "generated_at": "2026-12-18T14:22:57.020Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "979ba3395d34db75",
+      "recipient_name": "Fatima Khalil",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:979ba3395d34db75",
+      "generated_at": "2026-12-18T14:22:58.969Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "0c3ac53147a6b06d",
+      "contact_id": "35d8dd58cc304eda",
+      "recipient_name": "Arathi N V",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.noon.com/job/frontend-software-engineer-ruh-789",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "0c3ac53147a6b06d:35d8dd58cc304eda",
+      "generated_at": "2026-12-18T14:22:59.726Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "0c3ac53147a6b06d",
+      "contact_id": "c0baaf23926a9193",
+      "recipient_name": "Donia Tawfiq",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.noon.com/job/frontend-software-engineer-ruh-789",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "0c3ac53147a6b06d:c0baaf23926a9193",
+      "generated_at": "2026-12-18T14:23:00.702Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -120001,6 +120478,34 @@
     {
       "id": "imap:1884890159915665668",
       "processed_at": "2026-12-18T06:54:07.726Z"
+    },
+    {
+      "id": "imap:1884897708750611057",
+      "processed_at": "2026-12-18T14:12:21.898Z"
+    },
+    {
+      "id": "imap:1884905259058767813",
+      "processed_at": "2026-12-18T14:12:21.898Z"
+    },
+    {
+      "id": "imap:1884909501922494823",
+      "processed_at": "2026-12-18T14:12:21.898Z"
+    },
+    {
+      "id": "imap:1884912807189839347",
+      "processed_at": "2026-12-18T14:12:21.898Z"
+    },
+    {
+      "id": "imap:1884919526566434617",
+      "processed_at": "2026-12-18T14:12:21.898Z"
+    },
+    {
+      "id": "imap:1884920357778297922",
+      "processed_at": "2026-12-18T14:12:21.898Z"
+    },
+    {
+      "id": "imap:1884923446410290109",
+      "processed_at": "2026-12-18T14:12:21.898Z"
     }
   ],
   "bounced_emails": [
@@ -120010,5 +120515,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-18T06:53:35.364Z"
+  "last_scheduled_run_at": "2026-12-18T14:11:46.752Z"
 }
