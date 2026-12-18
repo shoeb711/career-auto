@@ -12215,9 +12215,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-16T06:45:20.352Z",
-      "contacts_found": 4,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-18T06:54:14.067Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 3,
       "digested_at": "2026-12-16T06:46:54.992Z",
       "careers_fallback_checked_at": "2026-12-17T07:38:50.876Z",
       "careers_email": null
@@ -12270,9 +12270,9 @@
       "resume_tailoring_attempts": 2,
       "resume_tailoring_version": 4,
       "resume_tailoring_error": "The summary copies claims from the job description that are not in the experience bullets: Riyadh. Use only facts from the experience bullets.",
-      "contacts_discovered_at": "2026-12-16T06:45:33.513Z",
+      "contacts_discovered_at": "2026-12-18T06:54:23.067Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-17T07:38:51.699Z",
       "careers_email": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
@@ -13633,7 +13633,9 @@
       "contacts_discovered_at": "2026-12-17T16:58:02.376Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-17T16:58:34.738Z"
+      "digested_at": "2026-12-17T16:58:34.738Z",
+      "careers_fallback_checked_at": "2026-12-18T06:54:40.895Z",
+      "careers_email": null
     },
     {
       "id": "50bbb47cecb45bb0",
@@ -13702,6 +13704,43 @@
       ],
       "relevance_reason": "While the candidate meets the years‑of‑experience threshold and shares several core frontend technologies, the lead full‑stack and mobile development focus of the role, along with required backend and mobile-specific skills, are not evidenced in the candidate's profile, making the job not relevant.",
       "relevance_analysed_at": "2026-12-17T16:53:09.633Z"
+    },
+    {
+      "id": "4210270528",
+      "title": "Frontend Engineer (TAX free salary, relocation to the UAE)",
+      "company": "Discovered MENA",
+      "location": "Singapore (Relocation to UAE)",
+      "work_mode": "Relocation to UAE",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Frontend Engineer role for AI-powered applications, focusing on high-performance UIs, React, Next.js, and API integration. Collaboration with backend/data teams required.",
+      "skills": [
+        "React",
+        "Vue.js",
+        "Next.js",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "RESTful APIs",
+        "GraphQL",
+        "WebSockets",
+        "Jest",
+        "Cypress"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://uk.linkedin.com/jobs/view/frontend-engineer-tax-free-salary-relocation-to-the-uae-at-discovered-mena-4210270528",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-18T06:54:03.974Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-18T06:54:07.817Z"
     }
   ],
   "contacts": [
@@ -78928,7 +78967,7 @@
       "source": "LinkedIn",
       "contact_type": "talent_acquisition",
       "email_verified": false,
-      "evidence": "Izza H. is a Talent Acquisition Specialist focusing on tech roles at Talabat, directly relevant to the Senior Frontend Engineer hiring process.",
+      "evidence": "Izza H. is a Talent Acquisition Specialist focusing on tech roles at Talabat in the UAE, directly responsible for full-cycle recruitment for technical positions.",
       "status": "validated",
       "validation_reason": null
     },
@@ -79549,6 +79588,70 @@
       "contact_type": "company_recruiting_contact",
       "email_verified": true,
       "evidence": "The official QIC Group career page lists the recruiting email careers@qic.com.qa for candidates to submit their CVs. This is the official company contact for job inquiries.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "70b1cd45a636bc5d",
+      "job_id": "12345",
+      "name": "Leah Fernandez",
+      "role": "Manager, Talent Acquisition - Tech",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/leah-fernandez-1685b5156",
+      "source_url": "https://linkedin.com/in/leah-fernandez-1685b5156",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Leah Fernandez is currently the Manager of Talent Acquisition - Tech at Talabat, based in Dubai, and directly oversees technical recruitment, making her a highly relevant contact for a Senior Frontend Engineer role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "0c582dc7ea280e2b",
+      "job_id": "12345",
+      "name": "James Skelt",
+      "role": "Senior Technical Recruiter",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://me.sh/profile/james-skelt-a8f834b9",
+      "source_url": "https://me.sh/profile/james-skelt-a8f834b9",
+      "source": "Professional Profile",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "James Skelt is a Senior Technical Recruiter at Talabat based in Dubai, specializing in engineering recruitment.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "b39c803353e8ece5",
+      "job_id": "67890",
+      "name": "Haris Salman",
+      "role": "Talent Acquisition Partner - Tech",
+      "company": "Tamara",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/haris-salman",
+      "source_url": "https://linkedin.com/in/haris-salman",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Haris Salman is a Talent Acquisition Partner - Tech at Tamara, specifically focused on building engineering teams in Riyadh, as stated in his professional profile.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "29961cf9947f78a5",
+      "job_id": "67890",
+      "name": "Shuaa Alsubaie",
+      "role": "Talent Acquisition Associate",
+      "company": "Tamara",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/shuaaalsubaie",
+      "source_url": "https://linkedin.com/in/shuaaalsubaie",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Shuaa Alsubaie is a Talent Acquisition Associate at Tamara in Riyadh, responsible for full-cycle recruitment and collaborating with hiring managers.",
       "status": "validated",
       "validation_reason": null
     }
@@ -116232,6 +116335,66 @@
       "send_status": "blocked_unverified_email",
       "validation_reason": null,
       "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "12345",
+      "contact_id": "70b1cd45a636bc5d",
+      "recipient_name": "Leah Fernandez",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat/job/Dubai-UAE/Senior-Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "12345:70b1cd45a636bc5d",
+      "generated_at": "2026-12-18T06:54:42.132Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "12345",
+      "contact_id": "0c582dc7ea280e2b",
+      "recipient_name": "James Skelt",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://talabat.wd3.myworkdayjobs.com/en-US/talabat/job/Dubai-UAE/Senior-Frontend-Engineer_JR12345",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "12345:0c582dc7ea280e2b",
+      "generated_at": "2026-12-18T06:54:42.951Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "67890",
+      "contact_id": "b39c803353e8ece5",
+      "recipient_name": "Haris Salman",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://tamara.co/careers/jobs/67890",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "67890:b39c803353e8ece5",
+      "generated_at": "2026-12-18T06:54:43.843Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "67890",
+      "contact_id": "29961cf9947f78a5",
+      "recipient_name": "Shuaa Alsubaie",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://tamara.co/careers/jobs/67890",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "67890:29961cf9947f78a5",
+      "generated_at": "2026-12-18T06:54:44.634Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -119810,6 +119973,34 @@
     {
       "id": "imap:1884839576619655185",
       "processed_at": "2026-12-17T16:48:25.083Z"
+    },
+    {
+      "id": "imap:1884844859464495467",
+      "processed_at": "2026-12-18T06:54:07.726Z"
+    },
+    {
+      "id": "imap:1884852407832411484",
+      "processed_at": "2026-12-18T06:54:07.726Z"
+    },
+    {
+      "id": "imap:1884859959485491106",
+      "processed_at": "2026-12-18T06:54:07.726Z"
+    },
+    {
+      "id": "imap:1884867509809278337",
+      "processed_at": "2026-12-18T06:54:07.726Z"
+    },
+    {
+      "id": "imap:1884883136391232631",
+      "processed_at": "2026-12-18T06:54:07.726Z"
+    },
+    {
+      "id": "imap:1884883782629231977",
+      "processed_at": "2026-12-18T06:54:07.726Z"
+    },
+    {
+      "id": "imap:1884890159915665668",
+      "processed_at": "2026-12-18T06:54:07.726Z"
     }
   ],
   "bounced_emails": [
@@ -119819,5 +120010,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-17T16:47:13.180Z"
+  "last_scheduled_run_at": "2026-12-18T06:53:35.364Z"
 }
