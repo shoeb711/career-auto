@@ -5946,15 +5946,14 @@
       "work_mode": "On-site",
       "employment_type": "Full-time",
       "experience_required": "5+ years",
-      "description": "Design and implement innovative web applications; develop responsive interfaces using modern JS frameworks; mentor junior devs; integrate APIs.",
+      "description": "Designing and implementing innovative web applications using modern JavaScript frameworks, collaborating with UX/UI designers, and mentoring junior developers.",
       "skills": [
+        "JavaScript",
         "HTML",
         "CSS",
-        "JavaScript",
         "Next.js",
         "Nuxt.js",
-        "Git",
-        "Responsive Design"
+        "Git"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -5964,7 +5963,133 @@
       "posting_source_evidence": null,
       "job_url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8670726002?gh_src=96efae722us",
       "source": "Greenhouse",
-      "status": "discovered"
+      "status": "relevant",
+      "rechecked": true,
+      "discovered_at": "2026-12-20T06:44:57.001Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-20T06:45:00.208Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Next.js"
+      ],
+      "missing_requirements": [
+        "Nuxt.js"
+      ],
+      "relevance_reason": "The candidate meets the exact experience requirement and possesses the core technical stack requested. The role scope and responsibilities are a strong match for the candidate's professional history and seniority level.",
+      "relevance_analysed_at": "2026-12-20T06:47:31.364Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Developer",
+        "summary": "Senior Frontend Developer with 5 years of experience building modern web applications using JavaScript, Next.js, HTML, and CSS. Built a production appointment booking platform with Next.js that automates Microsoft Teams meetings and notifications. Led frontend development and guided a team of two developers, architecting layout systems and protected routing from scratch. Delivered responsive analytics dashboards with reusable UI components and full Arabic and English localization. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "JavaScript (ES6+)",
+              "HTML",
+              "CSS",
+              "Next.js",
+              "React.js",
+              "TypeScript",
+              "Tailwind CSS",
+              "SASS",
+              "Responsive Design",
+              "Micro Frontends",
+              "Storybook",
+              "Module Federation",
+              "Headless UI",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "Zustand",
+              "React Router",
+              "Redux-Thunk",
+              "Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "GraphQL",
+              "Apollo Client",
+              "Postman",
+              "JWT Auth"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Jenkins",
+              "Vite",
+              "Webpack",
+              "Docker (basic)",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Mentoring",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Performance Optimization",
+              "Code Splitting",
+              "Arabic & English Localization (i18n)",
+              "Accessibility (WCAG)",
+              "Core Web Vitals",
+              "Production Support (11 client environments)",
+              "Incident Troubleshooting"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Developer.pdf",
+        "created_at": "2026-12-20T06:48:20.852Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-20T06:49:00.401Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-20T06:50:20.177Z",
+      "careers_email": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
     },
     {
       "id": "7386d374c19ce48b",
@@ -12778,9 +12903,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-17T16:55:47.370Z",
+      "contacts_discovered_at": "2026-12-20T06:49:07.956Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "digested_at": "2026-12-16T18:19:18.509Z",
       "careers_fallback_checked_at": "2026-12-17T07:38:52.858Z",
       "careers_email": null
@@ -12979,9 +13104,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-17T16:56:14.991Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-20T06:49:12.321Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-17T07:38:54.891Z",
       "careers_email": null,
       "digested_at": "2026-12-17T16:58:34.738Z"
@@ -14646,6 +14771,305 @@
       "discovered_at": "2026-12-19T10:15:28.991Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
       "validated_at": "2026-12-19T10:15:29.155Z"
+    },
+    {
+      "id": "4573692005",
+      "title": "Frontend Engineer",
+      "company": "Oiga",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Designing and developing user interfaces for AI products, ensuring intuitive and engaging user experiences, and collaborating with backend engineers.",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Angular",
+        "Vue.js",
+        "Redux",
+        "MobX",
+        "Tailwind CSS",
+        "Git",
+        "Jest",
+        "Cypress",
+        "RESTful APIs",
+        "GraphQL"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://job-boards.greenhouse.io/oiga10pearls/jobs/4573692005",
+      "source": "Greenhouse",
+      "status": "relevant",
+      "discovered_at": "2026-12-20T06:44:57.001Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-20T06:45:00.208Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.9,
+      "matched_requirements": [
+        "Frontend Engineer role",
+        "Designing and developing user interfaces",
+        "UI development for AI products",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Redux",
+        "Tailwind CSS",
+        "Jest",
+        "RESTful APIs"
+      ],
+      "missing_requirements": [
+        "Angular",
+        "Vue.js",
+        "MobX",
+        "Cypress",
+        "GraphQL"
+      ],
+      "relevance_reason": "The position directly matches the candidate's target role, location preferences in the UAE, primary technical skillset (React, Redux, JavaScript, Jest, Tailwind CSS), and relevant domain experience building AI product interfaces.",
+      "relevance_analysed_at": "2026-12-20T06:47:31.364Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Engineer",
+        "summary": "Frontend Engineer with 5 years of experience in React, JavaScript, Tailwind CSS, Redux, and GraphQL. Built AI-powered call analysis dashboards using ApexCharts and React to surface sentiment and service efficiency metrics. Developed complex dynamic forms and data tables for appointment booking and farm management systems. Delivered high-performance applications with route-level code splitting and responsive RTL layouts. Based in Dubai, available immediately and open to relocating to Abu Dhabi.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "TypeScript",
+              "Storybook",
+              "Responsive Design",
+              "Next.js",
+              "SASS",
+              "Styled Components"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux",
+              "Redux Toolkit",
+              "TanStack Query",
+              "Context API",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Axios",
+              "JWT Auth"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "React Testing Library",
+              "Vitest",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "CI/CD",
+              "Azure Pipelines",
+              "Vite",
+              "Webpack",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Engineer.pdf",
+        "created_at": "2026-12-20T06:48:45.520Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-20T06:50:09.956Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-20T06:50:20.241Z",
+      "careers_email": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
+    },
+    {
+      "id": "4538690101",
+      "title": "Frontend Engineer",
+      "company": "Huspy",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Driving engineering standards and contributing to the team's codebase while mentoring other engineers.",
+      "skills": [],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://job-boards.eu.greenhouse.io/huspy/jobs/4538690101",
+      "source": "Greenhouse",
+      "status": "relevant",
+      "discovered_at": "2026-12-20T06:44:57.001Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-20T06:45:00.208Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.75,
+      "matched_requirements": [
+        "Frontend Engineer role",
+        "Contributing to the codebase",
+        "Mentoring other engineers",
+        "Driving engineering standards",
+        "Full-time employment in Dubai, UAE"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job is an exact role match for Frontend Engineer in the candidate's current location (Dubai), and the core responsibilities of codebase contribution, engineering standards, and mentorship match the candidate's 5-year profile.",
+      "relevance_analysed_at": "2026-12-20T06:47:31.364Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Engineer",
+        "summary": "Frontend Engineer with 5 years of experience in React.js, Next.js, TypeScript, and Tailwind CSS. Built complex CX analytics dashboards using ApexCharts and Vite Module Federation, managing state with Redux Toolkit and optimizing performance. Led frontend architecture for medical diagnostics platforms, implementing code splitting and secure payment integrations. Mentored team members and enforced engineering standards across 11 client environments. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "React Table",
+              "Module Federation",
+              "Responsive Design"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Engineer.pdf",
+        "created_at": "2026-12-20T06:48:48.356Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-20T06:50:18.893Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-20T06:50:20.302Z",
+      "careers_email": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
     }
   ],
   "contacts": [
@@ -36112,7 +36536,8 @@
       "email_verified": false,
       "evidence": "Profile shows 'Talent Acquisition Manager at Dubai Holding' (Jan 2025–Present, Dubai) and previously at Dubai Holding. Senior TA leader at the company hiring for this role.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
     },
     {
       "id": "d30d8c70836a5a52",
@@ -76865,7 +77290,8 @@
       "email_verified": false,
       "evidence": "LinkedIn profile states she is Director of Talent Acquisition at Dubai Holding and previously led TA for Dubai Holding Group Services. Relevant because she oversees group-level recruitment including the entity that posted the Senior Frontend Developer role.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
     },
     {
       "id": "d1978d2387d44597",
@@ -76897,7 +77323,8 @@
       "email_verified": false,
       "evidence": "LinkedIn profile indicates Director Talent Acquisition & Onboarding at Dubai Holding with responsibility across group entities. Relevant as senior TA leader for group-wide hiring.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
     },
     {
       "id": "a86650ac9d140310",
@@ -80976,6 +81403,155 @@
       "evidence": "Rawan Alahmadi serves as a Talent Acquisition Manager at stc, focusing on recruitment, headhunting, and talent management, which are central to the hiring of specialized technical staff.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "154c5aed413c8093",
+      "job_id": "d1c5dfff4b92750b",
+      "name": "Anisha Kumar",
+      "role": "Senior Executive - Talent Acquisition",
+      "company": "Dubai Holding Group Services",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/anisha-kumar-chrm-59a100128",
+      "source_url": "https://linkedin.com/in/anisha-kumar-chrm-59a100128",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Anisha Kumar is a Senior Executive - Talent Acquisition at Dubai Holding. Her LinkedIn profile explicitly states she leads recruitment initiatives for Dubai Holding Group Services (DHGS), including end-to-end management of hiring for corporate and technical roles.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "1602a53d7641911f",
+      "job_id": "d1c5dfff4b92750b",
+      "name": "Mohamed Saad",
+      "role": "Recruitment Manager",
+      "company": "Dubai Holding Group Services",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/mohamed-saad012",
+      "source_url": "https://linkedin.com/in/mohamed-saad012",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Mohamed Saad is a Recruitment Manager at Dubai Holding. His LinkedIn profile states he leads the recruitment function under Dubai Holding Group Services for various properties and departments within the group.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "d18ef8037388fd7c",
+      "job_id": "54321",
+      "name": "Baber Shaikh",
+      "role": "Head of Engineering",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://www.careem.com/en-ae/engineering-at-careem/",
+      "source": "Careem Official Website",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Baber Shaikh is listed as the Head of Engineering on the official Careem Engineering leadership page.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "6d3de7305c87a832",
+      "job_id": "54321",
+      "name": "Raghda Amro",
+      "role": "Regional Talent Acquisition",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/posts/raghdaamro_software-engineer-ii-backend-nextgen-activity-7163530626376187904-Mwzu",
+      "source_url": "https://www.linkedin.com/posts/raghdaamro_software-engineer-ii-backend-nextgen-activity-7163530626376187904-Mwzu",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Raghda Amro is a Regional Talent Acquisition professional at Careem, actively involved in hiring for engineering roles as evidenced by her public professional posts.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "88f56d8e9a9c411b",
+      "job_id": "4573692005",
+      "name": "Manuela Garcia Viera",
+      "role": "Recruiter",
+      "company": "Oiga Technologies",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/manuela-garcia-viera-822096271",
+      "source_url": "https://www.linkedin.com/in/manuela-garcia-viera-822096271",
+      "source": "LinkedIn profile",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "LinkedIn profile confirms Manuela Garcia Viera is a Recruiter at Oiga Technologies (a 10Pearls Company). Her profile states: 'i am a recruiter at oiga technologies'. The job posting at Oiga is for a Frontend Engineer in Abu Dhabi, and she is a recruiter at the hiring company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
+    },
+    {
+      "id": "cdfefe1acd30fbf8",
+      "job_id": "4573692005",
+      "name": "Luisa María Londoño",
+      "role": "People Attraction Specialist / Recruiter",
+      "company": "10Pearls (parent company of Oiga Technologies)",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/luisamar",
+      "source_url": "https://www.linkedin.com/in/luisamar",
+      "source": "LinkedIn profile",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "LinkedIn profile confirms Luisa María Londoño is a People Attraction Specialist / Recruiter at 10Pearls, previously Talent Acquisition Specialist Account Manager at Oiga Technologies (a 10Pearls Company). Her profile shows she handles end-to-end recruitment for software engineers and IT professionals. 10Pearls acquired Oiga Technologies in May 2023.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
+    },
+    {
+      "id": "f34bc8f1ed4bed8c",
+      "job_id": "4573692005",
+      "name": "Marianny Cerpa Romero",
+      "role": "Recruitment and Culture Lead / HR Specialist - Recruitment, Culture & Benefits",
+      "company": "10Pearls LATAM / Oiga Technologies",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/marianny-cerpa-romero-b46b41179",
+      "source_url": "https://www.linkedin.com/in/marianny-cerpa-romero-b46b41179",
+      "source": "LinkedIn profile",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "LinkedIn profile confirms Marianny Cerpa Romero is HR Specialist - Recruitment, Culture & Benefits at Oiga Technologies and Human Resources Specialist at 10Pearls LATAM. She analyzes position requirements, defines evaluation criteria, and submits candidate reports. Oiga Technologies is the hiring company for this job.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
+    },
+    {
+      "id": "198afac1e41b98f0",
+      "job_id": "4538690101",
+      "name": "Aashik Ahmed",
+      "role": "Engineering Manager",
+      "company": "Huspy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/aashikahmed",
+      "source_url": "https://linkedin.com/in/aashikahmed",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Aashik Ahmed is listed as an Engineering Manager at Huspy, based in Dubai, on his LinkedIn profile. As an engineering manager at the company, he is a direct lead for the engineering team and highly relevant to an engineering role.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
+    },
+    {
+      "id": "f23df57e366de7b5",
+      "job_id": "4538690101",
+      "name": "Vratika Gupta",
+      "role": "Senior Talent Acquisition Partner",
+      "company": "Huspy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/vratikagupta15",
+      "source_url": "https://linkedin.com/in/vratikagupta15",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Vratika Gupta is listed as a Senior Talent Acquisition Partner at Huspy, based in Dubai, on her LinkedIn profile. She is actively involved in the recruiting function at the company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-20T06:50:33.265Z"
     }
   ],
   "outreach": [
@@ -118005,6 +118581,126 @@
       "generated_at": "2026-12-19T15:43:56.770Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "d1c5dfff4b92750b",
+      "contact_id": "154c5aed413c8093",
+      "recipient_name": "Anisha Kumar",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8670726002?gh_src=96efae722us",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "d1c5dfff4b92750b:154c5aed413c8093",
+      "generated_at": "2026-12-20T06:50:21.546Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "d1c5dfff4b92750b",
+      "contact_id": "1602a53d7641911f",
+      "recipient_name": "Mohamed Saad",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8670726002?gh_src=96efae722us",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "d1c5dfff4b92750b:1602a53d7641911f",
+      "generated_at": "2026-12-20T06:50:22.437Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "54321",
+      "contact_id": "6d3de7305c87a832",
+      "recipient_name": "Raghda Amro",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/careem/54321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "54321:6d3de7305c87a832",
+      "generated_at": "2026-12-20T06:50:23.179Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4573692005",
+      "contact_id": "88f56d8e9a9c411b",
+      "recipient_name": "Manuela Garcia Viera",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.greenhouse.io/oiga10pearls/jobs/4573692005",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4573692005:88f56d8e9a9c411b",
+      "generated_at": "2026-12-20T06:50:24.844Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4573692005",
+      "contact_id": "cdfefe1acd30fbf8",
+      "recipient_name": "Luisa María Londoño",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.greenhouse.io/oiga10pearls/jobs/4573692005",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4573692005:cdfefe1acd30fbf8",
+      "generated_at": "2026-12-20T06:50:25.793Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4573692005",
+      "contact_id": "f34bc8f1ed4bed8c",
+      "recipient_name": "Marianny Cerpa Romero",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.greenhouse.io/oiga10pearls/jobs/4573692005",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4573692005:f34bc8f1ed4bed8c",
+      "generated_at": "2026-12-20T06:50:26.657Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4538690101",
+      "contact_id": "198afac1e41b98f0",
+      "recipient_name": "Aashik Ahmed",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.eu.greenhouse.io/huspy/jobs/4538690101",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4538690101:198afac1e41b98f0",
+      "generated_at": "2026-12-20T06:50:27.906Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4538690101",
+      "contact_id": "f23df57e366de7b5",
+      "recipient_name": "Vratika Gupta",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.eu.greenhouse.io/huspy/jobs/4538690101",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4538690101:f23df57e366de7b5",
+      "generated_at": "2026-12-20T06:50:28.912Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -121708,6 +122404,26 @@
     {
       "id": "imap:1885018503183582718",
       "processed_at": "2026-12-19T15:34:25.914Z"
+    },
+    {
+      "id": "imap:1885020769342074184",
+      "processed_at": "2026-12-20T06:45:00.120Z"
+    },
+    {
+      "id": "imap:1885025846982570419",
+      "processed_at": "2026-12-20T06:45:00.120Z"
+    },
+    {
+      "id": "imap:1885026053357042555",
+      "processed_at": "2026-12-20T06:45:00.120Z"
+    },
+    {
+      "id": "imap:1885063351563369963",
+      "processed_at": "2026-12-20T06:45:00.120Z"
+    },
+    {
+      "id": "imap:1885071353074135473",
+      "processed_at": "2026-12-20T06:45:00.120Z"
     }
   ],
   "bounced_emails": [
@@ -121717,5 +122433,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-19T15:34:07.070Z"
+  "last_scheduled_run_at": "2026-12-20T06:44:30.551Z"
 }
