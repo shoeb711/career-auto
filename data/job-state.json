@@ -5563,48 +5563,29 @@
       "title": "Frontend Engineer - React / TypeScript",
       "company": "Enhance",
       "location": "Dubai, United Arab Emirates",
-      "work_mode": "Onsite",
+      "work_mode": null,
       "employment_type": null,
       "experience_required": "5+ years",
-      "description": "Hands-on frontend engineer to build and improve core web applications for trainer workflows, customer operations, internal tooling, owning frontend work end-to-end.",
+      "description": "Frontend engineering role focused on building and improving core web applications for trainer workflows, customer operations, and internal tooling using React and TypeScript.",
       "skills": [
         "React",
         "TypeScript",
-        "Vite",
-        "Vitest",
-        "TanStack Router",
-        "TanStack Query",
-        "TanStack Table",
-        "React Hook Form",
-        "REST APIs",
-        "PostgreSQL",
-        "Docker",
-        "CI/CD",
-        "AWS",
-        "feature flags",
-        "observability",
-        "component libraries",
-        "design systems",
-        "accessibility",
-        "performance optimization",
-        "third-party integrations",
-        "multi-tenant SaaS",
-        "RFCs",
-        "ADRs"
+        "TanStack",
+        "Vitest"
       ],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": "jobsdxb.com",
-      "job_url": "https://jobsdxb.com/job/frontend-engineer-react-typescript-enhance--abc934",
-      "source": "jobsdxb.com",
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/frontend-engineer-react-typescript-at-enhance-4454188597",
+      "source": "LinkedIn",
       "status": "rejected",
       "rechecked": true,
-      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "discovered_at": "2026-12-20T13:39:01.074Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-03T09:17:15.824Z"
+      "validated_at": "2026-12-20T13:39:04.892Z"
     },
     {
       "id": "3d762a63aae688ac",
@@ -15070,6 +15051,121 @@
       "careers_fallback_checked_at": "2026-12-20T06:50:20.302Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
+    },
+    {
+      "id": "4502286393",
+      "title": "Front End Engineer – React Native & React.js",
+      "company": "Dicetek LLC",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "7+ years",
+      "description": "Front-end engineering role specializing in React Native and React.js for banking and fintech applications, requiring strong experience in API-driven architecture and mobile security.",
+      "skills": [
+        "React Native",
+        "React.js",
+        "JavaScript",
+        "TypeScript",
+        "Redux",
+        "REST APIs",
+        "GraphQL"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/4502286393",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-20T13:39:01.074Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-20T13:39:04.892Z"
+    },
+    {
+      "id": "4490467375",
+      "title": "Front end developer - NAS Neuron",
+      "company": "The Cigna Group",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Front-End Engineer role building and maintaining web and mobile applications using React, React Native, and TypeScript, working with headless CMS and GraphQL APIs.",
+      "skills": [
+        "React",
+        "React Native",
+        "Angular",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "GraphQL"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/front-end-developer-nas-neuron-at-the-cigna-group-4490467375",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-20T13:39:01.074Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-20T13:39:04.892Z"
+    },
+    {
+      "id": "4502683832",
+      "title": "Frontend Developer - Enterprise Software",
+      "company": "iShieldSoft Ltd.",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Frontend Developer role focused on designing, developing, and evolving enterprise software platforms using React and TypeScript for complex business workflows and analytical dashboards.",
+      "skills": [
+        "React",
+        "TypeScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/frontend-developer-enterprise-software-at-ishieldsoft-ltd-4502683832",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-20T13:39:01.074Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-20T13:39:04.892Z"
+    },
+    {
+      "id": "4502345858",
+      "title": "Front-End Developer – React / React Native",
+      "company": "Ampstek",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Front-End Developer role focused on React and React Native development for web and mobile platforms.",
+      "skills": [
+        "React",
+        "React Native"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://ae.linkedin.com/jobs/view/front-end-developer-%E2%80%93-react-react-native-at-ampstek-4502345858",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-20T13:39:01.074Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-20T13:39:04.892Z"
     }
   ],
   "contacts": [
@@ -122424,6 +122520,30 @@
     {
       "id": "imap:1885071353074135473",
       "processed_at": "2026-12-20T06:45:00.120Z"
+    },
+    {
+      "id": "imap:1885078900705050944",
+      "processed_at": "2026-12-20T13:39:04.798Z"
+    },
+    {
+      "id": "imap:1885086452998237606",
+      "processed_at": "2026-12-20T13:39:04.798Z"
+    },
+    {
+      "id": "imap:1885093999785949101",
+      "processed_at": "2026-12-20T13:39:04.798Z"
+    },
+    {
+      "id": "imap:1885094616613560285",
+      "processed_at": "2026-12-20T13:39:04.798Z"
+    },
+    {
+      "id": "imap:1885097730568560647",
+      "processed_at": "2026-12-20T13:39:04.798Z"
+    },
+    {
+      "id": "imap:1885101552338427847",
+      "processed_at": "2026-12-20T13:39:04.798Z"
     }
   ],
   "bounced_emails": [
@@ -122433,5 +122553,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-20T06:44:30.551Z"
+  "last_scheduled_run_at": "2026-12-20T13:38:38.322Z"
 }
