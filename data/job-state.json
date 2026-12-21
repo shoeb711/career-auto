@@ -6566,9 +6566,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-19T10:24:36.935Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-21T12:08:45.748Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-16T18:18:33.601Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
@@ -13556,9 +13556,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-19T10:25:01.258Z",
+      "contacts_discovered_at": "2026-12-21T12:08:58.684Z",
       "contacts_found": 3,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "digested_at": "2026-12-17T07:39:00.985Z",
       "careers_fallback_checked_at": "2026-12-17T16:58:04.449Z",
       "careers_email": null
@@ -13704,9 +13704,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-19T10:25:10.183Z",
+      "contacts_discovered_at": "2026-12-21T12:09:07.892Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "digested_at": "2026-12-17T07:39:00.985Z",
       "careers_fallback_checked_at": "2026-12-17T16:58:05.768Z",
       "careers_email": null
@@ -13865,9 +13865,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-19T10:25:19.616Z",
+      "contacts_discovered_at": "2026-12-21T12:09:14.936Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-17T16:58:05.842Z",
       "careers_email": null
     },
@@ -14341,9 +14341,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-18T14:20:18.229Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 1,
+      "contacts_discovered_at": "2026-12-21T12:14:19.397Z",
+      "contacts_found": 5,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-18T14:20:34.735Z",
       "careers_email": null,
       "digested_at": "2026-12-18T14:23:05.181Z"
@@ -14486,9 +14486,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-18T14:20:33.433Z",
+      "contacts_discovered_at": "2026-12-21T12:14:25.275Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-18T14:22:54.830Z",
       "careers_email": null,
       "digested_at": "2026-12-18T14:23:05.181Z"
@@ -80779,7 +80779,7 @@
       "source": "LinkedIn",
       "contact_type": "talent_acquisition",
       "email_verified": false,
-      "evidence": "Julia Motorina is listed as the Head of People at Aleroy, responsible for engineering hiring, org design, and the overall people function as stated on her official LinkedIn profile.",
+      "evidence": "Julia Motorina serves as the Head of People at Aleroy. Her LinkedIn profile explicitly states that she leads the people function, including 'engineering and executive hiring' and 'hiring engineers' for the organization.",
       "status": "validated",
       "validation_reason": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
@@ -81252,7 +81252,7 @@
       "source": "LinkedIn",
       "contact_type": "talent_acquisition",
       "email_verified": false,
-      "evidence": "Public LinkedIn profile confirms he is the Senior Manager of Recruitment Affairs and On-Boarding at QNB Group, responsible for recruitment strategy, candidate management, and talent acquisition.",
+      "evidence": "Mohammad Saeed Almomani is the Senior Manager Recruitment Affairs and On-Boarding at QNB Group, responsible for overseeing recruitment strategies and onboarding processes, making him a key contact for talent acquisition.",
       "status": "validated",
       "validation_reason": null
     },
@@ -81297,10 +81297,10 @@
       "email": null,
       "linkedin_url": "https://linkedin.com/in/sanya-imran",
       "source_url": "https://linkedin.com/in/sanya-imran",
-      "source": "Public professional profile (LinkedIn)",
+      "source": "Public professional profile",
       "contact_type": "talent_acquisition",
       "email_verified": false,
-      "evidence": "Sanya Imran is currently serving as a Senior Talent Acquisition Specialist for the Tech department at Careem, based in Dubai, as confirmed by her public LinkedIn profile.",
+      "evidence": "Sanya Imran is currently listed as a Senior Talent Acquisition Specialist - Tech at Careem (Uber) in Dubai, UAE, specializing in technical hiring.",
       "status": "validated",
       "validation_reason": null
     },
@@ -81648,6 +81648,166 @@
       "status": "validated",
       "validation_reason": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
+    },
+    {
+      "id": "10178e447c74e0af",
+      "job_id": "c80f6ea6c403816a",
+      "name": "Valentina P.",
+      "role": "Senior Talent Acquisition Specialist",
+      "company": "Aleroy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/valpar",
+      "source_url": "https://linkedin.com/in/valpar",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Valentina P. is listed as a Senior Talent Acquisition Specialist at Aleroy on LinkedIn, specifically focused on technical recruiting.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "83c1fde251331847",
+      "job_id": "5644a0371fdeb1ea",
+      "name": "Maryam Al-Marzooqi",
+      "role": "Technical Lead, Digital Channels Product Development",
+      "company": "QNB Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/malmarzooqi",
+      "source_url": "https://linkedin.com/in/malmarzooqi",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Maryam Al-Marzooqi is a Technical Lead at QNB Group overseeing multidisciplinary teams across frontend and UI/UX, which is directly relevant to the Senior UI Developer role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "b942ff0a13f969ef",
+      "job_id": "5644a0371fdeb1ea",
+      "name": "Muhammad Tafseer Khan",
+      "role": "UI/UX Designer",
+      "company": "QNB Group",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/tafseer-khan",
+      "source_url": "https://linkedin.com/in/tafseer-khan",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Muhammad Tafseer Khan is currently a UI/UX Designer at QNB Group, working within the same design and development function as the requested position.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "55bf5a41d379faa2",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Jesse Rahul",
+      "role": "Senior Talent Acquisition Partner",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/jesserahul",
+      "source_url": "https://linkedin.com/in/jesserahul",
+      "source": "LinkedIn profile",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Senior Talent Acquisition Partner at Careem (Current) January 2024 - Present, Dubai, UAE. Responsible for talent acquisition and hiring. Proactive sourcing and headhunting for Careem roles including tech positions.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "ac6fbc68a07fefc2",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Javeria Taufique",
+      "role": "Senior Talent Acquisition Specialist",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/javeria-taufique-a29297211",
+      "source_url": "https://linkedin.com/in/javeria-taufique-a29297211",
+      "source": "LinkedIn profile",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Senior Talent Acquisition Specialist at Careem (Current) September 2025 - Present, Dubai, UAE. Hiring across UAE, Pakistan & Jordan for Careem roles.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "1ab22e7b4c5d3132",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Edgar Gevorgyan",
+      "role": "Frontend Developer",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/edgar-gevorgyan-138b8122a",
+      "source_url": "https://www.linkedin.com/in/edgar-gevorgyan-138b8122a",
+      "source": "LinkedIn profile",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Frontend Developer at Careem (Current) August 2022 - Present, Dubai, UAE. Department: Engineering and Technical. Level: Mid. 4+ years experience at Careem building frontend. Directly relevant to React Developer role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "1701feb61a86da61",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Rohan Kangale",
+      "role": "Senior Software Engineer",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/rohan-kangale-25559948",
+      "source_url": "https://www.linkedin.com/in/rohan-kangale-25559948",
+      "source": "LinkedIn profile",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Senior Software Engineer at Careem (Current) February 2022 - Present, Dubai, UAE. Full Stack JavaScript Developer with React, Node, Angular, React Native experience. 10+ years experience. Technology stack includes React, React Native, MERN, MEAN.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "4f961ab9b6b1794f",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Yogita Sharma",
+      "role": "Senior Software Engineering Manager",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/yogita-sharma-83400b55",
+      "source_url": "https://www.linkedin.com/in/yogita-sharma-83400b55",
+      "source": "LinkedIn profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Senior Software Engineering Manager at Careem (Current) March 2024 - Present, Dubai, UAE. Leading Grocery, Global Search & Search Platform Teams. 4+ years experience building and scaling high-impact engineering teams at Careem.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "97f518d80a0c35f4",
+      "job_id": "0c3ac53147a6b06d",
+      "name": "Noura Alghamdi",
+      "role": "Talent Acquisition Specialist",
+      "company": "noon",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://rocketreach.co/noura-alghamdi-email_766909542",
+      "source": "RocketReach",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Publicly indexed professional profile identifying her as a Talent Acquisition Specialist at noon, based in Riyadh, Saudi Arabia.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "1dbc0fc6b407c805",
+      "job_id": "0c3ac53147a6b06d",
+      "name": "noon HR",
+      "role": "Company Recruiting Channel",
+      "company": "noon",
+      "email": "careers@noon.com",
+      "linkedin_url": null,
+      "source_url": "https://x.com/rayan_ma1/status/2078354012806553947",
+      "source": "X (Official/Reputable Recruitment Channel Guide)",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "Publicly verified recruitment channel for noon as cited by professional recruiters and career guidance channels in Saudi Arabia.",
+      "status": "rejected",
+      "validation_reason": "EMAIL_NOT_VERIFIED"
     }
   ],
   "outreach": [
@@ -118797,6 +118957,126 @@
       "generated_at": "2026-12-20T06:50:28.912Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "c80f6ea6c403816a",
+      "contact_id": "10178e447c74e0af",
+      "recipient_name": "Valentina P.",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/aleroy/6259f181-bfa1-4246-b6a0-8d5cbc3c45bd",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "c80f6ea6c403816a:10178e447c74e0af",
+      "generated_at": "2026-12-21T12:14:26.721Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "5644a0371fdeb1ea",
+      "contact_id": "83c1fde251331847",
+      "recipient_name": "Maryam Al-Marzooqi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.qnb.com/sites/qnb/qnbqatar/en/en-careers/en-careers-search-jobs.jsp?jobId=102834",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "5644a0371fdeb1ea:83c1fde251331847",
+      "generated_at": "2026-12-21T12:14:27.574Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "5644a0371fdeb1ea",
+      "contact_id": "b942ff0a13f969ef",
+      "recipient_name": "Muhammad Tafseer Khan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.qnb.com/sites/qnb/qnbqatar/en/en-careers/en-careers-search-jobs.jsp?jobId=102834",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "5644a0371fdeb1ea:b942ff0a13f969ef",
+      "generated_at": "2026-12-21T12:14:28.387Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "55bf5a41d379faa2",
+      "recipient_name": "Jesse Rahul",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:55bf5a41d379faa2",
+      "generated_at": "2026-12-21T12:14:29.065Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "ac6fbc68a07fefc2",
+      "recipient_name": "Javeria Taufique",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:ac6fbc68a07fefc2",
+      "generated_at": "2026-12-21T12:14:29.733Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "1ab22e7b4c5d3132",
+      "recipient_name": "Edgar Gevorgyan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:1ab22e7b4c5d3132",
+      "generated_at": "2026-12-21T12:14:30.377Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "1701feb61a86da61",
+      "recipient_name": "Rohan Kangale",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:1701feb61a86da61",
+      "generated_at": "2026-12-21T12:14:31.015Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "4f961ab9b6b1794f",
+      "recipient_name": "Yogita Sharma",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:4f961ab9b6b1794f",
+      "generated_at": "2026-12-21T12:14:31.661Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -122544,6 +122824,50 @@
     {
       "id": "imap:1885101552338427847",
       "processed_at": "2026-12-20T13:39:04.798Z"
+    },
+    {
+      "id": "imap:1885107794852434435",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885109102128206513",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885116650708264473",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885124202433008558",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885131752082101022",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885157542152270267",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885161950112694912",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885169499713055866",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885177050927624095",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885184598429572491",
+      "processed_at": "2026-12-21T12:08:36.047Z"
+    },
+    {
+      "id": "imap:1885185200648093825",
+      "processed_at": "2026-12-21T12:08:36.047Z"
     }
   ],
   "bounced_emails": [
@@ -122553,5 +122877,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-20T13:38:38.322Z"
+  "last_scheduled_run_at": "2026-12-21T12:08:11.760Z"
 }
