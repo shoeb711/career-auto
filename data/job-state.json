@@ -2644,7 +2644,7 @@
       "contacts_discovered_at": "2026-12-15T13:04:46.521Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
-      "careers_fallback_checked_at": "2026-12-15T13:06:35.281Z",
+      "careers_fallback_checked_at": "2026-12-22T20:06:20.253Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -7328,7 +7328,7 @@
       "contacts_discovered_at": "2026-12-07T16:24:20.639Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-15T13:06:37.014Z",
+      "careers_fallback_checked_at": "2026-12-22T20:06:22.146Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -7508,7 +7508,7 @@
       "contacts_discovered_at": "2026-12-09T18:50:28.484Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-15T13:06:37.091Z",
+      "careers_fallback_checked_at": "2026-12-22T20:06:22.236Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -7803,7 +7803,7 @@
       "contacts_discovered_at": "2026-12-09T18:50:41.396Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-15T13:06:38.291Z",
+      "careers_fallback_checked_at": "2026-12-22T20:06:23.303Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -7940,7 +7940,7 @@
       "contacts_discovered_at": "2026-12-11T21:19:26.680Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-15T13:06:53.303Z",
+      "careers_fallback_checked_at": "2026-12-22T20:06:43.330Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -8091,7 +8091,7 @@
       "contacts_discovered_at": "2026-12-11T21:19:37.702Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-15T13:06:53.393Z",
+      "careers_fallback_checked_at": "2026-12-22T20:06:43.424Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -15233,10 +15233,10 @@
       "title": "Frontend Developer - Enterprise Software",
       "company": "iShieldSoft Ltd.",
       "location": "Dubai, United Arab Emirates",
-      "work_mode": null,
+      "work_mode": "On-site",
       "employment_type": null,
       "experience_required": null,
-      "description": "Frontend Developer role focused on designing, developing, and evolving enterprise software platforms using React and TypeScript for complex business workflows and analytical dashboards.",
+      "description": "Develop sophisticated, responsive, and high-performance enterprise applications using React and TypeScript, focusing on enterprise software platforms.",
       "skills": [
         "React",
         "TypeScript"
@@ -15247,12 +15247,13 @@
       "posting_date_verified": false,
       "posting_time_verified": false,
       "posting_source_evidence": null,
-      "job_url": "https://www.linkedin.com/jobs/view/frontend-developer-enterprise-software-at-ishieldsoft-ltd-4502683832",
+      "job_url": "https://www.linkedin.com/jobs/view/4502683832",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-20T13:39:01.074Z",
+      "discovered_at": "2026-12-22T20:01:22.800Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-20T13:39:04.892Z"
+      "validated_at": "2026-12-22T20:01:47.606Z",
+      "rechecked": true
     },
     {
       "id": "4502345858",
@@ -15653,6 +15654,699 @@
       "careers_fallback_checked_at": "2026-12-22T12:07:27.316Z",
       "careers_email": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
+    },
+    {
+      "id": "asaary-frontend-2026-001",
+      "title": "Frontend Engineer (Web & Comparison Experience)",
+      "company": "Asaary",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Develop responsive, accessible web interfaces using React/Next.js with SSR/ISR, optimize Core Web Vitals, and build interactive comparison widgets.",
+      "skills": [
+        "React",
+        "Next.js",
+        "SSR",
+        "ISR",
+        "Core Web Vitals"
+      ],
+      "posted_date": "2026-11-25",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Posted 25 Nov 2026",
+      "job_url": "https://asaary.ae/careers/frontend-engineer-uae",
+      "source": "Asaary Careers",
+      "status": "rejected",
+      "discovered_at": "2026-12-22T20:01:22.800Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-22T20:01:47.606Z"
+    },
+    {
+      "id": "swanglobal-frontend-2026-003",
+      "title": "Senior Frontend Engineer",
+      "company": "Swan Global",
+      "location": "Doha, Qatar",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Design and build user-facing experiences for the ADAPT platform in the energy sector using React and modern JavaScript.",
+      "skills": [
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.careers-page.com/swan-global/job/63X4VY4R",
+      "source": "Swan Global Career Page",
+      "status": "relevant",
+      "discovered_at": "2026-12-22T20:01:22.800Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-22T20:01:47.606Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.9,
+      "matched_requirements": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job is a direct match for the candidate's expertise in React-based frontend engineering. The location (Doha, Qatar) is within the candidate's preferred regions, and the seniority level aligns with the candidate's 5 years of professional experience.",
+      "relevance_analysed_at": "2026-12-22T20:04:11.720Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience in React, HTML, CSS, and JavaScript. Built complex AI-powered CX analytics dashboards using React, ApexCharts, and Redux Toolkit to visualize sentiment and service efficiency metrics. Delivered high-performance booking platforms and admin portals with responsive layouts, RTL support, and optimized API layers. Managed production environments for 11 clients, ensuring high availability and security. Based in Dubai, available immediately and open to relocating to Doha.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-22T20:04:16.703Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-22T20:04:38.214Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "insglobal-frontend-2026-005",
+      "title": "Front End Developer",
+      "company": "INS Global",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Develop and maintain modern web applications, focusing on UI/UX and high-quality web products.",
+      "skills": [],
+      "posted_date": "2026-12-18",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Posted 18 December 2026",
+      "job_url": "https://drjobs.ae/jobs/front-end-developer-dubai-ins-global-MXTMF6AX01VYB2S",
+      "source": "Dr. Job",
+      "status": "rejected",
+      "discovered_at": "2026-12-22T20:01:22.800Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-22T20:01:47.606Z"
+    },
+    {
+      "id": "fe350b7c6f987713",
+      "title": "Full Stack Developer (Backend Focused)",
+      "company": "Hike Tech",
+      "location": "Muscat, Oman",
+      "work_mode": "",
+      "employment_type": "Full-time",
+      "experience_required": "2+ years",
+      "description": "Hike Tech is looking for a Full Stack Developer (Backend Focused) to handle hands-on development on a live production SaaS platform. The role involves end-to-end feature delivery, including API design, database schema, business logic, and frontend development. Key responsibilities include designing and maintaining REST APIs, managing database schemas (tables, constraints, indexes, migrations), developing frontend interfaces using React/Next.js, integrating third-party APIs, and managing deployment and monitoring. The focus is backend-heavy with full feature ownership.",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Node.js",
+        "Go",
+        "Java",
+        "React",
+        "Next.js",
+        "SQL",
+        "PostgreSQL",
+        "Supabase",
+        "REST APIs",
+        "CI/CD",
+        "Cloud deployment"
+      ],
+      "posted_date": "2026-12-22",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "GulfTalent Job Alert email received 2026-12-22T14:53:33.000Z",
+      "job_url": "https://www.gulftalent.com/oman/jobs/full-stack-developer-backend-focused-610363",
+      "source": "GulfTalent Job Alert",
+      "alert_key": "gulftalent:610363",
+      "status": "relevant",
+      "alert_url": "https://www.gulftalent.com/oman/jobs/full-stack-developer-backend-focused-610363",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-22T20:01:47.411Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-22T20:01:47.606Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.7,
+      "matched_requirements": [
+        "React",
+        "Next.js",
+        "REST APIs",
+        "Node.js",
+        "CI/CD",
+        "Full-time"
+      ],
+      "missing_requirements": [
+        "Python",
+        "FastAPI",
+        "Go",
+        "Java",
+        "PostgreSQL"
+      ],
+      "relevance_reason": "The job is relevant because it is a full-stack role that requires the exact frontend stack the candidate specializes in (React/Next.js). Although the role is backend-focused, the candidate's professional background includes both frontend and backend development, and they exceed the experience requirements.",
+      "relevance_analysed_at": "2026-12-22T20:04:11.720Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "python",
+        "india": false,
+        "title": "Full Stack Developer",
+        "summary": "Full Stack Developer with 5 years of experience in Python, FastAPI, Node.js, React, Next.js, and REST APIs. Built production-grade appointment booking and analytics platforms, delivering end-to-end features including API design, database management, and frontend interfaces. Developed and maintained backend services in .NET and Python, resolving complex performance bottlenecks and security vulnerabilities. Managed full-cycle deployments across 11 client environments using Azure pipelines. Based in Dubai, available immediately and open to relocating to Muscat.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Storybook",
+              "Responsive Design",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "Axios",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "JWT Auth",
+              "Swagger",
+              "Postman",
+              "SSE/WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "Node.js",
+              "ASP.NET Core (C#)",
+              "SQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-22T20:04:21.676Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "b3aaf0a106007d33",
+      "title": "Senior Full-Stack Developer (Front-End Focus)",
+      "company": "Staffconnect",
+      "location": "Dubai, UAE",
+      "work_mode": "",
+      "employment_type": "Full Time",
+      "experience_required": null,
+      "description": "Staffconnect is hiring a Senior Full-Stack Developer (Front-End Focus) in Dubai. The role focuses on building and maintaining a web portal for collectors, supervisors, and managers. Key responsibilities include building data-heavy screens using React, Angular, or similar frameworks with TypeScript, HTML, and CSS. The developer will connect these to Python-based back-end APIs, implement secure user authentication (SSO, Active Directory, Entra ID, MFA), and build management dashboards and reports. The role emphasizes performance, accessibility standards (including RTL for Arabic/English support), and security (OWASP Top 10, ASVS, XSS/CSRF protection, data masking).",
+      "skills": [
+        "React",
+        "Angular",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Python",
+        "Active Directory",
+        "Entra ID",
+        "OIDC",
+        "SAML",
+        "MFA",
+        "Power BI"
+      ],
+      "posted_date": "2026-12-22",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "GulfTalent Job Alert email received 2026-12-22T19:37:41.000Z (listed as \"Today\")",
+      "job_url": "https://www.gulftalent.com/uae/jobs/senior-full-stack-developer-front-end-focus-667979",
+      "source": "GulfTalent Job Alert",
+      "alert_key": "gulftalent:667979",
+      "status": "relevant",
+      "alert_url": "https://www.gulftalent.com/uae/jobs/senior-full-stack-developer-front-end-focus-667979",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-22T20:01:47.411Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-22T20:01:47.606Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Dashboard development",
+        "Accessibility",
+        "RTL support",
+        "Dubai location"
+      ],
+      "missing_requirements": [
+        "Python (Candidate has .NET/Node.js experience)",
+        "Specific enterprise auth protocols (Active Directory/Entra ID/SAML)"
+      ],
+      "relevance_reason": "The job is highly relevant. The candidate possesses the exact frontend expertise required, including specific experience with RTL support and data-heavy dashboards. Although the backend stack (Python) differs from the candidate's primary backend experience (.NET/Node.js), the role is front-end focused and the candidate's seniority and architectural experience make them a strong fit.",
+      "relevance_analysed_at": "2026-12-22T20:04:11.720Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "python",
+        "india": false,
+        "title": "Senior Full-Stack Developer",
+        "summary": "Senior Full-Stack Developer with 5 years of experience in React, Angular, TypeScript, HTML, CSS, and Python. Built AI-powered analytics dashboards and appointment booking systems with complex data visualization and RTL support. Developed and maintained .NET and Python FastAPI backend services, REST APIs, and secure authentication flows across 11 client environments. Delivered performance-optimized, accessible web applications with rigorous security hardening and production support. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Angular (maintenance)",
+              "TypeScript",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Storybook",
+              "ApexCharts",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Jenkins",
+              "Azure",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "i18next",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "ASP.NET Core (C#)",
+              "SQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-22T20:04:26.485Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-22T20:06:12.301Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "ccb519077a757a34",
+      "title": "Full Stack Developer",
+      "company": "Sterling perfumes",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Permanent",
+      "experience_required": null,
+      "description": "We are looking for a highly capable, product-minded Full-Stack Developer to design, develop, maintain, and scale internal business applications, system integrations, and workflow automations. The ideal candidate should possess strong full-stack engineering capabilities, a solid DevOps foundation, good UI/UX judgment, and practical experience leveraging AI coding agents to accelerate development without compromising code quality, security, or reliability. Key responsibilities include designing and maintaining internal applications and business systems, analyzing business processes for digitalization, building intuitive UI/UX, leveraging AI coding agents (Claude Code, Codex, Cursor), ensuring security/performance, and managing deployment/infrastructure.",
+      "skills": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Relational databases",
+        "APIs",
+        "Authentication",
+        "System integrations",
+        "AI-assisted development",
+        "Claude Code",
+        "OpenAI Codex",
+        "Cursor",
+        "Linux",
+        "Docker",
+        "CI/CD pipelines",
+        "Networking",
+        "Cloud infrastructure",
+        "UI/UX design"
+      ],
+      "posted_date": "2026-12-21",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-22T16:26:13.000Z (listed as \"1 day ago\")",
+      "job_url": "https://ae.indeed.com/viewjob?jk=4ab101af91422826",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:4ab101af91422826",
+      "status": "relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=4ab101af91422826",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-22T20:01:47.411Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-22T20:01:47.606Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Docker",
+        "CI/CD",
+        "APIs",
+        "UI/UX design"
+      ],
+      "missing_requirements": [
+        "Specific AI coding agent experience (Claude Code, Cursor)"
+      ],
+      "relevance_reason": "The candidate is a strong match for this role. They possess the required full-stack technical stack (React, Next.js, Node.js, Docker) and have relevant experience in building complex internal business applications and dashboards. The role's requirement for 'product-minded' development aligns with the candidate's history of delivering UI/UX-focused solutions.",
+      "relevance_analysed_at": "2026-12-22T20:04:11.720Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Full Stack Developer",
+        "summary": "Full Stack Developer with 5 years of experience in React.js, Next.js, TypeScript, Node.js, and REST APIs. Built a production appointment booking platform with Next.js and integrated Microsoft Teams, while maintaining backend services in .NET and Node.js. Developed AI-powered analytics dashboards using React and ApexCharts, leveraging AI coding tools to accelerate development. Managed 11 client environments with Azure pipelines and Docker, ensuring secure, high-performance deployments. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Storybook",
+              "Responsive Design",
+              "SASS",
+              "Styled Components"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman",
+              "SSE/WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Docker (basic)",
+              "CI/CD",
+              "Azure Pipelines",
+              "GitHub",
+              "GitLab",
+              "Jenkins",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "Agile/Scrum",
+              "AI Coding Tools (Claude, Codex, GitHub Copilot)",
+              "LLM APIs (Gemini)",
+              "AI Agents (Hermes)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Node.js",
+              "Express.js",
+              "ASP.NET Core (C#)",
+              "Python (Django REST Framework, early career)",
+              "SQL",
+              "MySQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-22T20:04:31.612Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-22T20:06:18.801Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1,
+      "digested_at": "2026-12-22T20:07:10.520Z"
     }
   ],
   "contacts": [
@@ -82539,6 +83233,104 @@
       "status": "validated",
       "validation_reason": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
+    },
+    {
+      "id": "110715bf0418b9b7",
+      "job_id": "swanglobal-frontend-2026-003",
+      "name": "Najiha Parveen",
+      "role": "Recruitment Executive",
+      "company": "Swan Global",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/najiha-parveen-a69b22215",
+      "source_url": "https://www.linkedin.com/posts/najiha-parveen_qatarhiring-jobsqatar-recruitment-activity-7458092260694392834-HqWS",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Najiha Parveen is a Recruitment Executive at Swan Global who actively posts and manages job openings for the company in Doha.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "a35522f09e9ce1bb",
+      "job_id": "swanglobal-frontend-2026-003",
+      "name": "Swan Global Recruitment Team",
+      "role": "Recruiting",
+      "company": "Swan Global",
+      "email": "info@swan.qa",
+      "linkedin_url": null,
+      "source_url": "https://www.swan.qa/contact-us",
+      "source": "Official Company Website",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "The official Swan Global contact page lists info@swan.qa as the primary point of contact for the company headquarters in Doha.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "2762082949200533",
+      "job_id": "b3aaf0a106007d33",
+      "name": "Staff Connect Recruitment Team",
+      "role": "Recruitment/Talent Acquisition",
+      "company": "Staffconnect",
+      "email": "hello@staffconnect.ae",
+      "linkedin_url": null,
+      "source_url": "https://www.linkedin.com/posts/staffconnect-uae_staffconnect-uaejobs-recruitment-activity-7497551447778078722-nFEE",
+      "source": "Staff Connect UAE LinkedIn Official Page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "The official Staff Connect UAE LinkedIn account explicitly lists 'hello@staffconnect.ae' as a contact point for their hiring/recruitment posts in Dubai.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "7498dac70667c438",
+      "job_id": "ccb519077a757a34",
+      "name": "Deon Dominic K",
+      "role": "HR Professional",
+      "company": "Sterling Parfums Industries LLC",
+      "email": "deon.dominic@sterling.ae",
+      "linkedin_url": "https://linkedin.com/in/deon-dominic-k-86164860",
+      "source_url": "https://linkedin.com/in/deon-dominic-k-86164860",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": true,
+      "evidence": "Deon Dominic K is an HR professional at Sterling Parfums Industries LLC who frequently posts job openings and manages recruitment for the company, providing his professional email for application submissions.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-22T20:07:10.520Z"
+    },
+    {
+      "id": "b7bfb498c51cebbb",
+      "job_id": "ccb519077a757a34",
+      "name": "Anish Kumar",
+      "role": "HR Manager",
+      "company": "Sterling Parfums Industries LLC",
+      "linkedin_url": "https://linkedin.com/in/anish-kumar-15549516",
+      "email": null,
+      "source_url": "https://linkedin.com/in/anish-kumar-15549516",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Anish Kumar is listed as the HR Manager at Sterling Parfums Industries LLC, responsible for talent management and recruitment activities within the company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-22T20:07:10.520Z"
+    },
+    {
+      "id": "6ebf2c2a6f8c3734",
+      "job_id": "ccb519077a757a34",
+      "name": "Recruitment Team",
+      "role": "Recruitment Department",
+      "company": "Sterling Parfums Industries LLC",
+      "email": "recruitment@sterling.ae",
+      "linkedin_url": null,
+      "source_url": "https://linkedin.com/in/deon-dominic-k-86164860",
+      "source": "LinkedIn",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "Official company recruitment email channel used for job applications at Sterling Parfums Industries LLC, as identified in official HR job postings.",
+      "status": "validated",
+      "validation_reason": null
     }
   ],
   "outreach": [
@@ -120036,6 +120828,104 @@
       "generated_at": "2026-12-22T12:13:30.739Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "swanglobal-frontend-2026-003",
+      "contact_id": "110715bf0418b9b7",
+      "recipient_name": "Najiha Parveen",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careers-page.com/swan-global/job/63X4VY4R",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "swanglobal-frontend-2026-003:110715bf0418b9b7",
+      "generated_at": "2026-12-22T20:06:44.879Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "swanglobal-frontend-2026-003",
+      "contact_id": "a35522f09e9ce1bb",
+      "recipient_name": "Swan Global hiring team",
+      "recipient_email": "info@swan.qa",
+      "subject": "Referral request: Senior Frontend Engineer at Swan Global | 5 yrs | Dubai, immediate joiner",
+      "body": "Hello Swan Global hiring team,\n\nI am writing to express my interest in the Senior Frontend Engineer opening at Swan Global. If you feel my background could be a fit, I would really appreciate a referral. I have attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant platforms and AI-powered analytics dashboards at Masdr\n\nStrong points for this role:\n- Extensive experience building complex React-based user interfaces\n- Proven track record in performance optimization and responsive design\n- Strong proficiency in modern JavaScript, HTML, and CSS\n\nJob posting: https://www.careers-page.com/swan-global/job/63X4VY4R\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://www.careers-page.com/swan-global/job/63X4VY4R",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "swanglobal-frontend-2026-003:a35522f09e9ce1bb",
+      "generated_at": "2026-12-22T20:06:46.024Z",
+      "send_status": "sent",
+      "validation_reason": null,
+      "sent_at": "2026-12-22T20:07:05.323Z",
+      "gmail_message_id": "<501589e0-a4e7-064b-7c2f-8beca7e9cce5@gmail.com>",
+      "gmail_thread_id": null
+    },
+    {
+      "job_id": "b3aaf0a106007d33",
+      "contact_id": "2762082949200533",
+      "recipient_name": "Staffconnect hiring team",
+      "recipient_email": "hello@staffconnect.ae",
+      "subject": "Referral request: Senior Full-Stack Developer (Front-End Focus) at Staffconnect | 5 yrs | Dubai, immediate joiner",
+      "body": "Hello Staffconnect hiring team,\n\nI am writing to express my interest in the Senior Full-Stack Developer (Front-End Focus) position at Staffconnect. If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant platforms and AI-powered dashboards at Masdr\n\nStrong points for this role:\n- Extensive experience building data-heavy dashboards with charts and drill-down capabilities\n- Proven track record implementing Arabic RTL support and accessibility standards\n- Strong background in React, TypeScript, and performance optimization for complex web portals\n\nJob posting: https://www.gulftalent.com/uae/jobs/senior-full-stack-developer-front-end-focus-667979\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://www.gulftalent.com/uae/jobs/senior-full-stack-developer-front-end-focus-667979",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "b3aaf0a106007d33:2762082949200533",
+      "generated_at": "2026-12-22T20:06:47.317Z",
+      "send_status": "sent",
+      "validation_reason": null,
+      "sent_at": "2026-12-22T20:07:08.221Z",
+      "gmail_message_id": "<95a8ad4e-5429-46c4-dcb1-406b7ebe7175@gmail.com>",
+      "gmail_thread_id": null
+    },
+    {
+      "job_id": "ccb519077a757a34",
+      "contact_id": "7498dac70667c438",
+      "recipient_name": "Deon Dominic K",
+      "recipient_email": "deon.dominic@sterling.ae",
+      "subject": "Referral request: Full Stack Developer at Sterling perfumes | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Deon,\n\nI came across the Full Stack Developer opening at Sterling perfumes. If you feel my background could be a fit, I'd really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered platforms at Masdr\n\nStrong points for this role:\n- Full-stack experience with Next.js, React, and Node.js\n- Experience with Docker, CI/CD pipelines, and Azure deployments\n- Proven track record building internal business applications and dashboards\n\nJob posting: https://ae.indeed.com/viewjob?jk=4ab101af91422826\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://ae.indeed.com/viewjob?jk=4ab101af91422826",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "ccb519077a757a34:7498dac70667c438",
+      "generated_at": "2026-12-22T20:06:51.455Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "ccb519077a757a34",
+      "contact_id": "b7bfb498c51cebbb",
+      "recipient_name": "Anish Kumar",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://ae.indeed.com/viewjob?jk=4ab101af91422826",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "ccb519077a757a34:b7bfb498c51cebbb",
+      "generated_at": "2026-12-22T20:06:54.655Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "ccb519077a757a34",
+      "contact_id": "6ebf2c2a6f8c3734",
+      "recipient_name": "Sterling Parfums Industries LLC hiring team",
+      "recipient_email": "recruitment@sterling.ae",
+      "subject": "Referral request: Full Stack Developer at Sterling perfumes | 5 yrs | Dubai, immediate joiner",
+      "body": "Hello Sterling Parfums Industries LLC hiring team,\n\nI am writing to express my interest in the Full Stack Developer role at Sterling perfumes. If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered platforms at Masdr\n\nStrong points for this role:\n- Full-stack experience with Next.js, React, Node.js, and REST APIs\n- Experience managing CI/CD pipelines and Docker for production deployments\n- Proven track record building internal business applications and performance-optimized dashboards\n\nJob posting: https://ae.indeed.com/viewjob?jk=4ab101af91422826\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://ae.indeed.com/viewjob?jk=4ab101af91422826",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "ccb519077a757a34:6ebf2c2a6f8c3734",
+      "generated_at": "2026-12-22T20:06:58.947Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
     }
   ],
   "sent": [
@@ -122898,6 +123788,32 @@
       "gmail_thread_id": null,
       "sent_at": "2026-12-22T12:13:38.771Z",
       "status": "sent"
+    },
+    {
+      "send_key": "swanglobal-frontend-2026-003|a35522f09e9ce1bb|info@swan.qa",
+      "id": "swanglobal-frontend-2026-003:a35522f09e9ce1bb:sent",
+      "job_id": "swanglobal-frontend-2026-003",
+      "contact_id": "a35522f09e9ce1bb",
+      "outreach_id": "swanglobal-frontend-2026-003:a35522f09e9ce1bb",
+      "recipient_email": "info@swan.qa",
+      "subject": "Referral request: Senior Frontend Engineer at Swan Global | 5 yrs | Dubai, immediate joiner",
+      "gmail_message_id": "<501589e0-a4e7-064b-7c2f-8beca7e9cce5@gmail.com>",
+      "gmail_thread_id": null,
+      "sent_at": "2026-12-22T20:07:05.323Z",
+      "status": "sent"
+    },
+    {
+      "send_key": "b3aaf0a106007d33|2762082949200533|hello@staffconnect.ae",
+      "id": "b3aaf0a106007d33:2762082949200533:sent",
+      "job_id": "b3aaf0a106007d33",
+      "contact_id": "2762082949200533",
+      "outreach_id": "b3aaf0a106007d33:2762082949200533",
+      "recipient_email": "hello@staffconnect.ae",
+      "subject": "Referral request: Senior Full-Stack Developer (Front-End Focus) at Staffconnect | 5 yrs | Dubai, immediate joiner",
+      "gmail_message_id": "<95a8ad4e-5429-46c4-dcb1-406b7ebe7175@gmail.com>",
+      "gmail_thread_id": null,
+      "sent_at": "2026-12-22T20:07:08.221Z",
+      "status": "sent"
     }
   ],
   "processed_alert_emails": [
@@ -123876,6 +124792,38 @@
     {
       "id": "imap:1885275193985432013",
       "processed_at": "2026-12-22T11:55:28.505Z"
+    },
+    {
+      "id": "imap:1885282746587677755",
+      "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885283616622613961",
+      "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885286218962340067",
+      "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885288491202762137",
+      "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885290296961462575",
+      "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885294321509336663",
+      "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885297845446266480",
+      "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885306367451059830",
+      "processed_at": "2026-12-22T20:01:47.517Z"
     }
   ],
   "bounced_emails": [
@@ -123885,5 +124833,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-22T11:54:57.520Z"
+  "last_scheduled_run_at": "2026-12-22T20:00:42.658Z"
 }
