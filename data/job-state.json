@@ -4558,31 +4558,144 @@
       "id": "009b3a89c0aee6b9",
       "title": "Senior Frontend Engineer",
       "company": "Binance",
-      "location": "Dubai, UAE (multiple locations)",
-      "work_mode": "Remote",
+      "location": "Dubai, UAE",
+      "work_mode": "Remote or Onsite",
       "employment_type": "Full-time",
-      "experience_required": "3-5+ years of frontend development",
-      "description": "Senior Frontend Engineer at Binance, responsible for building high-stake web applications. The role involves designing and developing React-based user interfaces, working with modern frontend frameworks, and contributing to Web3 wallet and trading platform features. The ideal candidate has strong proficiency in React.js with hands-on experience building complex, high-performance web applications.",
+      "experience_required": "3-5+ years",
+      "description": "Senior Frontend Engineer responsible for implementing super-fast, user-facing web applications. Requires production experience with React and TypeScript.",
       "skills": [
         "React",
         "TypeScript",
-        "Next.js",
         "JavaScript",
-        "Node.js",
-        "AWS",
-        "React Query",
-        "TanStack",
-        "Tailwind CSS",
-        "GraphQL",
-        "Web3.js",
-        "Ethers.js"
+        "Node.js"
       ],
       "posted_date": null,
       "posted_time": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": "https://jobs.lever.co/jobgether/f38c8d4c-dcea-454f-bd76-cacf8ce03210",
-      "status": "discovered"
+      "posting_source_evidence": null,
+      "status": "relevant",
+      "posted_at": null,
+      "job_url": "https://jobs.lever.co/binance/a3ee97ba-301e-4677-8cea-224baabe4c6b",
+      "source": "Lever",
+      "rechecked": true,
+      "discovered_at": "2026-12-22T11:55:25.226Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-22T11:55:28.611Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The candidate is a perfect match for this role. The experience level, technical stack (React, TypeScript, Node.js), and location (Dubai) align exactly with the job requirements. The candidate's background in performance optimization and complex UI development directly supports the 'super-fast, user-facing' requirement of the role.",
+      "relevance_analysed_at": "2026-12-22T12:02:37.101Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience in React, TypeScript, JavaScript, and Node.js. Built high-performance dashboard screens on a shared Storybook library, delivering Vite Module Federation remotes for CX analytics platforms. Led frontend architecture for medical diagnostics and NFT marketplaces, implementing route-level code splitting and performance optimization. Developed complex dynamic forms and secure API layers with Axios and JWT authentication. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "Next.js",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "React Router",
+              "React Hooks",
+              "Context API"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-22T12:03:39.855Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-22T12:06:06.532Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-22T12:07:27.147Z",
+      "careers_email": null,
+      "digested_at": "2026-12-22T12:13:43.519Z"
     },
     {
       "id": "5ee627d2f194ae32",
@@ -6065,9 +6178,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-20T06:49:00.401Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contacts_discovered_at": "2026-12-22T12:06:21.728Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-20T06:50:20.177Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
@@ -14902,9 +15015,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-20T06:50:09.956Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 1,
+      "contacts_discovered_at": "2026-12-22T12:06:34.010Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-20T06:50:20.241Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
@@ -15045,9 +15158,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-20T06:50:18.893Z",
+      "contacts_discovered_at": "2026-12-22T12:06:40.661Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-20T06:50:20.302Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
@@ -15257,6 +15370,289 @@
       "missing_requirements": [],
       "relevance_reason": "The job posting has an empty description and no specified skills or requirements, making it impossible to determine relevance based on evidence.",
       "relevance_analysed_at": "2026-12-21T21:51:36.156Z"
+    },
+    {
+      "id": "binance-2a571b07",
+      "title": "Senior Frontend Developer, Futures",
+      "company": "Binance",
+      "location": "Dubai, UAE",
+      "work_mode": "Remote or Onsite",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Develop and maintain user-facing features for Binance Futures. Requires strong skills in JavaScript/TypeScript, React, and web performance optimization.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Webpack",
+        "Performance Optimization"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/binance/2a571b07-ffd5-43d1-ad29-d9c866f04819",
+      "source": "Lever",
+      "status": "relevant",
+      "discovered_at": "2026-12-22T11:55:25.226Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-22T11:55:28.611Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Webpack",
+        "Performance Optimization"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The candidate is a strong match for this role. They possess the required technical stack, have 5 years of relevant experience, and have a proven track record of building complex, performance-oriented frontend applications that mirror the requirements of a Senior Frontend Developer position at a platform like Binance.",
+      "relevance_analysed_at": "2026-12-22T12:02:37.101Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Developer",
+        "summary": "Senior Frontend Developer with 5 years of experience in React, TypeScript, JavaScript, Webpack, and performance optimization. Built high-performance dashboards using Vite Module Federation and React, achieving sub-second API response times through request flow optimization. Delivered complex, responsive user interfaces across 11 client environments with rigorous code splitting and accessibility standards. Expert in managing state and API layers for large-scale, data-intensive applications. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "Tailwind CSS",
+              "Styled Components",
+              "HTML5",
+              "CSS3",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Storybook"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "Axios",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Webpack",
+              "Vite",
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Developer.pdf",
+        "created_at": "2026-12-22T12:04:24.505Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-22T12:06:54.965Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-22T12:07:27.235Z",
+      "careers_email": null,
+      "digested_at": "2026-12-22T12:13:43.519Z"
+    },
+    {
+      "id": "sonarsource-56f56bb6",
+      "title": "Staff Frontend Engineer",
+      "company": "SonarSource",
+      "location": "Dubai, UAE",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Staff-level frontend engineering role focused on scalable user interfaces using modern frameworks, primarily React.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460",
+      "source": "Lever",
+      "status": "relevant",
+      "discovered_at": "2026-12-22T11:55:25.226Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-22T11:55:28.611Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Frontend Engineering focus"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The candidate meets the experience requirement and possesses the exact technical stack requested. The role is a direct match for the candidate's expertise in building scalable frontend applications.",
+      "relevance_analysed_at": "2026-12-22T12:02:37.101Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Staff Frontend Engineer",
+        "summary": "Staff Frontend Engineer with 5 years of experience in React, TypeScript, and JavaScript. Built high-performance CX analytics dashboards using React, Redux Toolkit, and ApexCharts, delivering complex data visualizations as a Vite Module Federation remote. Led frontend architecture for medical diagnostic platforms and scaled NFT marketplaces using React, TypeScript, and GraphQL. Expert in performance optimization, RTL/i18n, and secure API integration across 11 client environments. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "Next.js",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Staff_Frontend_Engineer.pdf",
+        "created_at": "2026-12-22T12:05:43.060Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-22T12:07:25.480Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-22T12:07:27.316Z",
+      "careers_email": null,
+      "digested_at": "2026-12-22T12:13:43.519Z"
     }
   ],
   "contacts": [
@@ -36387,7 +36783,8 @@
       "email_verified": false,
       "evidence": "Atul S. is Engineering Lead at Binance Dubai (current since Jul 2022), Department: Engineering and Technical, Level: Head. Relevant engineering manager for a Dubai-based Binance engineering role.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-22T12:13:43.519Z"
     },
     {
       "id": "d4314b7729ad24ce",
@@ -39079,7 +39476,8 @@
       "email_verified": false,
       "evidence": "Nishant S is a Technical Lead at Binance Dubai in Web3 Infrastructure, specifically working with Rust services, Ethereum/EVM systems, smart contract integrations, stablecoins, DeFi protocols, and cross-chain systems. His profile indicates 'Technical lead and backend engineer building Web3 infrastructure across Rust services, Ethereum/EVM systems, smart contract integrations, stablecoins, DeFi protocols, cross-chain systems'. This directly relates to the Stablecoin team requirements.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-22T12:13:43.519Z"
     },
     {
       "id": "6fc7a5c593cbbdfa",
@@ -39095,7 +39493,8 @@
       "email_verified": false,
       "evidence": "Sun Chao is a Senior Software Engineer Team Lead at Binance (Dubai location) with 7+ years and 10 months of experience. He's in the Engineering and Technical department since August 2018, making him a senior leader in the team structure who would be responsible for hiring frontend engineers for the Stablecoin/Web3 Wallet team.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-22T12:13:43.519Z"
     },
     {
       "id": "2a6d36bb8cd2e686",
@@ -82027,6 +82426,119 @@
       "evidence": "Artem Deriglazov is listed as the Engineering Lead (Backend) for CargoX in Abu Dhabi. As an Engineering Lead at the same company, he is a highly relevant contact for the Lead - Frontend Engineering position.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "85df4fd092c6f357",
+      "job_id": "009b3a89c0aee6b9",
+      "name": "Dominic Price-Lyall",
+      "role": "Talent Acquisition (Acceleration Program)",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/dominic-pl",
+      "source_url": "https://linkedin.com/in/dominic-pl",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Dominic Price-Lyall is publicly listed as a Talent Acquisition professional at Binance based in Dubai, as found on his public professional LinkedIn profile. This is relevant as the job is based in Dubai and he is part of the local talent acquisition team.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "c098c9e984158d22",
+      "job_id": "d1c5dfff4b92750b",
+      "name": "Fatima-Zahra B.",
+      "role": "Human Capital Officer",
+      "company": "Dubai Holding Group",
+      "email": "hr@dubaiholdinggroup.com",
+      "linkedin_url": "https://linkedin.com/in/fatima-zahra-b-932358a8",
+      "source_url": "https://www.linkedin.com/posts/fatima-zahra-b-932358a8_dubaiholdinggroup-salesassistant-retail-activity-7364623945242677249-EG-U",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": true,
+      "evidence": "Fatima-Zahra B. is a Human Capital Officer at Dubai Holding Group. She publicly shares job opportunities for the company and explicitly directs applicants to send CVs to the provided email address hr@dubaiholdinggroup.com.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "c70a0ad14959feaf",
+      "job_id": "4573692005",
+      "name": "Abhar Jabbar",
+      "role": "Executive Talent Acquisition",
+      "company": "10Pearls",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/abhar-jabbar-335b71224",
+      "source_url": "https://www.linkedin.com/posts/abharjabbar_newbeginnings-talentacquisition-10pearls-activity-7381266197616427008-puJ1",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Abhar Jabbar is an Executive Talent Acquisition at 10Pearls, the company managing the hiring for the Frontend Engineer position at Oiga (Oiga10Pearls greenhouse board). Information verified via public LinkedIn post.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "8ff4ac540fe36184",
+      "job_id": "4538690101",
+      "name": "Matthieu Capelle",
+      "role": "Head of Engineering",
+      "company": "Huspy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/matthieucapelle",
+      "source_url": "https://linkedin.com/in/matthieucapelle",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Matthieu Capelle is listed as the Head of Engineering at Huspy, directly overseeing the engineering department and technical leadership.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "38712f57a86b624c",
+      "job_id": "4538690101",
+      "name": "Ibraheem Z. Abu kaff",
+      "role": "Staff Software Engineer / Platform Technical Lead",
+      "company": "Huspy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/ibraheem-z-abu-kaff",
+      "source_url": "https://linkedin.com/in/ibraheem-z-abu-kaff",
+      "source": "LinkedIn",
+      "contact_type": "team_lead",
+      "email_verified": false,
+      "evidence": "Ibraheem Z. Abu kaff is a Platform Technical Lead at Huspy, specifically responsible for mentoring team members and maintaining code quality, which directly aligns with the mentorship and engineering standards requirements of the role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "1d15d6246fcbe751",
+      "job_id": "binance-2a571b07",
+      "name": "Danny Duggan",
+      "role": "Talent Acquisition Specialist",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/danny-duggan-60a7135",
+      "source_url": "https://www.linkedin.com/in/danny-duggan-60a7135",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Danny Duggan is listed as a Talent Acquisition Specialist at Binance, based in the United Arab Emirates, on his public professional profile. Given the job location of Dubai, UAE, he is a primary point of contact for recruitment at the company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "c16e5f5b342081c8",
+      "job_id": "sonarsource-56f56bb6",
+      "name": "Tania Argeles",
+      "role": "Technical Recruiter",
+      "company": "SonarSource",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/tania-argeles",
+      "source_url": "https://www.linkedin.com/in/tania-argeles",
+      "source": "LinkedIn profile indicating Tania Argeles is a Technical Recruiter at SonarSource and has posted about hiring a Staff Frontend Engineer, showing her involvement in recruiting for roles like the Staff Frontend Engineer at SonarSource.",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Tania Argeles is listed as a Technical Recruiter at SonarSource on her LinkedIn profile (https://www.linkedin.com/in/tania-argeles) and has posted about hiring a Staff Frontend Engineer, indicating her involvement in recruiting for roles like the Staff Frontend Engineer at SonarSource.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-22T12:13:43.519Z"
     }
   ],
   "outreach": [
@@ -119416,6 +119928,114 @@
       "generated_at": "2026-12-21T21:54:20.121Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "009b3a89c0aee6b9",
+      "contact_id": "85df4fd092c6f357",
+      "recipient_name": "Dominic Price-Lyall",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "009b3a89c0aee6b9:85df4fd092c6f357",
+      "generated_at": "2026-12-22T12:08:43.917Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "d1c5dfff4b92750b",
+      "contact_id": "c098c9e984158d22",
+      "recipient_name": "Fatima-Zahra B.",
+      "recipient_email": "hr@dubaiholdinggroup.com",
+      "subject": "Referral request: Senior Frontend Developer at Dubai Holding Group Services | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Fatima-Zahra,\n\nI came across the Senior Frontend Developer opening at Dubai Holding Group Services. If you feel my background could be a fit, I'd really appreciate a referral, and I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered platforms at Masdr\n\nStrong points for this role:\n- Modern web application development using Next.js, React, TypeScript, HTML, and CSS\n- Guided two junior developers at Vervali Systems, including reviewing their code\n- Measured and improved front-end performance with Lighthouse and Web Vitals\n\nJob posting: https://job-boards.greenhouse.io/artefactlinkedin/jobs/8670726002?gh_src=96efae722us\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8670726002?gh_src=96efae722us",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "d1c5dfff4b92750b:c098c9e984158d22",
+      "generated_at": "2026-12-22T12:10:23.615Z",
+      "send_status": "sent",
+      "validation_reason": null,
+      "sent_at": "2026-12-22T12:13:38.771Z",
+      "gmail_message_id": "<67c1f74a-dc46-6677-8dfa-6d7910c32fa0@gmail.com>",
+      "gmail_thread_id": null
+    },
+    {
+      "job_id": "4573692005",
+      "contact_id": "c70a0ad14959feaf",
+      "recipient_name": "Abhar Jabbar",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4573692005:c70a0ad14959feaf",
+      "generated_at": "2026-12-22T12:11:39.676Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4538690101",
+      "contact_id": "8ff4ac540fe36184",
+      "recipient_name": "Matthieu Capelle",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.eu.greenhouse.io/huspy/jobs/4538690101",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4538690101:8ff4ac540fe36184",
+      "generated_at": "2026-12-22T12:12:51.953Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4538690101",
+      "contact_id": "38712f57a86b624c",
+      "recipient_name": "Ibraheem Z. Abu kaff",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.eu.greenhouse.io/huspy/jobs/4538690101",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4538690101:38712f57a86b624c",
+      "generated_at": "2026-12-22T12:13:28.846Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "binance-2a571b07",
+      "contact_id": "1d15d6246fcbe751",
+      "recipient_name": "Danny Duggan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "binance-2a571b07:1d15d6246fcbe751",
+      "generated_at": "2026-12-22T12:13:29.862Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "sonarsource-56f56bb6",
+      "contact_id": "c16e5f5b342081c8",
+      "recipient_name": "Tania Argeles",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "sonarsource-56f56bb6:c16e5f5b342081c8",
+      "generated_at": "2026-12-22T12:13:30.739Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -122265,6 +122885,19 @@
       "gmail_thread_id": null,
       "sent_at": "2026-12-19T10:28:23.841Z",
       "status": "sent"
+    },
+    {
+      "send_key": "d1c5dfff4b92750b|c098c9e984158d22|hr@dubaiholdinggroup.com",
+      "id": "d1c5dfff4b92750b:c098c9e984158d22:sent",
+      "job_id": "d1c5dfff4b92750b",
+      "contact_id": "c098c9e984158d22",
+      "outreach_id": "d1c5dfff4b92750b:c098c9e984158d22",
+      "recipient_email": "hr@dubaiholdinggroup.com",
+      "subject": "Referral request: Senior Frontend Developer at Dubai Holding Group Services | 5 yrs | Dubai, immediate joiner",
+      "gmail_message_id": "<67c1f74a-dc46-6677-8dfa-6d7910c32fa0@gmail.com>",
+      "gmail_thread_id": null,
+      "sent_at": "2026-12-22T12:13:38.771Z",
+      "status": "sent"
     }
   ],
   "processed_alert_emails": [
@@ -123223,6 +123856,26 @@
     {
       "id": "imap:1885205993286338248",
       "processed_at": "2026-12-21T21:50:04.818Z"
+    },
+    {
+      "id": "imap:1885245513411218721",
+      "processed_at": "2026-12-22T11:55:28.505Z"
+    },
+    {
+      "id": "imap:1885252546938520885",
+      "processed_at": "2026-12-22T11:55:28.505Z"
+    },
+    {
+      "id": "imap:1885260095217255338",
+      "processed_at": "2026-12-22T11:55:28.505Z"
+    },
+    {
+      "id": "imap:1885267646151395508",
+      "processed_at": "2026-12-22T11:55:28.505Z"
+    },
+    {
+      "id": "imap:1885275193985432013",
+      "processed_at": "2026-12-22T11:55:28.505Z"
     }
   ],
   "bounced_emails": [
@@ -123232,5 +123885,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-21T21:48:42.815Z"
+  "last_scheduled_run_at": "2026-12-22T11:54:57.520Z"
 }
