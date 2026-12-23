@@ -5546,40 +5546,29 @@
       "id": "c239d20469a43788",
       "title": "Frontend Engineer – React",
       "company": "D4 Insight",
-      "location": "Dubai, United Arab Emirates",
-      "work_mode": null,
+      "location": "Dubai, UAE",
+      "work_mode": "Onsite",
       "employment_type": null,
-      "experience_required": "5-10 years",
-      "description": "Build modern, responsive, high-performance user interfaces for enterprise banking applications.",
+      "experience_required": "5-10 Years",
+      "description": "Building modern, responsive, and high-performance user interfaces for enterprise banking applications using React.",
       "skills": [
         "React",
-        "React Native",
-        "JavaScript",
-        "TypeScript",
-        "Redux",
-        "HTML5",
-        "CSS3",
-        "REST APIs",
-        "GraphQL",
-        "Docker",
-        "AWS",
-        "Azure",
-        "Jest",
-        "Git"
+        "Component Development",
+        "Enterprise Applications"
       ],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": "d4insight.com",
-      "job_url": "https://d4insight.com/jobopening/frontend-engineer-2",
-      "source": "d4insight.com",
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/frontend-engineer-%E2%80%93-react-at-d4-insight-4447353821",
+      "source": "LinkedIn",
       "status": "rejected",
       "rechecked": true,
-      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "discovered_at": "2026-12-23T19:42:07.892Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-03T09:17:15.824Z"
+      "validated_at": "2026-12-23T19:42:22.902Z"
     },
     {
       "id": "e8912d238a11af68",
@@ -6682,7 +6671,7 @@
       "contacts_discovered_at": "2026-12-21T12:08:45.748Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T18:18:33.601Z",
+      "careers_fallback_checked_at": "2026-12-23T19:47:18.245Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -10792,7 +10781,7 @@
       "contacts_discovered_at": "2026-12-13T19:31:28.863Z",
       "contacts_found": 5,
       "contact_discovery_attempts": 2,
-      "careers_fallback_checked_at": "2026-12-16T18:18:44.903Z",
+      "careers_fallback_checked_at": "2026-12-23T19:47:30.153Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -11055,7 +11044,7 @@
       "contacts_discovered_at": "2026-12-16T06:45:06.263Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T18:18:44.969Z",
+      "careers_fallback_checked_at": "2026-12-23T19:47:30.231Z",
       "careers_email": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
     },
@@ -11253,7 +11242,7 @@
       "contacts_discovered_at": "2026-12-17T16:54:31.913Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T18:18:47.905Z",
+      "careers_fallback_checked_at": "2026-12-23T19:47:33.599Z",
       "careers_email": null,
       "digested_at": "2026-12-17T16:58:34.738Z"
     },
@@ -11881,7 +11870,7 @@
       "contacts_discovered_at": "2026-12-11T21:20:58.625Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
-      "careers_fallback_checked_at": "2026-12-16T18:18:52.155Z",
+      "careers_fallback_checked_at": "2026-12-23T19:47:39.067Z",
       "careers_email": null
     },
     {
@@ -12066,7 +12055,7 @@
       "contacts_discovered_at": "2026-12-17T16:54:44.485Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T18:19:01.497Z",
+      "careers_fallback_checked_at": "2026-12-23T19:47:48.928Z",
       "careers_email": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
     },
@@ -14454,9 +14443,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-21T12:14:19.397Z",
-      "contacts_found": 5,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-23T19:46:46.233Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-18T14:20:34.735Z",
       "careers_email": null,
       "digested_at": "2026-12-18T14:23:05.181Z"
@@ -14599,9 +14588,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-21T12:14:25.275Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-23T19:47:07.326Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-18T14:22:54.830Z",
       "careers_email": null,
       "digested_at": "2026-12-18T14:23:05.181Z"
@@ -15232,14 +15221,17 @@
       "id": "4502683832",
       "title": "Frontend Developer - Enterprise Software",
       "company": "iShieldSoft Ltd.",
-      "location": "Dubai, United Arab Emirates",
-      "work_mode": "On-site",
+      "location": "Dubai, UAE",
+      "work_mode": "Onsite",
       "employment_type": null,
       "experience_required": null,
-      "description": "Develop sophisticated, responsive, and high-performance enterprise applications using React and TypeScript, focusing on enterprise software platforms.",
+      "description": "Frontend developer contributing to the design, development, and evolution of enterprise software platforms, ensuring responsive, accessible, and high-performance applications.",
       "skills": [
-        "React",
-        "TypeScript"
+        "Frontend Development",
+        "UX/UI",
+        "Enterprise Software",
+        "Responsive Design",
+        "Accessibility"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -15250,9 +15242,9 @@
       "job_url": "https://www.linkedin.com/jobs/view/4502683832",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-22T20:01:22.800Z",
+      "discovered_at": "2026-12-23T19:42:07.892Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-22T20:01:47.606Z",
+      "validated_at": "2026-12-23T19:42:22.902Z",
       "rechecked": true
     },
     {
@@ -15659,30 +15651,28 @@
       "id": "asaary-frontend-2026-001",
       "title": "Frontend Engineer (Web & Comparison Experience)",
       "company": "Asaary",
-      "location": "Dubai, United Arab Emirates",
-      "work_mode": "On-site",
+      "location": "Dubai, UAE",
+      "work_mode": "Onsite",
       "employment_type": "Full-time",
       "experience_required": null,
-      "description": "Develop responsive, accessible web interfaces using React/Next.js with SSR/ISR, optimize Core Web Vitals, and build interactive comparison widgets.",
+      "description": "Frontend engineering role focused on web and comparison user experiences.",
       "skills": [
-        "React",
-        "Next.js",
-        "SSR",
-        "ISR",
-        "Core Web Vitals"
+        "Frontend Development",
+        "Web Development"
       ],
       "posted_date": "2026-11-25",
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": "Posted 25 Nov 2026",
+      "posting_source_evidence": "Page lists 'Posted 25 Nov 2026'",
       "job_url": "https://asaary.ae/careers/frontend-engineer-uae",
       "source": "Asaary Careers",
       "status": "rejected",
-      "discovered_at": "2026-12-22T20:01:22.800Z",
+      "discovered_at": "2026-12-23T19:42:07.892Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
-      "validated_at": "2026-12-22T20:01:47.606Z"
+      "validated_at": "2026-12-23T19:42:22.902Z",
+      "rechecked": true
     },
     {
       "id": "swanglobal-frontend-2026-003",
@@ -16619,6 +16609,213 @@
       "contacts_discovered_at": "2026-12-23T11:51:32.856Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 1
+    },
+    {
+      "id": "4499366491",
+      "title": "Software Engineer (Frontend)",
+      "company": "Revolut",
+      "location": "United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Software engineer focusing on frontend web development for a leading global financial technology company.",
+      "skills": [
+        "Frontend Development",
+        "JavaScript",
+        "Responsive Web Design",
+        "Debugging"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/4499366491",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-23T19:42:07.892Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-23T19:42:22.902Z"
+    },
+    {
+      "id": "642b36a26b9e3b12",
+      "title": "Full Stack Developer",
+      "company": "First servtech Technical services llc",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "2-5 years",
+      "description": "Servtech Technical Services is seeking a Mid-Level Full Stack Developer to join their engineering team in Dubai. The role involves designing, developing, and maintaining responsive front-end user interfaces and robust back-end services. Key responsibilities include database management, building secure and scalable RESTful APIs, ensuring code quality through testing and peer reviews, and performance monitoring. Candidates will collaborate in an Agile environment to build, scale, and maintain core web applications.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Vue.js",
+        "Angular",
+        "HTML5",
+        "CSS3",
+        "Tailwind",
+        "Sass",
+        "Node.js",
+        "Express",
+        "NestJS",
+        "Python",
+        "Django",
+        "FastAPI",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB"
+      ],
+      "posted_date": "2026-12-23",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-23T15:08:44.000Z (listed as \"Just posted\")",
+      "job_url": "https://jobsignature.com/jobs/mid-level-full-stack-developer-job-dubai-servtech-technical-services-52951",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:b25f07e9236ea1a9",
+      "status": "relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=b25f07e9236ea1a9",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-23T19:42:22.673Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-23T19:42:22.902Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.9,
+      "matched_requirements": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML5",
+        "CSS3",
+        "Tailwind",
+        "Node.js",
+        "Express",
+        "RESTful APIs"
+      ],
+      "missing_requirements": [
+        "Vue.js",
+        "Angular",
+        "NestJS",
+        "Python",
+        "Django",
+        "FastAPI",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB"
+      ],
+      "relevance_reason": "The candidate is a highly qualified match for this mid-level full-stack role. They meet the experience requirements, are located in the target city, and possess the necessary frontend and backend skills to perform the core responsibilities described.",
+      "relevance_analysed_at": "2026-12-23T19:44:24.318Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "python",
+        "india": false,
+        "title": "Full Stack Developer",
+        "summary": "Full Stack Developer with 5 years of experience in React.js, TypeScript, Python, and Django. Built a production appointment booking platform with Next.js and integrated custom REST endpoints for business workflows. Developed dashboard screens on a shared Storybook library and contributed FastAPI endpoints to AI analytics services. Maintained backend Report API and Calling Bot services in .NET for 11 client environments. Built the frontend of AI-powered customer-experience analytics dashboards. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "SASS",
+              "Storybook",
+              "Responsive Design",
+              "Next.js",
+              "Styled Components"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "CI/CD",
+              "Azure",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "SQL",
+              "MySQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-23T19:46:39.921Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-23T19:47:18.063Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "digested_at": "2026-12-23T19:51:42.676Z"
     }
   ],
   "contacts": [
@@ -83635,6 +83832,103 @@
       "evidence": "The email address 'team@hiketechllc.com' is publicly listed on the official Hike Tech LLC website for direct communication and team inquiries.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "7b34161d456e4dee",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Baber Shaikh",
+      "role": "Chief Technology Officer",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/posts/babershaikh_careem-jobs-activity-7375117555847315456-AciO",
+      "source_url": "https://www.careem.com/en-ae/engineering-at-careem/",
+      "source": "Official Engineering at Careem page",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Baber Shaikh is listed as the Head of Engineering and CTO at Careem on the official Careem engineering page, directly overseeing the engineering organization relevant to this role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "d111f119758ef97b",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Ricardo Fernandes",
+      "role": "VP of Software Engineering",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/ricardojfernandes",
+      "source_url": "https://linkedin.com/in/ricardojfernandes",
+      "source": "Public professional profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Ricardo Fernandes is the VP of Software Engineering at Careem in Dubai, overseeing technical teams relevant to software engineering recruitment.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "e5cacf81eff7f60c",
+      "job_id": "acf2f9b01ea5f0f6",
+      "name": "Shadi Sleiman",
+      "role": "VP of Software Engineering",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/shadi-sleiman",
+      "source_url": "https://linkedin.com/in/shadi-sleiman",
+      "source": "Public professional profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Shadi Sleiman is a VP of Software Engineering at Careem who leads the Core Engineering department, which covers development for the Careem Superapp.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "b43a3d19ab27e625",
+      "job_id": "0c3ac53147a6b06d",
+      "name": "Noon Careers Team",
+      "role": "Recruiting Team",
+      "company": "noon",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/company/nooncom",
+      "source_url": "https://joinnoon.com/",
+      "source": "Official company careers page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "Official company careers portal (joinnoon.com) for applying to roles at noon.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "b3d46804ef24daa8",
+      "job_id": "642b36a26b9e3b12",
+      "name": "Shaheen Farooqi",
+      "role": "Group Recruitment Manager",
+      "company": "Binghalib Group of Companies (Parent company of First Servtech Technical Services LLC)",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/shaheen-farooqi-686101171",
+      "source_url": "https://linkedin.com/in/shaheen-farooqi-686101171",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Shaheen Farooqi is listed as the Group Recruitment Manager for the Binghalib Group, which oversees First Servtech Technical Services LLC. She manages the recruitment process for 16 companies within the group, including First Servtech.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-23T19:51:42.676Z"
+    },
+    {
+      "id": "f1027e57f75fc76f",
+      "job_id": "642b36a26b9e3b12",
+      "name": "Recruitment Department",
+      "role": "Recruitment Department",
+      "company": "Binghalib Group of Companies",
+      "email": "recruitment@binghalib.com",
+      "linkedin_url": null,
+      "source_url": "https://www.binghalib.com/careers/",
+      "source": "Official company careers page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "The official career page for Binghalib Group of Companies (parent of First Servtech) explicitly requests interested candidates to send their CV to recruitment@binghalib.com for potential future opportunities.",
+      "status": "validated",
+      "validation_reason": null
     }
   ],
   "outreach": [
@@ -121263,6 +121557,97 @@
       "sent_at": "2026-12-23T11:52:12.408Z",
       "gmail_message_id": "<e576176c-45a3-efc0-5c6b-63710260ed68@gmail.com>",
       "gmail_thread_id": null
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "7b34161d456e4dee",
+      "recipient_name": "Baber Shaikh",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:7b34161d456e4dee",
+      "generated_at": "2026-12-23T19:47:50.196Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "d111f119758ef97b",
+      "recipient_name": "Ricardo Fernandes",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:d111f119758ef97b",
+      "generated_at": "2026-12-23T19:47:50.836Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "acf2f9b01ea5f0f6",
+      "contact_id": "e5cacf81eff7f60c",
+      "recipient_name": "Shadi Sleiman",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.careem.com/careers/jobs/react-developer-dxb-456",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "acf2f9b01ea5f0f6:e5cacf81eff7f60c",
+      "generated_at": "2026-12-23T19:47:51.456Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "0c3ac53147a6b06d",
+      "contact_id": "b43a3d19ab27e625",
+      "recipient_name": "Noon Careers Team",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.noon.com/job/frontend-software-engineer-ruh-789",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "0c3ac53147a6b06d:b43a3d19ab27e625",
+      "generated_at": "2026-12-23T19:47:53.792Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "642b36a26b9e3b12",
+      "contact_id": "b3d46804ef24daa8",
+      "recipient_name": "Shaheen Farooqi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobsignature.com/jobs/mid-level-full-stack-developer-job-dubai-servtech-technical-services-52951",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "642b36a26b9e3b12:b3d46804ef24daa8",
+      "generated_at": "2026-12-23T19:48:29.009Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "642b36a26b9e3b12",
+      "contact_id": "f1027e57f75fc76f",
+      "recipient_name": "Recruitment Department",
+      "recipient_email": "recruitment@binghalib.com",
+      "subject": "Referral request: Full Stack Developer at First servtech Technical services llc | 5 yrs | Dubai, immediate joiner",
+      "body": "Hello First servtech Technical services llc hiring team,\n\nI came across the Full Stack Developer opening at First servtech Technical services llc. If you're comfortable referring me, I'd really appreciate a referral. I've attached my resume for reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered platforms at Masdr\n\nStrong points for this role:\n- Responsive UI development with React, TypeScript, and Tailwind CSS\n- RESTful API development and backend services with Node.js and Express\n- 85%+ test coverage with Jest, Vitest, and React Testing Library\n\nJob posting: https://jobsignature.com/jobs/mid-level-full-stack-developer-job-dubai-servtech-technical-services-52951\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://jobsignature.com/jobs/mid-level-full-stack-developer-job-dubai-servtech-technical-services-52951",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "642b36a26b9e3b12:f1027e57f75fc76f",
+      "generated_at": "2026-12-23T19:51:34.384Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
     }
   ],
   "sent": [
@@ -125202,6 +125587,26 @@
     {
       "id": "imap:1885365791600032032",
       "processed_at": "2026-12-23T11:44:36.948Z"
+    },
+    {
+      "id": "imap:1885373342624903133",
+      "processed_at": "2026-12-23T19:42:22.786Z"
+    },
+    {
+      "id": "imap:1885380043412296435",
+      "processed_at": "2026-12-23T19:42:22.786Z"
+    },
+    {
+      "id": "imap:1885380893064912752",
+      "processed_at": "2026-12-23T19:42:22.786Z"
+    },
+    {
+      "id": "imap:1885383156491565363",
+      "processed_at": "2026-12-23T19:42:22.786Z"
+    },
+    {
+      "id": "imap:1885388442748180020",
+      "processed_at": "2026-12-23T19:42:22.786Z"
     }
   ],
   "bounced_emails": [
@@ -125211,5 +125616,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-23T11:43:54.466Z"
+  "last_scheduled_run_at": "2026-12-23T19:41:46.453Z"
 }
