@@ -8236,7 +8236,7 @@
       "contacts_discovered_at": "2026-12-11T21:19:49.813Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T06:45:34.025Z",
+      "careers_fallback_checked_at": "2026-12-23T11:51:33.415Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -8828,7 +8828,7 @@
       "contacts_discovered_at": "2026-12-11T21:20:23.611Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T06:45:35.345Z",
+      "careers_fallback_checked_at": "2026-12-23T11:51:34.705Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -9117,7 +9117,7 @@
       "contacts_discovered_at": "2026-12-11T21:20:36.776Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T06:45:49.977Z",
+      "careers_fallback_checked_at": "2026-12-23T11:51:51.950Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -9265,7 +9265,7 @@
       "contacts_discovered_at": "2026-12-12T20:06:18.780Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T06:45:50.061Z",
+      "careers_fallback_checked_at": "2026-12-23T11:51:52.040Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -10241,7 +10241,7 @@
       "contacts_discovered_at": "2026-12-16T06:44:33.784Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T06:45:50.127Z",
+      "careers_fallback_checked_at": "2026-12-23T11:51:52.114Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -10441,7 +10441,7 @@
       "contacts_discovered_at": "2026-12-16T18:18:23.751Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-16T06:45:52.449Z",
+      "careers_fallback_checked_at": "2026-12-23T11:51:53.815Z",
       "careers_email": null
     },
     {
@@ -16008,7 +16008,10 @@
         "created_at": "2026-12-22T20:04:21.676Z"
       },
       "resume_tailoring_attempts": 1,
-      "resume_tailoring_version": 4
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-23T11:51:12.488Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1
     },
     {
       "id": "b3aaf0a106007d33",
@@ -16347,6 +16350,275 @@
       "contacts_found": 3,
       "contact_discovery_attempts": 1,
       "digested_at": "2026-12-22T20:07:10.520Z"
+    },
+    {
+      "id": "a12940f8aa7e447b",
+      "title": "Sr. React Frontend Developer",
+      "company": "Emdad By Elm",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Develop and maintain web application interfaces using React, build reusable UI components, integrate APIs, and implement interfaces based on approved designs.",
+      "skills": [
+        "React",
+        "JavaScript",
+        "API Integration"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/4504513371",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-23T11:44:17.858Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-23T11:44:37.084Z"
+    },
+    {
+      "id": "c1145e3166a4edfd",
+      "title": "AI-Native Frontend Engineer (React)",
+      "company": "Eltizam",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "3+ years",
+      "description": "Design and build modern user interfaces for an insurance technology platform. Responsibilities include React feature development, API integration, and collaborating with cross-functional teams to integrate AI-driven features into the UI.",
+      "skills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "API Integration",
+        "Accessibility"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://sa.linkedin.com/jobs/view/ai-native-frontend-engineer-react-at-eltizam-%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-4485805435",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-23T11:44:17.858Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-23T11:44:37.084Z"
+    },
+    {
+      "id": "c1282abaebe0e83a",
+      "title": "React JS Developer",
+      "company": "Capital Numbers",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "4–6 Years",
+      "description": "Expert React JS development for a Banking/FinTech technology team in Riyadh.",
+      "skills": [
+        "React.js",
+        "JavaScript",
+        "Kubernetes",
+        "Docker Compose"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/4437984164",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-23T11:44:17.858Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-23T11:44:37.084Z"
+    },
+    {
+      "id": "aaa8b584c4ebf085",
+      "title": "Full Stack Developer",
+      "company": "U-Tune",
+      "location": "Riyadh •",
+      "work_mode": "",
+      "employment_type": "Full time",
+      "experience_required": "2+ years",
+      "description": "U-Tune is looking for a Full Stack Developer to build and maintain roadmap features using Next.js and an Express/Prisma API. Responsibilities include developing BI-grade dashboards and reports; managing support tickets, CI/CD, versioning, and release notes; handling platform hosting, database management, and backups; and integrating LLM features and AI workflows. The role also requires performing tests, code reviews, and maintaining documentation, as well as being on-call for critical outages.",
+      "skills": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Docker",
+        "CI/CD",
+        "UI/UX",
+        "AI-assisted development",
+        "Cursor",
+        "Claude Code",
+        "LLM APIs",
+        "Agentic AI",
+        "MCP",
+        "Cybersecurity",
+        "OWASP Top 10"
+      ],
+      "posted_date": "2026-12-23",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Bayt Job Alert email received 2026-12-23T02:03:22.000Z (listed as \"17 hours ago\")",
+      "job_url": "https://www.bayt.com/en/saudi-arabia/jobs/full-stack-developer-5516160/",
+      "source": "Bayt Job Alert",
+      "alert_key": "bayt:5516160",
+      "status": "relevant",
+      "alert_url": "https://www.bayt.com/en/saudi-arabia/jobs/full-stack-developer-5516160/",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-23T11:44:36.820Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-23T11:44:37.084Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "CI/CD",
+        "Docker",
+        "BI-grade dashboards"
+      ],
+      "missing_requirements": [
+        "PostgreSQL (Candidate has general database/backend experience but not explicitly listed)",
+        "LLM/Agentic AI specific experience"
+      ],
+      "relevance_reason": "The job is highly relevant. The candidate possesses the exact tech stack required (Next.js, React, TypeScript, Node.js, Express, Prisma) and has direct, relevant experience building the specific type of product (BI-grade dashboards) requested by the employer. The role is located in Riyadh, which is within the candidate's preferred locations.",
+      "relevance_analysed_at": "2026-12-23T11:45:54.193Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Full Stack Developer",
+        "summary": "Full Stack Developer with 5 years of experience in Next.js, React, TypeScript, Node.js, and Express.js. Built production-grade AI-powered analytics dashboards and complex booking systems using React, ApexCharts, and secure Axios API layers. Delivered full-stack features including REST API development, database management, and CI/CD pipelines for 11 client environments. Resolved critical security vulnerabilities and penetration-test findings to ensure platform hardening. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "ApexCharts",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "Zustand",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Jenkins",
+              "Azure",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Node.js",
+              "Express.js",
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "ASP.NET Core (C#)",
+              "SQL",
+              "MySQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Developer.pdf",
+        "created_at": "2026-12-23T11:50:58.174Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-23T11:51:32.856Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 1
     }
   ],
   "contacts": [
@@ -83331,6 +83603,38 @@
       "evidence": "Official company recruitment email channel used for job applications at Sterling Parfums Industries LLC, as identified in official HR job postings.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "f01378082ae15f6e",
+      "job_id": "fe350b7c6f987713",
+      "name": "Bersin Berlin",
+      "role": "Lead Software Architect",
+      "company": "Hike Tech LLC",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/bersin-berlin-9aa648251",
+      "source_url": "https://linkedin.com/in/bersin-berlin-9aa648251",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Bersin Berlin is a Lead Software Architect at Hike Tech LLC, confirmed via their public LinkedIn profile. As a key technical lead in a very small company (1-10 employees), they are directly relevant to the engineering team and potential hiring decisions.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "6754865da5edfef6",
+      "job_id": "fe350b7c6f987713",
+      "name": "Hike Tech Team",
+      "role": "General Contact",
+      "company": "Hike Tech LLC",
+      "email": "team@hiketechllc.com",
+      "linkedin_url": null,
+      "source_url": "https://hiketechllc.com",
+      "source": "Official company website",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "The email address 'team@hiketechllc.com' is publicly listed on the official Hike Tech LLC website for direct communication and team inquiries.",
+      "status": "validated",
+      "validation_reason": null
     }
   ],
   "outreach": [
@@ -120926,6 +121230,39 @@
       "send_status": "blocked_unverified_email",
       "validation_reason": null,
       "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "fe350b7c6f987713",
+      "contact_id": "f01378082ae15f6e",
+      "recipient_name": "Bersin Berlin",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.gulftalent.com/oman/jobs/full-stack-developer-backend-focused-610363",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fe350b7c6f987713:f01378082ae15f6e",
+      "generated_at": "2026-12-23T11:51:55.186Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fe350b7c6f987713",
+      "contact_id": "6754865da5edfef6",
+      "recipient_name": "Hike Tech Team",
+      "recipient_email": "team@hiketechllc.com",
+      "subject": "Referral request: Full Stack Developer (Backend Focused) at Hike Tech | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Hike Tech hiring team,\n\nI am interested in the Full Stack Developer (Backend Focused) opening at Hike Tech. If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant platforms and AI-powered services at Masdr\n\nStrong points for this role:\n- Extensive experience delivering end-to-end features with React and Next.js\n- Backend development experience including Node.js, FastAPI, and REST API design\n- Proven track record managing production deployments and CI/CD pipelines\n\nJob posting: https://www.gulftalent.com/oman/jobs/full-stack-developer-backend-focused-610363\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://www.gulftalent.com/oman/jobs/full-stack-developer-backend-focused-610363",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "fe350b7c6f987713:6754865da5edfef6",
+      "generated_at": "2026-12-23T11:51:56.478Z",
+      "send_status": "sent",
+      "validation_reason": null,
+      "sent_at": "2026-12-23T11:52:12.408Z",
+      "gmail_message_id": "<e576176c-45a3-efc0-5c6b-63710260ed68@gmail.com>",
+      "gmail_thread_id": null
     }
   ],
   "sent": [
@@ -123814,6 +124151,19 @@
       "gmail_thread_id": null,
       "sent_at": "2026-12-22T20:07:08.221Z",
       "status": "sent"
+    },
+    {
+      "send_key": "fe350b7c6f987713|6754865da5edfef6|team@hiketechllc.com",
+      "id": "fe350b7c6f987713:6754865da5edfef6:sent",
+      "job_id": "fe350b7c6f987713",
+      "contact_id": "6754865da5edfef6",
+      "outreach_id": "fe350b7c6f987713:6754865da5edfef6",
+      "recipient_email": "team@hiketechllc.com",
+      "subject": "Referral request: Full Stack Developer (Backend Focused) at Hike Tech | 5 yrs | Dubai, immediate joiner",
+      "gmail_message_id": "<e576176c-45a3-efc0-5c6b-63710260ed68@gmail.com>",
+      "gmail_thread_id": null,
+      "sent_at": "2026-12-23T11:52:12.408Z",
+      "status": "sent"
     }
   ],
   "processed_alert_emails": [
@@ -124824,6 +125174,34 @@
     {
       "id": "imap:1885306367451059830",
       "processed_at": "2026-12-22T20:01:47.517Z"
+    },
+    {
+      "id": "imap:1885330632643987927",
+      "processed_at": "2026-12-23T11:44:36.948Z"
+    },
+    {
+      "id": "imap:1885343143055850625",
+      "processed_at": "2026-12-23T11:44:36.948Z"
+    },
+    {
+      "id": "imap:1885350692499468455",
+      "processed_at": "2026-12-23T11:44:36.948Z"
+    },
+    {
+      "id": "imap:1885357121206532780",
+      "processed_at": "2026-12-23T11:44:36.948Z"
+    },
+    {
+      "id": "imap:1885358242532708327",
+      "processed_at": "2026-12-23T11:44:36.948Z"
+    },
+    {
+      "id": "imap:1885364370939536411",
+      "processed_at": "2026-12-23T11:44:36.948Z"
+    },
+    {
+      "id": "imap:1885365791600032032",
+      "processed_at": "2026-12-23T11:44:36.948Z"
     }
   ],
   "bounced_emails": [
@@ -124833,5 +125211,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-22T20:00:42.658Z"
+  "last_scheduled_run_at": "2026-12-23T11:43:54.466Z"
 }
