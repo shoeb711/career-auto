@@ -4799,9 +4799,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-22T12:06:06.532Z",
+      "contacts_discovered_at": "2026-12-24T19:47:42.111Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-22T12:07:27.147Z",
       "careers_email": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
@@ -13299,7 +13299,7 @@
       "contacts_discovered_at": "2026-12-20T06:49:12.321Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-17T07:38:54.891Z",
+      "careers_fallback_checked_at": "2026-12-24T19:50:56.838Z",
       "careers_email": null,
       "digested_at": "2026-12-17T16:58:34.738Z"
     },
@@ -13771,7 +13771,7 @@
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
       "digested_at": "2026-12-17T07:39:00.985Z",
-      "careers_fallback_checked_at": "2026-12-17T16:58:04.449Z",
+      "careers_fallback_checked_at": "2026-12-24T19:50:57.180Z",
       "careers_email": null
     },
     {
@@ -13919,7 +13919,7 @@
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
       "digested_at": "2026-12-17T07:39:00.985Z",
-      "careers_fallback_checked_at": "2026-12-17T16:58:05.768Z",
+      "careers_fallback_checked_at": "2026-12-24T19:50:58.936Z",
       "careers_email": null
     },
     {
@@ -14079,7 +14079,7 @@
       "contacts_discovered_at": "2026-12-21T12:09:14.936Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-17T16:58:05.842Z",
+      "careers_fallback_checked_at": "2026-12-24T19:50:59.014Z",
       "careers_email": null
     },
     {
@@ -15113,9 +15113,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-22T12:06:34.010Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-24T19:47:49.275Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-20T06:50:20.241Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
@@ -15256,9 +15256,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-22T12:06:40.661Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-24T19:48:06.397Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-20T06:50:20.302Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
@@ -15390,12 +15390,13 @@
       "work_mode": "On-site",
       "employment_type": "Full-time",
       "experience_required": "3+ years",
-      "description": "Build and improve web screens for ARK47 Studio using React and TypeScript, focusing on fast, accessible screens with Arabic (RTL) support.",
+      "description": "Frontend Developer role for ARK47 Studio, building web screens with React and TypeScript. Focuses on performance, accessibility, RTL/LTR support, and collaboration with backend developers for API integration.",
       "skills": [
         "React",
         "TypeScript",
-        "HTML",
-        "CSS"
+        "RTL layouts",
+        "Testing",
+        "API Integration"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -15404,11 +15405,128 @@
       "posting_time_verified": false,
       "posting_source_evidence": null,
       "job_url": "https://careers.apexops.sa/jobs/8607727-frontend-developer-react",
-      "source": "Apex Operations Company",
-      "status": "rejected",
-      "discovered_at": "2026-12-21T21:49:18.417Z",
-      "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-21T21:50:04.986Z"
+      "source": "Apex Operations Careers",
+      "status": "relevant",
+      "discovered_at": "2026-12-24T19:40:39.591Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-24T19:41:30.853Z",
+      "rechecked": true,
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "3+ years experience",
+        "React",
+        "TypeScript",
+        "RTL layouts / Arabic multilingual support",
+        "Testing",
+        "API Integration",
+        "Performance optimization",
+        "Accessibility"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The candidate matches the role title, location preferences (Riyadh), experience level, and key technical requirements including React, TypeScript, and RTL layouts.",
+      "relevance_analysed_at": "2026-12-24T19:44:23.719Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Developer",
+        "summary": "Frontend Developer with 5 years of experience in React, TypeScript, RTL layouts, and API integration. Built high-performance AI-powered analytics dashboards and complex appointment booking systems using React and TypeScript. Delivered bilingual interfaces with full RTL/LTR support and optimized API response times for production platforms. Expert in building scalable, accessible web applications and collaborating with backend teams. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "Next.js",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Developer.pdf",
+        "created_at": "2026-12-24T19:46:09.590Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-24T19:48:27.183Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-24T19:51:01.743Z",
+      "careers_email": null
     },
     {
       "id": "JB1100093038",
@@ -15605,9 +15723,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-22T12:06:54.965Z",
+      "contacts_discovered_at": "2026-12-24T19:48:31.970Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-22T12:07:27.235Z",
       "careers_email": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
@@ -15749,9 +15867,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-22T12:07:25.480Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 1,
+      "contacts_discovered_at": "2026-12-24T19:50:55.234Z",
+      "contacts_found": 6,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-22T12:07:27.316Z",
       "careers_email": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
@@ -16448,7 +16566,9 @@
       "contacts_discovered_at": "2026-12-22T20:06:18.801Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-22T20:07:10.520Z"
+      "digested_at": "2026-12-22T20:07:10.520Z",
+      "careers_fallback_checked_at": "2026-12-24T19:51:04.985Z",
+      "careers_email": null
     },
     {
       "id": "a12940f8aa7e447b",
@@ -17361,6 +17481,177 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4
+    },
+    {
+      "id": "senior-frontend-engineer-hudhud",
+      "title": "Senior Frontend Engineer",
+      "company": "Hudhud Maps",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": "4–7 years",
+      "description": "Senior Frontend Engineer focused on React.js and its ecosystem (Redux, Next.js). Responsibilities include architecting responsive web applications, collaborating on Node.js backend integration, and ensuring high performance and accessibility.",
+      "skills": [
+        "React.js",
+        "JavaScript",
+        "Redux",
+        "Context API",
+        "Next.js",
+        "HTML5",
+        "CSS3",
+        "Node.js",
+        "REST APIs",
+        "Performance Optimization"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://hudhud.breezy.hr/p/ef68f9a820a5-senior-frontend-engineer",
+      "source": "Breezy HR",
+      "status": "relevant",
+      "discovered_at": "2026-12-24T19:40:39.591Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-24T19:41:30.853Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "4–7 years experience",
+        "React.js",
+        "JavaScript",
+        "Redux",
+        "Context API",
+        "Next.js",
+        "HTML5",
+        "CSS3",
+        "Node.js",
+        "REST APIs",
+        "Performance Optimization",
+        "Architecting responsive web applications",
+        "Accessibility"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "Strong match across role title, required 4–7 years experience, tech stack (React, Next.js, Redux, Node.js), and responsibilities, located in Riyadh (Remote), which is in the candidate's target region.",
+      "relevance_analysed_at": "2026-12-24T19:44:23.719Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience in React.js, Next.js, Redux, and Node.js. Built a production appointment booking platform with Next.js and integrated REST APIs for 11 client environments. Led frontend architecture for a medical diagnostics platform, implementing route-level code splitting for performance optimization. Developed AI-powered analytics dashboards using React and Redux Toolkit with full Arabic/English localization. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Responsive Design",
+              "Storybook",
+              "Micro Frontends",
+              "TypeScript"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux",
+              "Redux Toolkit",
+              "Context API",
+              "React Hooks",
+              "TanStack Query"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Formik",
+              "Zod",
+              "Yup",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-24T19:47:26.263Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "e4bdd8a61deeea6a",
+      "title": "Full Stack Developer",
+      "company": "M J N Consult Arabia",
+      "location": "Dubai",
+      "work_mode": "",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "",
+      "skills": [],
+      "posted_date": "2026-12-24",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-24T13:44:06.000Z (listed as \"Just posted\")",
+      "job_url": "https://ae.indeed.com/viewjob?jk=c7b6b58c1e870b01",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:c7b6b58c1e870b01",
+      "status": "not_relevant",
+      "enrichment_status": "not_found",
+      "discovered_at": "2026-12-24T19:41:30.636Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-24T19:41:30.853Z",
+      "relevance": "insufficient_information",
+      "relevance_confidence": 0,
+      "matched_requirements": [],
+      "missing_requirements": [],
+      "relevance_reason": "The posting lacks a job description, required skills, and experience details, making it impossible to assess relevance to the candidate profile.",
+      "relevance_analysed_at": "2026-12-24T19:44:23.719Z"
     }
   ],
   "contacts": [
@@ -83827,7 +84118,7 @@
       "source": "LinkedIn",
       "contact_type": "engineering_manager",
       "email_verified": false,
-      "evidence": "Aashik Ahmed is listed as an Engineering Manager at Huspy, based in Dubai, on his LinkedIn profile. As an engineering manager at the company, he is a direct lead for the engineering team and highly relevant to an engineering role.",
+      "evidence": "Aashik Ahmed is an Engineering Manager at Huspy based in Dubai, overseeing technical teams relevant to software engineering hiring.",
       "status": "validated",
       "validation_reason": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
@@ -84590,6 +84881,198 @@
       "contact_type": "relevant_employee",
       "email_verified": false,
       "evidence": "Abdelrahman Yousry is a Software Engineer II - Frontend at Talabat, currently employed with extensive frontend experience using React, making him a suitable referral for the Senior Frontend Developer position.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "6fcc29923be1ae79",
+      "job_id": "009b3a89c0aee6b9",
+      "name": "Binance Talent Acquisition Team",
+      "role": "Recruiting Team",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": null,
+      "source_url": "https://www.binance.com/en/careers/job-openings",
+      "source": "Official Binance Careers Page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "Binance maintains centralized recruiting via their official careers portal. No individual recruiters are publicly assigned to specific requisition IDs in the job metadata.",
+      "status": "rejected",
+      "validation_reason": "NO_CONTACT_METHOD"
+    },
+    {
+      "id": "89a130e6a0005940",
+      "job_id": "4573692005",
+      "name": "Syed Abbas Ali Meerza",
+      "role": "Talent Acquisition Manager",
+      "company": "10Pearls",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/syed-abbas-ali-mirza",
+      "source_url": "https://linkedin.com/in/syed-abbas-ali-mirza",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Serves as Talent Acquisition Manager at 10Pearls, responsible for recruitment, sourcing, and hiring strategies for technical roles. Relevant as 10Pearls is the parent company managing Oiga recruitment.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "f6eb941c779817ea",
+      "job_id": "4573692005",
+      "name": "Oiga Recruitment Team",
+      "role": "Company Recruiting Contact",
+      "company": "Oiga Technologies",
+      "email": "rh@oiga.com",
+      "linkedin_url": null,
+      "source_url": "http://oiga.com/were-hiring",
+      "source": "Official Oiga Technologies Careers Page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "Publicly listed on the Oiga Technologies careers page as the designated email address for submitting CVs for job applications.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "527a9edcf89fcba1",
+      "job_id": "4538690101",
+      "name": "Jason Crosby",
+      "role": "Talent Acquisition Manager",
+      "company": "Huspy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/jasoncrosby1995",
+      "source_url": "https://linkedin.com/in/jasoncrosby1995",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Jason Crosby is the Talent Acquisition Manager at Huspy and has publicly shared posts on LinkedIn explicitly recruiting for the Huspy Frontend Team.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "2b2a763f58f073fd",
+      "job_id": "4538690101",
+      "name": "Priyadharshini Kalaichelvam",
+      "role": "Senior Technical Recruiter",
+      "company": "Huspy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/priya-kalaichelvam",
+      "source_url": "https://linkedin.com/in/priya-kalaichelvam",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Priyadharshini Kalaichelvam is a Senior Technical Recruiter at Huspy and has publicly shared posts on LinkedIn seeking Frontend Engineers for the company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "39bdec98575b4f4d",
+      "job_id": "binance-2a571b07",
+      "name": "Leo Ip",
+      "role": "Talent Acquisition Specialist",
+      "company": "Binance",
+      "email": "leo.lp@binance.com",
+      "linkedin_url": "https://linkedin.com/in/leo-ip-60755115a",
+      "source_url": "https://linkedin.com/in/leo-ip-60755115a",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": true,
+      "evidence": "Leo Ip is a Talent Acquisition Specialist at Binance, as stated on his official LinkedIn profile, which explicitly invites candidates to reach out regarding open positions.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "f4adcc82920e65e9",
+      "job_id": "sonarsource-56f56bb6",
+      "name": "Krystal Arcoraci",
+      "role": "Global Recruiter | Talent Acquisition Partner at Sonar (SonarSource)",
+      "company": "SonarSource",
+      "email": "krystal.arcoraci@sonarsource.com",
+      "linkedin_url": "https://www.linkedin.com/in/krystal-arcoraci-89944492",
+      "source_url": "https://www.linkedin.com/in/krystal-arcoraci-89944492",
+      "source": "Public LinkedIn profile (https://ch.linkedin.com/in/krystal-arcoraci-89944492)",
+      "contact_type": "talent_acquisition",
+      "email_verified": true,
+      "evidence": "Her public LinkedIn profile states she is 'Global Recruiter | Talent Acquisition' at Sonar since Feb 2022, managing full recruitment processes globally, and publicly lists the contact email 'krystal.arcoraci@sonarsource.com' alongside the Sonar career page link (https://jobs.lever.co/sonarsource). She is a Sonar talent acquisition professional who may handle or route this Staff Frontend Engineer application; no source explicitly ties her to this specific job posting.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "902c1b378348933e",
+      "job_id": "sonarsource-56f56bb6",
+      "name": "Tania Argeles",
+      "role": "Senior Talent Acquisition Partner - Tech at Sonar (SonarSource)",
+      "company": "SonarSource",
+      "email": "tania.argeles@sonarsource.com",
+      "linkedin_url": "https://www.linkedin.com/in/tania-argeles",
+      "source_url": "https://www.linkedin.com/in/tania-argeles",
+      "source": "Public LinkedIn profile and public search rendering of the same profile",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "A public rendering of her LinkedIn profile identifies her as 'Senior Talent Acquisition Partner - Tech' at Sonar (Geneva, since May 2022), recruiting for technical roles, and shows 'reach out to me directly at tania.argeles@sonarsource.com'. The directly fetched profile page did not load the current Sonar section, so the role and email are supported by a public search result of her LinkedIn profile rather than a fully inspected page; treat the email as unverified.",
+      "status": "rejected",
+      "validation_reason": "EMAIL_NOT_VERIFIED"
+    },
+    {
+      "id": "1a31d9fecf2e46d3",
+      "job_id": "sonarsource-56f56bb6",
+      "name": "Wouter Admiraal",
+      "role": "Software Engineering Manager at Sonar (SonarQube team)",
+      "company": "SonarSource",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/wadmiraal",
+      "source_url": "https://www.linkedin.com/in/wadmiraal",
+      "source": "Public LinkedIn profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile states he is 'Software Engineering Manager' at Sonar (since Aug 2023, Geneva), described as 'engineering manager at the SonarQube team', and previously 'Senior Frontend Developer' on the SonarQube product (Dec 2018 - Aug 2023). The Staff Frontend Engineer posting says the hire will enhance SonarQube Cloud and SonarQube Server, making a SonarQube engineering manager with a frontend background a plausible engineering-side contact. No source explicitly identifies him as the hiring manager for this specific opening.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "34c29e4699928404",
+      "job_id": "sonarsource-56f56bb6",
+      "name": "Robin Vitré",
+      "role": "Engineering Manager at Sonar (SonarSource)",
+      "company": "SonarSource",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/robin-vitre",
+      "source_url": "https://www.linkedin.com/in/robin-vitre",
+      "source": "Public LinkedIn profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile shows 'Engineering Manager' at Sonar since Mar 2025 (Level: Lead), while also working as a Web Developer at Sonar since Jul 2022, with a React/Next.js/TypeScript skill set. An engineering manager with hands-on React frontend background at Sonar is a plausible engineering-side contact for a React-focused Staff Frontend Engineer role. No source explicitly ties him to this specific job opening.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "99436c772fc20301",
+      "job_id": "sonarsource-56f56bb6",
+      "name": "Philippe Perrin",
+      "role": "Senior Staff Engineer at Sonar (formerly Engineering Manager and Senior Front-end Developer on SonarQube Server)",
+      "company": "SonarSource",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/philippeperrinp",
+      "source_url": "https://www.linkedin.com/in/philippeperrinp",
+      "source": "Public LinkedIn profile",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile shows he is Senior Staff Engineer at Sonar (since Jan 2026), was Engineering Manager at Sonar (Nov 2023 - Jan 2026), and before that Senior Front-end developer on SonarQube Server (React, TypeScript, Java), where he helped scale the team from 7 to 30+ developers. He is a senior Sonar engineer with deep React/TypeScript frontend experience who could plausibly provide a referral or context for this frontend role. No source explicitly ties him to this specific job opening.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "9de73b7510c510f3",
+      "job_id": "sonarsource-56f56bb6",
+      "name": "SonarSource Recruiting (hiring@sonarsource.com)",
+      "role": "Official recruiting contact channel",
+      "company": "SonarSource",
+      "email": "hiring@sonarsource.com",
+      "linkedin_url": null,
+      "source_url": "https://www.sonarsource.com/legal/candidate-privacy-notice/",
+      "source": "Official SonarSource website (Candidate Privacy Notice)",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": true,
+      "evidence": "SonarSource's official Candidate Privacy Notice on sonarsource.com states: 'If you wish to withdraw your application or no longer wish to be considered for a position, you may contact your recruiter or email us at hiring@sonarsource.com at any time.' This is the company's official, publicly published recruiting contact channel. It is a generic channel, not a person tied to this specific job.",
       "status": "validated",
       "validation_reason": null
     }
@@ -122416,6 +122899,162 @@
       "generated_at": "2026-12-24T12:06:21.808Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4573692005",
+      "contact_id": "89a130e6a0005940",
+      "recipient_name": "Syed Abbas Ali Meerza",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.greenhouse.io/oiga10pearls/jobs/4573692005",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4573692005:89a130e6a0005940",
+      "generated_at": "2026-12-24T19:51:06.344Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4573692005",
+      "contact_id": "f6eb941c779817ea",
+      "recipient_name": "Oiga Recruitment Team",
+      "recipient_email": "rh@oiga.com",
+      "subject": "Referral request: Frontend Engineer at Oiga | 5 yrs | Dubai, immediate joiner",
+      "body": "Hello Oiga hiring team,\n\nI am writing to express my interest in the Frontend Engineer position at Oiga. If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built AI-powered customer service platforms and multi-tenant UI solutions at Masdr\n\nStrong points for this role:\n- Extensive experience building user interfaces for AI-powered products\n- Strong proficiency in React, Redux, and Tailwind CSS\n- Proven track record with Jest and React Testing Library for high test coverage\n\nJob posting: https://job-boards.greenhouse.io/oiga10pearls/jobs/4573692005\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://job-boards.greenhouse.io/oiga10pearls/jobs/4573692005",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "4573692005:f6eb941c779817ea",
+      "generated_at": "2026-12-24T19:51:07.675Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "4538690101",
+      "contact_id": "527a9edcf89fcba1",
+      "recipient_name": "Jason Crosby",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.eu.greenhouse.io/huspy/jobs/4538690101",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4538690101:527a9edcf89fcba1",
+      "generated_at": "2026-12-24T19:51:09.662Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4538690101",
+      "contact_id": "2b2a763f58f073fd",
+      "recipient_name": "Priyadharshini Kalaichelvam",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://job-boards.eu.greenhouse.io/huspy/jobs/4538690101",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4538690101:2b2a763f58f073fd",
+      "generated_at": "2026-12-24T19:51:10.590Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "binance-2a571b07",
+      "contact_id": "39bdec98575b4f4d",
+      "recipient_name": "Leo Ip",
+      "recipient_email": "leo.lp@binance.com",
+      "subject": "Referral request: Senior Frontend Developer, Futures at Binance | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Leo,\n\nI am interested in the Senior Frontend Developer, Futures role at Binance. If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered platforms at Masdr\n\nStrong points for this role:\n- Extensive experience with React, TypeScript, and JavaScript\n- Proven track record in frontend performance optimization and Web Vitals\n- Proficient in Webpack configuration and complex application architecture\n\nJob posting: https://jobs.lever.co/binance/2a571b07-ffd5-43d1-ad29-d9c866f04819\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://jobs.lever.co/binance/2a571b07-ffd5-43d1-ad29-d9c866f04819",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "binance-2a571b07:39bdec98575b4f4d",
+      "generated_at": "2026-12-24T19:51:11.910Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "sonarsource-56f56bb6",
+      "contact_id": "f4adcc82920e65e9",
+      "recipient_name": "Krystal Arcoraci",
+      "recipient_email": "krystal.arcoraci@sonarsource.com",
+      "subject": "Referral request: Staff Frontend Engineer at SonarSource | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Krystal,\n\nI am interested in the Staff Frontend Engineer opening at SonarSource. If you feel my background could be a fit, I'd really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered customer service platforms at Masdr\n\nStrong points for this role:\n- Extensive experience building scalable frontend architectures with React and TypeScript\n- Proven track record of maintaining high code quality with Jest and SonarQube\n- Expertise in performance optimization and complex data visualization\n\nJob posting: https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "sonarsource-56f56bb6:f4adcc82920e65e9",
+      "generated_at": "2026-12-24T19:51:13.140Z",
+      "send_status": "blocked_unverified_email",
+      "validation_reason": null,
+      "block_reason": "EMAIL_NOT_ON_SOURCE_PAGE"
+    },
+    {
+      "job_id": "sonarsource-56f56bb6",
+      "contact_id": "1a31d9fecf2e46d3",
+      "recipient_name": "Wouter Admiraal",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "sonarsource-56f56bb6:1a31d9fecf2e46d3",
+      "generated_at": "2026-12-24T19:51:14.188Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "sonarsource-56f56bb6",
+      "contact_id": "34c29e4699928404",
+      "recipient_name": "Robin Vitré",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "sonarsource-56f56bb6:34c29e4699928404",
+      "generated_at": "2026-12-24T19:51:14.965Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "sonarsource-56f56bb6",
+      "contact_id": "99436c772fc20301",
+      "recipient_name": "Philippe Perrin",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "sonarsource-56f56bb6:99436c772fc20301",
+      "generated_at": "2026-12-24T19:51:15.757Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "sonarsource-56f56bb6",
+      "contact_id": "9de73b7510c510f3",
+      "recipient_name": "SonarSource hiring team",
+      "recipient_email": "hiring@sonarsource.com",
+      "subject": "Referral request: Staff Frontend Engineer at SonarSource | 5 yrs | Dubai, immediate joiner",
+      "body": "Hello SonarSource hiring team,\n\nI am writing to express my interest in the Staff Frontend Engineer role at SonarSource. If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered customer service platforms at Masdr\n\nStrong points for this role:\n- Extensive experience building scalable frontend applications with React and TypeScript\n- Proven track record in performance optimization and maintaining high code quality\n- Expertise in complex data visualization and multi-tenant architecture\n\nJob posting: https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://jobs.lever.co/sonarsource/56f56bb6-b0fa-4f43-ac07-b17f9efd2460",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "sonarsource-56f56bb6:9de73b7510c510f3",
+      "generated_at": "2026-12-24T19:51:17.128Z",
+      "send_status": "sent",
+      "validation_reason": null,
+      "sent_at": "2026-12-24T19:51:25.884Z",
+      "gmail_message_id": "<eeb17a5e-1518-d220-3c08-3a3fc5afb1fb@gmail.com>",
+      "gmail_thread_id": null
     }
   ],
   "sent": [
@@ -125317,6 +125956,19 @@
       "gmail_thread_id": null,
       "sent_at": "2026-12-23T11:52:12.408Z",
       "status": "sent"
+    },
+    {
+      "send_key": "sonarsource-56f56bb6|9de73b7510c510f3|hiring@sonarsource.com",
+      "id": "sonarsource-56f56bb6:9de73b7510c510f3:sent",
+      "job_id": "sonarsource-56f56bb6",
+      "contact_id": "9de73b7510c510f3",
+      "outreach_id": "sonarsource-56f56bb6:9de73b7510c510f3",
+      "recipient_email": "hiring@sonarsource.com",
+      "subject": "Referral request: Staff Frontend Engineer at SonarSource | 5 yrs | Dubai, immediate joiner",
+      "gmail_message_id": "<eeb17a5e-1518-d220-3c08-3a3fc5afb1fb@gmail.com>",
+      "gmail_thread_id": null,
+      "sent_at": "2026-12-24T19:51:25.884Z",
+      "status": "sent"
     }
   ],
   "processed_alert_emails": [
@@ -126395,6 +127047,30 @@
     {
       "id": "imap:1885456959277407875",
       "processed_at": "2026-12-24T11:49:57.289Z"
+    },
+    {
+      "id": "imap:1885463301206674274",
+      "processed_at": "2026-12-24T19:41:30.766Z"
+    },
+    {
+      "id": "imap:1885463938578003672",
+      "processed_at": "2026-12-24T19:41:30.766Z"
+    },
+    {
+      "id": "imap:1885465315794990407",
+      "processed_at": "2026-12-24T19:41:30.766Z"
+    },
+    {
+      "id": "imap:1885471489928132019",
+      "processed_at": "2026-12-24T19:41:30.766Z"
+    },
+    {
+      "id": "imap:1885479037701005498",
+      "processed_at": "2026-12-24T19:41:30.766Z"
+    },
+    {
+      "id": "imap:1885486590363537391",
+      "processed_at": "2026-12-24T19:41:30.766Z"
     }
   ],
   "bounced_emails": [
@@ -126404,5 +127080,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-24T11:49:36.422Z"
+  "last_scheduled_run_at": "2026-12-24T19:40:22.737Z"
 }
