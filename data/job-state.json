@@ -5774,15 +5774,14 @@
       "title": "Frontend Engineer - React / TypeScript",
       "company": "Enhance",
       "location": "Dubai, United Arab Emirates",
-      "work_mode": null,
+      "work_mode": "On-site",
       "employment_type": null,
-      "experience_required": "5+ years",
-      "description": "Frontend engineering role focused on building and improving core web applications for trainer workflows, customer operations, and internal tooling using React and TypeScript.",
+      "experience_required": null,
+      "description": "Frontend engineer role building and improving core web applications for trainer workflows, customer operations, and internal tooling.",
       "skills": [
         "React",
         "TypeScript",
-        "TanStack",
-        "Vitest"
+        "TanStack"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -5794,9 +5793,9 @@
       "source": "LinkedIn",
       "status": "rejected",
       "rechecked": true,
-      "discovered_at": "2026-12-20T13:39:01.074Z",
+      "discovered_at": "2026-12-25T11:43:41.940Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-20T13:39:04.892Z"
+      "validated_at": "2026-12-25T11:43:45.370Z"
     },
     {
       "id": "3d762a63aae688ac",
@@ -7252,35 +7251,28 @@
       "title": "Front End Developer",
       "company": "Chalhoub Group",
       "location": "Dubai, United Arab Emirates",
-      "work_mode": null,
+      "work_mode": "On-site",
       "employment_type": null,
       "experience_required": null,
-      "description": "Build highly responsive, reusable UI components with React and Tailwind CSS designsystem, integrate with GraphQL commerce APIs, profile and improve front-end performance.",
+      "description": "Front-End Developer for a luxury retail e-commerce platform, maintaining customer-facing storefronts, developing React components, and integrating GraphQL commerce APIs.",
       "skills": [
-        "React",
+        "React.js",
         "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "GraphQL",
-        "Apollo Client",
-        "React Hook Form",
-        "Context API",
-        "Apollo cache",
-        "testing",
-        "performance optimization"
+        "GraphQL"
       ],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": "LinkedIn",
-      "job_url": "https://linkedin.com/jobs/view/4440489243",
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/front-end-developer-at-chalhoub-group-4440489243",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-03T09:12:04.207Z",
+      "discovered_at": "2026-12-25T11:43:41.940Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-03T09:17:15.824Z"
+      "validated_at": "2026-12-25T11:43:45.370Z",
+      "rechecked": true
     },
     {
       "id": "6e407316fd929e28",
@@ -14310,7 +14302,7 @@
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
       "digested_at": "2026-12-17T16:58:34.738Z",
-      "careers_fallback_checked_at": "2026-12-18T06:54:40.895Z",
+      "careers_fallback_checked_at": "2026-12-25T11:44:28.555Z",
       "careers_email": null
     },
     {
@@ -15330,17 +15322,14 @@
       "id": "4502683832",
       "title": "Frontend Developer - Enterprise Software",
       "company": "iShieldSoft Ltd.",
-      "location": "Dubai, UAE",
-      "work_mode": "Onsite",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "On-site",
       "employment_type": null,
       "experience_required": null,
-      "description": "Frontend developer contributing to the design, development, and evolution of enterprise software platforms, ensuring responsive, accessible, and high-performance applications.",
+      "description": "Frontend development for enterprise software platforms, focusing on responsive, accessible, and high-performance applications using React and TypeScript for complex business workflows and dashboards.",
       "skills": [
-        "Frontend Development",
-        "UX/UI",
-        "Enterprise Software",
-        "Responsive Design",
-        "Accessibility"
+        "React",
+        "TypeScript"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -15351,9 +15340,9 @@
       "job_url": "https://www.linkedin.com/jobs/view/4502683832",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-23T19:42:07.892Z",
+      "discovered_at": "2026-12-25T11:43:41.940Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-23T19:42:22.902Z",
+      "validated_at": "2026-12-25T11:43:45.370Z",
       "rechecked": true
     },
     {
@@ -16837,7 +16826,9 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-23T11:51:32.856Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 1
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-25T11:44:28.643Z",
+      "careers_email": null
     },
     {
       "id": "4499366491",
@@ -17044,7 +17035,9 @@
       "contacts_discovered_at": "2026-12-23T19:47:18.063Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-23T19:51:42.676Z"
+      "digested_at": "2026-12-23T19:51:42.676Z",
+      "careers_fallback_checked_at": "2026-12-25T11:44:28.723Z",
+      "careers_email": null
     },
     {
       "id": "97352be03918b7f5",
@@ -17202,7 +17195,9 @@
       "contacts_discovered_at": "2026-12-24T12:06:06.871Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-24T12:06:26.914Z"
+      "digested_at": "2026-12-24T12:06:26.914Z",
+      "careers_fallback_checked_at": "2026-12-25T11:44:32.374Z",
+      "careers_email": null
     },
     {
       "id": "1b4da67bdd653430",
@@ -17337,7 +17332,13 @@
         "created_at": "2026-12-24T12:00:57.332Z"
       },
       "resume_tailoring_attempts": 1,
-      "resume_tailoring_version": 4
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-25T11:44:02.251Z",
+      "contacts_found": 4,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-25T11:44:50.343Z",
+      "careers_email": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
     },
     {
       "id": "ce02fb266f6b28d2",
@@ -17480,7 +17481,13 @@
         "created_at": "2026-12-24T12:03:56.697Z"
       },
       "resume_tailoring_attempts": 1,
-      "resume_tailoring_version": 4
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-25T11:44:07.928Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-25T11:44:56.940Z",
+      "careers_email": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
     },
     {
       "id": "senior-frontend-engineer-hudhud",
@@ -17620,7 +17627,11 @@
         "created_at": "2026-12-24T19:47:26.263Z"
       },
       "resume_tailoring_attempts": 1,
-      "resume_tailoring_version": 4
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-25T11:44:14.156Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1,
+      "digested_at": "2026-12-25T11:45:12.868Z"
     },
     {
       "id": "e4bdd8a61deeea6a",
@@ -17652,6 +17663,121 @@
       "missing_requirements": [],
       "relevance_reason": "The posting lacks a job description, required skills, and experience details, making it impossible to assess relevance to the candidate profile.",
       "relevance_analysed_at": "2026-12-24T19:44:23.719Z"
+    },
+    {
+      "id": "4451677369",
+      "title": "Frontend Developer",
+      "company": "Acveti",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Frontend Engineer role for internal developer platforms, cloud infrastructure, and product engineering using React, TypeScript, and the TanStack ecosystem.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "TanStack Query",
+        "TanStack Router",
+        "TanStack Table",
+        "Tailwind CSS",
+        "shadcn/ui"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/frontend-developer-at-acveti-4451677369",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-25T11:43:41.940Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-25T11:43:45.370Z"
+    },
+    {
+      "id": "4501590756",
+      "title": "React- Front-End Developer (Open to Visa sponsor)",
+      "company": "FR Consultancy",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": "7+",
+      "description": "Frontend developer position specializing in React and React Native.",
+      "skills": [
+        "React",
+        "React Native",
+        "ReactJS"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/4501590756",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-25T11:43:41.940Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-25T11:43:45.370Z"
+    },
+    {
+      "id": "4495513062",
+      "title": "Lead Frontend Engineer",
+      "company": "TALENTMATE",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Lead Frontend Engineer role for an AI platform, responsible for modular, white-label product development, architecture, and hands-on React and TypeScript coding.",
+      "skills": [
+        "React",
+        "TypeScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/4495513062",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-25T11:43:41.940Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-25T11:43:45.370Z"
+    },
+    {
+      "id": "4461232769",
+      "title": "Senior Frontend Developer (React & Vue.js)",
+      "company": "DCX Transform",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Senior Front-End Developer role for design, development, enhancement, and maintenance of platform front-ends, including correspondence management workflows and dashboards.",
+      "skills": [
+        "React",
+        "Vue.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "REST API integration",
+        "Responsive design"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/4461232769",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-25T11:43:41.940Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-25T11:43:45.370Z"
     }
   ],
   "contacts": [
@@ -85075,6 +85201,124 @@
       "evidence": "SonarSource's official Candidate Privacy Notice on sonarsource.com states: 'If you wish to withdraw your application or no longer wish to be considered for a position, you may contact your recruiter or email us at hiring@sonarsource.com at any time.' This is the company's official, publicly published recruiting contact channel. It is a generic channel, not a person tied to this specific job.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "387376b50e867a85",
+      "job_id": "1b4da67bdd653430",
+      "name": "Ibrahim AlDakhil",
+      "role": "Director Human Capital Partner",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/ibrahim-aldakhil-7a12b49b",
+      "source_url": "https://linkedin.com/in/ibrahim-aldakhil-7a12b49b",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Ibrahim AlDakhil is the Director Human Capital Partner at Elm Company and has extensive experience in Talent Acquisition management within the company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
+    },
+    {
+      "id": "6a12f9d7a84bad8f",
+      "job_id": "1b4da67bdd653430",
+      "name": "Nawaf AlSadouni",
+      "role": "General Manager, Organization Development",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/nawafalsadouni",
+      "source_url": "https://linkedin.com/in/nawafalsadouni",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Nawaf AlSadouni is the General Manager of Organization Development at Elm Company and formerly served as the Human Resources Director (Talent Acquisition).",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
+    },
+    {
+      "id": "f876c9d43452f32a",
+      "job_id": "1b4da67bdd653430",
+      "name": "Nasser Alfawaz",
+      "role": "Human Capital Business Partner Manager",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/nasser-alfawaz",
+      "source_url": "https://linkedin.com/in/nasser-alfawaz",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Nasser Alfawaz manages Human Capital functions including recruitment for the Integrated Solutions Group at Elm Company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
+    },
+    {
+      "id": "bc5cef41fa4ef777",
+      "job_id": "1b4da67bdd653430",
+      "name": "Mazin H. AlNujaim",
+      "role": "HC Business Partners Senior Manager",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/mazin-h-alnujaim-80a331144",
+      "source_url": "https://linkedin.com/in/mazin-h-alnujaim-80a331144",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Mazin H. AlNujaim serves as an HC Business Partners Senior Manager at Elm Company, overseeing talent acquisition and human capital strategies.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "02f29d32d0b76e5c",
+      "job_id": "ce02fb266f6b28d2",
+      "name": "Ammar Ajmal Siddiqi",
+      "role": "Sr. Engineering Manager",
+      "company": "Noon Academy",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/ammar08429",
+      "source_url": "https://linkedin.com/in/ammar08429",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Ammar Ajmal Siddiqi is a Sr. Engineering Manager at Noon Academy in Riyadh, managing engineering teams and overseeing platforms relevant to the company's growth in Saudi Arabia. His LinkedIn profile confirms his leadership role and active involvement in technical hiring at Noon.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
+    },
+    {
+      "id": "1b9749c6b470b176",
+      "job_id": "ce02fb266f6b28d2",
+      "name": "Isah Audu",
+      "role": "Product Engineering Manager",
+      "company": "noon (noon.com)",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/isah-audu-169492104",
+      "source_url": "https://linkedin.com/in/isah-audu-169492104",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Isah Audu is a Product Engineering Manager at noon, the e-commerce platform associated with the job posting. His LinkedIn profile identifies him as part of the engineering and technical department at the company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
+    },
+    {
+      "id": "2080a291d51b7de8",
+      "job_id": "senior-frontend-engineer-hudhud",
+      "name": "Ahmed Fathi",
+      "role": "Team Member / Advocate",
+      "company": "Hudhud Maps",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/hrahmedfathi",
+      "source_url": "https://www.linkedin.com/posts/hrahmedfathi_senior-frontend-engineer-at-hudhud-maps-activity-7512504271746162688-HgBn",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Ahmed Fathi shared the job posting for 'Senior Frontend Engineer at Hudhud Maps' on his public LinkedIn profile, indicating active involvement in recruitment or team advocacy.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-25T11:45:12.868Z"
     }
   ],
   "outreach": [
@@ -123055,6 +123299,111 @@
       "sent_at": "2026-12-24T19:51:25.884Z",
       "gmail_message_id": "<eeb17a5e-1518-d220-3c08-3a3fc5afb1fb@gmail.com>",
       "gmail_thread_id": null
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "387376b50e867a85",
+      "recipient_name": "Ibrahim AlDakhil",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.elm.sa/jobs/frontend-engineer-riyadh",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:387376b50e867a85",
+      "generated_at": "2026-12-25T11:44:58.230Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "6a12f9d7a84bad8f",
+      "recipient_name": "Nawaf AlSadouni",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.elm.sa/jobs/frontend-engineer-riyadh",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:6a12f9d7a84bad8f",
+      "generated_at": "2026-12-25T11:44:59.083Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "f876c9d43452f32a",
+      "recipient_name": "Nasser Alfawaz",
+      "recipient_email": null,
+      "subject": "Referral request: React Developer at ELM | 5 yrs | Dubai, immediate joiner",
+      "body": "",
+      "job_url": "https://careers.elm.sa/jobs/frontend-engineer-riyadh",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:f876c9d43452f32a",
+      "generated_at": "2026-12-25T11:44:59.917Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "bc5cef41fa4ef777",
+      "recipient_name": "Mazin H. AlNujaim",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.elm.sa/jobs/frontend-engineer-riyadh",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:bc5cef41fa4ef777",
+      "generated_at": "2026-12-25T11:45:00.675Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "ce02fb266f6b28d2",
+      "contact_id": "02f29d32d0b76e5c",
+      "recipient_name": "Ammar Ajmal Siddiqi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.noon.com/careers/jobs/11223344",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "ce02fb266f6b28d2:02f29d32d0b76e5c",
+      "generated_at": "2026-12-25T11:45:01.474Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "ce02fb266f6b28d2",
+      "contact_id": "1b9749c6b470b176",
+      "recipient_name": "Isah Audu",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.noon.com/careers/jobs/11223344",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "ce02fb266f6b28d2:1b9749c6b470b176",
+      "generated_at": "2026-12-25T11:45:02.569Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "senior-frontend-engineer-hudhud",
+      "contact_id": "2080a291d51b7de8",
+      "recipient_name": "Ahmed Fathi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://hudhud.breezy.hr/p/ef68f9a820a5-senior-frontend-engineer",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "senior-frontend-engineer-hudhud:2080a291d51b7de8",
+      "generated_at": "2026-12-25T11:45:03.326Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -127071,6 +127420,30 @@
     {
       "id": "imap:1885486590363537391",
       "processed_at": "2026-12-24T19:41:30.766Z"
+    },
+    {
+      "id": "imap:1885494138097918347",
+      "processed_at": "2026-12-25T11:43:45.270Z"
+    },
+    {
+      "id": "imap:1885524338317188114",
+      "processed_at": "2026-12-25T11:43:45.270Z"
+    },
+    {
+      "id": "imap:1885531886215635952",
+      "processed_at": "2026-12-25T11:43:45.270Z"
+    },
+    {
+      "id": "imap:1885539438857342999",
+      "processed_at": "2026-12-25T11:43:45.270Z"
+    },
+    {
+      "id": "imap:1885545466415525018",
+      "processed_at": "2026-12-25T11:43:45.270Z"
+    },
+    {
+      "id": "imap:1885546987715398829",
+      "processed_at": "2026-12-25T11:43:45.270Z"
     }
   ],
   "bounced_emails": [
@@ -127080,5 +127453,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-24T19:40:22.737Z"
+  "last_scheduled_run_at": "2026-12-25T11:43:21.855Z"
 }
