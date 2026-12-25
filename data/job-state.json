@@ -14547,7 +14547,7 @@
       "contacts_discovered_at": "2026-12-23T19:46:46.233Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-18T14:20:34.735Z",
+      "careers_fallback_checked_at": "2026-12-25T19:27:58.944Z",
       "careers_email": null,
       "digested_at": "2026-12-18T14:23:05.181Z"
     },
@@ -16824,9 +16824,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-23T11:51:32.856Z",
+      "contacts_discovered_at": "2026-12-25T19:27:57.516Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-25T11:44:28.643Z",
       "careers_email": null
     },
@@ -17631,7 +17631,9 @@
       "contacts_discovered_at": "2026-12-25T11:44:14.156Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 1,
-      "digested_at": "2026-12-25T11:45:12.868Z"
+      "digested_at": "2026-12-25T11:45:12.868Z",
+      "careers_fallback_checked_at": "2026-12-25T19:27:59.044Z",
+      "careers_email": null
     },
     {
       "id": "e4bdd8a61deeea6a",
@@ -17778,6 +17780,69 @@
       "discovered_at": "2026-12-25T11:43:41.940Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
       "validated_at": "2026-12-25T11:43:45.370Z"
+    },
+    {
+      "id": "f6496ab748c33c1c",
+      "title": "Senior Full Stack Engineer",
+      "company": "Unison Group",
+      "location": "Abu Dhabi",
+      "work_mode": "",
+      "employment_type": "Contract",
+      "experience_required": "8+ years",
+      "description": "Unison Group is looking for a Senior Full Stack Engineer in Abu Dhabi for a contract role. The position requires 8+ years of software development experience building scalable enterprise applications. The role involves designing and developing backend services using Node.js and Golang, building responsive frontend interfaces with React and TypeScript, and managing CI/CD pipelines (Azure DevOps/GitHub Actions) and cloud deployments (Azure, Docker, Kubernetes/AKS). Responsibilities include designing REST APIs, architectural contributions, code reviews, and technical mentorship. Candidates should have a strong understanding of SQL/NoSQL databases, microservices, and security principles.",
+      "skills": [
+        "Node.js",
+        "JavaScript",
+        "TypeScript",
+        "Golang",
+        "React",
+        "SQL",
+        "NoSQL",
+        "Docker",
+        "Kubernetes",
+        "Azure",
+        "CI/CD",
+        "Azure DevOps",
+        "GitHub Actions",
+        "REST APIs",
+        "Microservices"
+      ],
+      "posted_date": "2026-12-25",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-25T13:54:01.000Z (listed as \"Just posted\")",
+      "job_url": "https://ae.indeed.com/viewjob?jk=071e8dd44ee2df10",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:071e8dd44ee2df10",
+      "status": "not_relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=071e8dd44ee2df10",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-25T19:26:37.965Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-25T19:26:38.215Z",
+      "relevance": "not_relevant",
+      "relevance_confidence": 0.88,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Docker",
+        "Azure",
+        "CI/CD",
+        "REST APIs"
+      ],
+      "missing_requirements": [
+        "8+ years of software development experience",
+        "Golang",
+        "Kubernetes / AKS",
+        "SQL / NoSQL database architecture",
+        "Enterprise microservices design"
+      ],
+      "relevance_reason": "The position is a backend-heavy senior full-stack engineering role requiring 8+ years of experience, Golang, and Kubernetes orchestration. It does not align with the candidate's frontend-oriented profile and experience level.",
+      "relevance_analysed_at": "2026-12-25T19:27:40.162Z"
     }
   ],
   "contacts": [
@@ -127444,6 +127509,38 @@
     {
       "id": "imap:1885546987715398829",
       "processed_at": "2026-12-25T11:43:45.270Z"
+    },
+    {
+      "id": "imap:1885554536866599221",
+      "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885556536716529224",
+      "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885556622975879223",
+      "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885562087864992323",
+      "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885563514238033833",
+      "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885564351172457856",
+      "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885569636117715026",
+      "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885577184671918460",
+      "processed_at": "2026-12-25T19:26:38.093Z"
     }
   ],
   "bounced_emails": [
@@ -127453,5 +127550,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-25T11:43:21.855Z"
+  "last_scheduled_run_at": "2026-12-25T19:25:55.440Z"
 }
