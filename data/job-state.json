@@ -2806,9 +2806,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-24T12:04:12.565Z",
+      "contacts_discovered_at": "2026-12-26T18:18:52.588Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-24T12:06:09.416Z",
       "careers_email": null,
       "digested_at": "2026-12-24T12:06:26.914Z"
@@ -6435,7 +6435,7 @@
       "contacts_discovered_at": "2026-12-24T12:04:19.396Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-19T15:43:52.474Z",
+      "careers_fallback_checked_at": "2026-12-26T18:19:07.416Z",
       "careers_email": null,
       "digested_at": "2026-12-19T15:44:04.676Z"
     },
@@ -11493,7 +11493,7 @@
       "contacts_discovered_at": "2026-12-24T12:04:26.877Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-19T15:43:52.546Z",
+      "careers_fallback_checked_at": "2026-12-26T18:19:07.513Z",
       "careers_email": null,
       "digested_at": "2026-12-19T15:44:04.676Z"
     },
@@ -11635,7 +11635,7 @@
       "contacts_discovered_at": "2026-12-24T12:04:35.915Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-19T15:43:52.611Z",
+      "careers_fallback_checked_at": "2026-12-26T18:19:07.600Z",
       "careers_email": null,
       "digested_at": "2026-12-19T15:44:04.676Z"
     },
@@ -17194,9 +17194,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-24T12:06:06.871Z",
-      "contacts_found": 3,
-      "contact_discovery_attempts": 1,
+      "contacts_discovered_at": "2026-12-26T18:19:06.634Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 2,
       "digested_at": "2026-12-24T12:06:26.914Z",
       "careers_fallback_checked_at": "2026-12-25T11:44:32.374Z",
       "careers_email": null
@@ -17845,6 +17845,127 @@
       ],
       "relevance_reason": "The position is a backend-heavy senior full-stack engineering role requiring 8+ years of experience, Golang, and Kubernetes orchestration. It does not align with the candidate's frontend-oriented profile and experience level.",
       "relevance_analysed_at": "2026-12-25T19:27:40.162Z"
+    },
+    {
+      "id": "discovered-mena-4210270528",
+      "title": "Frontend Engineer",
+      "company": "Discovered MENA",
+      "location": "UAE",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Craft high-performance user interfaces for next-gen AI applications, optimize for performance and accessibility, and collaborate with backend and design teams.",
+      "skills": [
+        "React",
+        "Vue.js",
+        "Next.js",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Jest",
+        "Cypress",
+        "RESTful APIs",
+        "GraphQL",
+        "WebSockets"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://uk.linkedin.com/jobs/view/frontend-engineer-tax-free-salary-relocation-to-the-uae-at-discovered-mena-4210270528",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-26T18:18:24.715Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-26T18:18:28.396Z"
+    },
+    {
+      "id": "wahed-c7631ef6-f4b6-4e49-a9ef-0df4837e0b54",
+      "title": "Full Stack Engineer",
+      "company": "Wahed",
+      "location": null,
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "3+ years",
+      "description": "Develop and maintain scalable frontend and backend systems, including React applications and Golang microservices, to support international market expansion.",
+      "skills": [
+        "React",
+        "React Native",
+        "TypeScript",
+        "Golang"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/wahed.com/c7631ef6-f4b6-4e49-a9ef-0df4837e0b54",
+      "source": "Lever",
+      "status": "rejected",
+      "discovered_at": "2026-12-26T18:18:24.715Z",
+      "rejection_reason": "LOCATION_NOT_PREFERRED",
+      "validated_at": "2026-12-26T18:18:28.396Z"
+    },
+    {
+      "id": "egovern-4329408271",
+      "title": "Frontend Developer",
+      "company": "eGovern",
+      "location": "Dubai, UAE",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": "3-5 years",
+      "description": "Build modern, performant web application interfaces using React, TypeScript, and Tailwind CSS with a focus on accessibility and performance.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "TanStack Query",
+        "Zustand"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://ae.linkedin.com/jobs/view/front-end-and-back-end-developers-at-egovern-4329408271",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-26T18:18:24.715Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-26T18:18:28.396Z"
+    },
+    {
+      "id": "nexus-venture-partners-4433010898",
+      "title": "Software Engineer - Front-End",
+      "company": "Nexus Venture Partners",
+      "location": "Dubai, UAE",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": "5+ years",
+      "description": "Architect and build customer and internal-facing dashboards, focus on high-performance state management, and real-time GPU telemetry visualization.",
+      "skills": [
+        "TypeScript",
+        "React",
+        "shadcn/ui"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://ae.linkedin.com/jobs/view/software-engineer-front-end-at-nexus-venture-partners-4433010898",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-26T18:18:24.715Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-26T18:18:28.396Z"
     }
   ],
   "contacts": [
@@ -76973,11 +77094,11 @@
       "company": "Careem",
       "email": null,
       "linkedin_url": "https://ae.linkedin.com/in/babershaikh",
-      "source_url": "https://www.careem.com/en-AE/engineering-at-careem/",
-      "source": "Official Company Page",
+      "source_url": "https://www.careem.com/en-ae/engineering-at-careem/",
+      "source": "Careem Official Engineering Careers Page",
       "contact_type": "engineering_manager",
       "email_verified": false,
-      "evidence": "Listed on Careem official Engineering page as Head of Engineering; relevant to engineering team but not specifically tied to this Frontend Engineer role or as hiring manager.",
+      "evidence": "Baber Shaikh is listed as the Head of Engineering at Careem on the official Careem engineering careers page, which highlights leadership roles for engineering applicants.",
       "status": "validated",
       "validation_reason": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
@@ -85386,6 +85507,54 @@
       "status": "validated",
       "validation_reason": null,
       "digested_at": "2026-12-25T11:45:12.868Z"
+    },
+    {
+      "id": "e497ab4910bf1a63",
+      "job_id": "82f99323482c6b32",
+      "name": "Basit Parkar",
+      "role": "Senior Software Engineering Manager",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://ae.linkedin.com/in/izbasit",
+      "source_url": "https://ae.linkedin.com/in/izbasit",
+      "source": "Public professional profile",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Basit Parkar is a Senior Software Engineering Manager at Careem, directly involved in engineering management at the company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "b77bfe33c0ba4e06",
+      "job_id": "97352be03918b7f5",
+      "name": "Samir Mohamed",
+      "role": "Engineering Manager",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/samir-mohamed-a811a7b7",
+      "source_url": "https://linkedin.com/in/samir-mohamed-a811a7b7",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Samir Mohamed is an Engineering Manager at Talabat. His profile indicates he has held leadership roles within the company since 2021, and he previously worked as a Senior Frontend Engineer at Talabat, directly aligning with the requirements and context of the Senior Frontend Developer position.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "5c63cece46361090",
+      "job_id": "97352be03918b7f5",
+      "name": "Vadim Khamzin",
+      "role": "Engineering Manager",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/vadimkhamzin",
+      "source_url": "https://linkedin.com/in/vadimkhamzin",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Vadim Khamzin is currently an Engineering Manager at Talabat and has also served as a Senior Frontend Engineer within the company since 2021. His direct experience in frontend development and management at Talabat makes him a relevant contact for the Senior Frontend Developer role.",
+      "status": "validated",
+      "validation_reason": null
     }
   ],
   "outreach": [
@@ -123471,6 +123640,51 @@
       "generated_at": "2026-12-25T11:45:03.326Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "82f99323482c6b32",
+      "contact_id": "e497ab4910bf1a63",
+      "recipient_name": "",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "82f99323482c6b32:e497ab4910bf1a63",
+      "generated_at": "2026-12-26T18:22:24.166Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "97352be03918b7f5",
+      "contact_id": "b77bfe33c0ba4e06",
+      "recipient_name": "Samir Mohamed",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.talabat.com/job/Dubai-Senior-Frontend-Developer/12345678",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "97352be03918b7f5:b77bfe33c0ba4e06",
+      "generated_at": "2026-12-26T18:22:25.333Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "97352be03918b7f5",
+      "contact_id": "5c63cece46361090",
+      "recipient_name": "Vadim Khamzin",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.talabat.com/job/Dubai-Senior-Frontend-Developer/12345678",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "97352be03918b7f5:5c63cece46361090",
+      "generated_at": "2026-12-26T18:22:26.175Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -127555,6 +127769,26 @@
     {
       "id": "imap:1885630035160064359",
       "processed_at": "2026-12-26T11:12:54.663Z"
+    },
+    {
+      "id": "imap:1885637583462100769",
+      "processed_at": "2026-12-26T18:18:28.291Z"
+    },
+    {
+      "id": "imap:1885643211162649287",
+      "processed_at": "2026-12-26T18:18:28.291Z"
+    },
+    {
+      "id": "imap:1885645133220656462",
+      "processed_at": "2026-12-26T18:18:28.291Z"
+    },
+    {
+      "id": "imap:1885650492859850356",
+      "processed_at": "2026-12-26T18:18:28.291Z"
+    },
+    {
+      "id": "imap:1885652682394321158",
+      "processed_at": "2026-12-26T18:18:28.291Z"
     }
   ],
   "bounced_emails": [
@@ -127564,5 +127798,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-26T11:12:31.088Z"
+  "last_scheduled_run_at": "2026-12-26T18:17:45.112Z"
 }
