@@ -14377,11 +14377,11 @@
       "id": "4210270528",
       "title": "Frontend Engineer (TAX free salary, relocation to the UAE)",
       "company": "Discovered MENA",
-      "location": "Singapore (Relocation to UAE)",
-      "work_mode": "Relocation to UAE",
+      "location": "UAE",
+      "work_mode": "Relocation",
       "employment_type": "Full-time",
       "experience_required": "5+ years",
-      "description": "Frontend Engineer role for AI-powered applications, focusing on high-performance UIs, React, Next.js, and API integration. Collaboration with backend/data teams required.",
+      "description": "Frontend Engineer role focused on crafting high-performance user interfaces for next-generation AI applications, collaborating with backend and design teams.",
       "skills": [
         "React",
         "Vue.js",
@@ -14391,24 +14391,26 @@
         "TypeScript",
         "HTML",
         "CSS",
+        "Jest",
+        "Cypress",
         "RESTful APIs",
         "GraphQL",
         "WebSockets",
-        "Jest",
-        "Cypress"
+        "Git"
       ],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": false,
       "posting_time_verified": false,
-      "posting_source_evidence": null,
+      "posting_source_evidence": "3 weeks ago",
       "job_url": "https://uk.linkedin.com/jobs/view/frontend-engineer-tax-free-salary-relocation-to-the-uae-at-discovered-mena-4210270528",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-18T06:54:03.974Z",
+      "discovered_at": "2026-12-26T11:12:51.200Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-18T06:54:07.817Z"
+      "validated_at": "2026-12-26T11:12:54.756Z",
+      "rechecked": true
     },
     {
       "id": "acf2f9b01ea5f0f6",
@@ -14871,7 +14873,7 @@
       "contacts_discovered_at": "2026-12-24T12:04:41.622Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-19T10:28:05.374Z",
+      "careers_fallback_checked_at": "2026-12-26T11:12:55.182Z",
       "careers_email": null,
       "digested_at": "2026-12-19T10:28:27.668Z"
     },
@@ -127541,6 +127543,18 @@
     {
       "id": "imap:1885577184671918460",
       "processed_at": "2026-12-25T19:26:38.093Z"
+    },
+    {
+      "id": "imap:1885614936107472283",
+      "processed_at": "2026-12-26T11:12:54.663Z"
+    },
+    {
+      "id": "imap:1885622484754450747",
+      "processed_at": "2026-12-26T11:12:54.663Z"
+    },
+    {
+      "id": "imap:1885630035160064359",
+      "processed_at": "2026-12-26T11:12:54.663Z"
     }
   ],
   "bounced_emails": [
@@ -127550,5 +127564,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-25T19:25:55.440Z"
+  "last_scheduled_run_at": "2026-12-26T11:12:31.088Z"
 }
