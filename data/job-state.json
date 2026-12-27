@@ -4234,19 +4234,16 @@
       "id": "a5a5ff23fa5766e4",
       "title": "Senior Frontend Engineer - Compliance Tech",
       "company": "Binance",
-      "location": "Remote (GCC eligible: UAE, Dubai, Bahrain, Manama, Abu Dhabi)",
+      "location": "Manama, Bahrain / Dubai, UAE / Abu Dhabi, UAE",
       "work_mode": "Remote",
       "employment_type": "Full-time",
       "experience_required": "4+ years",
-      "description": "Frontend engineering role at Binance focused on building user-centric, responsive web applications, optimizing performance for millions of users, and using React with state-management patterns. Remote-eligible across GCC regions.",
+      "description": "Senior Frontend Engineer role in Compliance Tech, developing user-centric features and optimizing high-performance applications.",
       "skills": [
-        "React",
         "JavaScript",
+        "React",
         "Redux",
-        "Flux",
-        "Responsive Design",
-        "Performance Optimization",
-        "UI Development"
+        "Flux"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -4255,8 +4252,118 @@
       "posting_time_verified": false,
       "posting_source_evidence": null,
       "job_url": "https://jobs.lever.co/binance/5feb96e7-feda-4a53-8abc-fa02c0a61c07",
-      "source": "Lever ATS (Binance)",
-      "status": "discovered"
+      "source": "Lever",
+      "status": "relevant",
+      "rechecked": true,
+      "discovered_at": "2026-12-27T17:06:53.312Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-27T17:07:11.591Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "JavaScript",
+        "Redux",
+        "4+ years experience"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The candidate is a perfect match for this role. They exceed the experience requirements, possess all the core technical skills requested (React, JavaScript, Redux), and have a proven track record of building the exact type of high-performance, data-heavy UI applications required for a Compliance Tech team.",
+      "relevance_analysed_at": "2026-12-27T17:10:48.768Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience in React, Redux, and JavaScript for high-performance applications. Built AI-powered CX analytics dashboards using React and Redux Toolkit, managing complex state for sentiment and performance metrics. Delivered scalable frontend features for 11 client environments, ensuring robust performance and security. Optimized API response times and implemented responsive, accessible interfaces for global users. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "JavaScript (ES6+)",
+              "TypeScript",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Storybook"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux",
+              "Redux Toolkit",
+              "React Hooks",
+              "Context API",
+              "TanStack Query"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "Axios",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "Vite",
+              "Webpack"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-27T17:12:53.472Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-27T17:14:39.678Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-27T17:15:25.425Z",
+      "careers_email": null,
+      "digested_at": "2026-12-27T17:20:55.247Z"
     },
     {
       "id": "4506eafda926b559",
@@ -6107,17 +6214,15 @@
       "id": "da70fb095346fb1e",
       "title": "Senior Frontend Engineer - Cloud (Web3)",
       "company": "Binance",
-      "location": "UAE, Dubai",
+      "location": "Dubai, UAE",
       "work_mode": "Remote",
       "employment_type": "Full-time",
       "experience_required": null,
-      "description": "Design, develop, and maintain frontend applications for exchange platforms; work with design, backend, and product teams. Remote option with UAE eligibility.",
+      "description": "Senior Frontend Engineer role within the Web3 Wallet team designing and maintaining dashboards and exchange platform interfaces, with a focus on DEX development and Web3 frameworks.",
       "skills": [
-        "TypeScript",
-        "React",
-        "JavaScript",
-        "Web3",
-        "DEX"
+        "Ethers.js",
+        "Web3.js",
+        "Wagmi"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -6127,7 +6232,128 @@
       "posting_source_evidence": null,
       "job_url": "https://jobs.lever.co/binance/df5c52ee-4900-44e4-9e08-c96d671aae4b",
       "source": "Lever",
-      "status": "discovered"
+      "status": "relevant",
+      "rechecked": true,
+      "discovered_at": "2026-12-27T17:06:53.312Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-27T17:07:11.591Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.9,
+      "matched_requirements": [
+        "Web3.js",
+        "Dashboard development",
+        "Frontend engineering focus",
+        "Dubai location"
+      ],
+      "missing_requirements": [
+        "Ethers.js",
+        "Wagmi"
+      ],
+      "relevance_reason": "The candidate is a highly relevant match for this role. They possess the specific domain experience (Web3/NFT marketplace development), the required frontend engineering expertise, and the specific dashboard-building experience requested by the job description. The location and seniority level are also a strong match.",
+      "relevance_analysed_at": "2026-12-27T17:10:48.768Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience in React.js, TypeScript, Web3.js, and responsive web development. Built complex NFT marketplace modules including token locking, voting, and reward claiming using Web3.js and web3-react. Delivered high-performance dashboards and exchange-style interfaces with real-time data visualization and secure API integrations. Optimized frontend performance through code splitting and efficient state management across multiple production environments. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "Web3.js",
+              "React.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Storybook"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-27T17:14:34.023Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-27T17:14:50.802Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-27T17:15:25.505Z",
+      "careers_email": null,
+      "digested_at": "2026-12-27T17:20:55.247Z"
     },
     {
       "id": "d1c5dfff4b92750b",
@@ -17340,9 +17566,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-25T11:44:02.251Z",
+      "contacts_discovered_at": "2026-12-27T17:15:00.852Z",
       "contacts_found": 4,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-25T11:44:50.343Z",
       "careers_email": null,
       "digested_at": "2026-12-25T11:45:12.868Z"
@@ -17489,9 +17715,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-25T11:44:07.928Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contacts_discovered_at": "2026-12-27T17:15:10.699Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-25T11:44:56.940Z",
       "careers_email": null,
       "digested_at": "2026-12-25T11:45:12.868Z"
@@ -17635,9 +17861,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-25T11:44:14.156Z",
+      "contacts_discovered_at": "2026-12-27T17:15:23.939Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "digested_at": "2026-12-25T11:45:12.868Z",
       "careers_fallback_checked_at": "2026-12-25T19:27:59.044Z",
       "careers_email": null
@@ -18036,6 +18262,61 @@
       "discovered_at": "2026-12-27T07:29:42.908Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
       "validated_at": "2026-12-27T07:29:46.769Z"
+    },
+    {
+      "id": "e37b3024a9b91eed",
+      "title": "Senior Software Full Stack Developer",
+      "company": "Digital Workspaces Computer Trading LLC",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "6-8 years",
+      "description": "The Senior Software Full Stack Developer will join the IT team at Digital Workspaces Computer Trading LLC to develop, enhance, integrate, and maintain internal enterprise applications. Responsibilities include designing and developing scalable web applications using C#, ASP.NET Core, and Angular; integrating RESTful APIs with internal and external enterprise systems (such as SAP); improving application performance; developing workflow automation; and ensuring secure, user-friendly solutions. The developer will work closely with system architects and stakeholders while adhering to IT governance and security standards.",
+      "skills": [
+        "C#",
+        "ASP.NET Core",
+        ".NET Framework",
+        "Angular",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "RESTful API",
+        "SQL Server",
+        "Azure",
+        "SAP"
+      ],
+      "posted_date": "2026-12-27",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Indeed Job Alert email received 2026-12-27T13:44:08.000Z (listed as \"Just posted\")",
+      "job_url": "https://basecareer.co/jobs/senior-software-full-stack-developer-dubai-5cbea61f403f47868a468a624c0e7e3f",
+      "source": "Indeed Job Alert",
+      "alert_key": "indeed:d26f39b86090ec3b",
+      "status": "not_relevant",
+      "alert_url": "https://ae.indeed.com/viewjob?jk=d26f39b86090ec3b",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-27T17:07:11.396Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-27T17:07:11.591Z",
+      "relevance": "not_relevant",
+      "relevance_confidence": 0.9,
+      "matched_requirements": [
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "RESTful API",
+        "Azure"
+      ],
+      "missing_requirements": [
+        "Angular (Candidate is React-focused)",
+        "C# / ASP.NET Core (Candidate has limited experience, but role is backend-heavy)",
+        "SAP"
+      ],
+      "relevance_reason": "The job is not relevant because it is an Angular and C#/.NET-heavy role. The candidate is a React-specialized Frontend Engineer. There is a fundamental mismatch in the primary technology stack and the nature of the development work required.",
+      "relevance_analysed_at": "2026-12-27T17:10:48.768Z"
     }
   ],
   "contacts": [
@@ -41893,7 +42174,8 @@
       "email_verified": false,
       "evidence": "Atul S. is an Engineering Lead at Binance Dubai with 4+ years of experience (July 2022 - Present). His LinkedIn profile shows 'Head' level seniority in the Engineering and Technical department, indicating he would be responsible for engineering team hiring including frontend positions for the Stablecoin team.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-27T17:20:55.247Z"
     },
     {
       "id": "69bdbd7b6c0ee4b3",
@@ -41925,7 +42207,8 @@
       "email_verified": false,
       "evidence": "Profile lists Lead Engineer at Binance, Dubai (Sep 2022 - Present). Engineering leadership in Dubai aligns with the stablecoin frontend team's technical design and performance work.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-27T17:20:55.247Z"
     },
     {
       "id": "ab142d8299c0297e",
@@ -48506,7 +48789,8 @@
       "email_verified": false,
       "evidence": "LinkedIn lists Senior/Lead Front End Developer at Binance Dubai (Nov 2022 - May 2024); leads frontend engineering work using React/Node, relevant to job.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-27T17:20:55.247Z"
     },
     {
       "id": "47bdd0c6963516c6",
@@ -85623,6 +85907,118 @@
       "contact_type": "engineering_manager",
       "email_verified": false,
       "evidence": "Vadim Khamzin is currently an Engineering Manager at Talabat and has also served as a Senior Frontend Engineer within the company since 2021. His direct experience in frontend development and management at Talabat makes him a relevant contact for the Senior Frontend Developer role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "99b21066c6cde1f7",
+      "job_id": "da70fb095346fb1e",
+      "name": "Dominic Price-Lyall",
+      "role": "Talent Acquisition (Acceleration Program)",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/dominic-pl",
+      "source_url": "https://linkedin.com/in/dominic-pl",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Dominic Price-Lyall is listed as working in Talent Acquisition (Acceleration Program) at Binance in Dubai, as of October 2026, according to his official LinkedIn profile.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "c42060cb23278daa",
+      "job_id": "1b4da67bdd653430",
+      "name": "Rema A. Alkhoneen",
+      "role": "Talent Acquisition & HC Business Partner Senior Specialist",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/rema-alkhoneen",
+      "source_url": "https://linkedin.com/in/rema-alkhoneen",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Profile explicitly states current role as Talent Acquisition & HC Business Partner Senior Specialist at Elm Company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "56f4e7c5c08a4b62",
+      "job_id": "1b4da67bdd653430",
+      "name": "Arwa Aldohaim",
+      "role": "Talent Acquisition & Business Partner Senior Specialist",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/arwa-aldohaim-86012b1a5",
+      "source_url": "https://linkedin.com/in/arwa-aldohaim-86012b1a5",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Profile explicitly states current role as Talent Acquisition & Business Partner Senior Specialist at Elm Company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "490082b464e006f4",
+      "job_id": "1b4da67bdd653430",
+      "name": "Sara Alibraheem",
+      "role": "Professional Recruiter",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/sara-alibraheem-445a56251",
+      "source_url": "https://linkedin.com/in/sara-alibraheem-445a56251",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Profile explicitly states current role as Professional Recruiter at Elm Company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "8de77e637d289ea6",
+      "job_id": "1b4da67bdd653430",
+      "name": "Maha Albadrany",
+      "role": "HC Business Partner Assistant Manager",
+      "company": "Elm Company",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/maha-albadrany-a39262161",
+      "source_url": "https://linkedin.com/in/maha-albadrany-a39262161",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Profile states role as HC Business Partner Assistant Manager and Talent Acquisition Senior Officer at Elm Company.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "43ffdad76508b6d0",
+      "job_id": "ce02fb266f6b28d2",
+      "name": "Burhanuddin Udaipurwala",
+      "role": "SDE 3 (Senior Frontend Engineer)",
+      "company": "Noon",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/burhanuddin-udaipurwala",
+      "source_url": "https://linkedin.com/in/burhanuddin-udaipurwala",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Burhanuddin Udaipurwala is currently working as an SDE 3 (Senior Frontend Engineer) at Noon in the United Arab Emirates, with previous experience as a Senior Frontend Engineer at Noon. He is a relevant peer who can provide insights into the engineering culture and expectations for the Senior Frontend Engineer role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "contact_ahmed_fathi_hudhud",
+      "job_id": "senior-frontend-engineer-hudhud",
+      "name": "Ahmed Fathi",
+      "role": "Head of Talent Acquisition",
+      "company": "HudHud Maps",
+      "email": null,
+      "linkedin_url": "https://eg.linkedin.com/in/hrahmedfathi",
+      "source_url": "https://www.linkedin.com/posts/hrahmedfathi_senior-frontend-engineer-at-hudhud-maps-activity-7512504271746162688-HgBn",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Ahmed Fathi is listed as the Head of Talent Acquisition at HudHud Maps and has actively posted about the 'Senior Frontend Engineer' role at the company, demonstrating his direct involvement in the recruitment process for this specific vacancy.",
       "status": "validated",
       "validation_reason": null
     }
@@ -123755,6 +124151,111 @@
       "generated_at": "2026-12-26T18:22:26.175Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "da70fb095346fb1e",
+      "contact_id": "99b21066c6cde1f7",
+      "recipient_name": "Dominic Price-Lyall",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/binance/df5c52ee-4900-44e4-9e08-c96d671aae4b",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "da70fb095346fb1e:99b21066c6cde1f7",
+      "generated_at": "2026-12-27T17:15:26.833Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "c42060cb23278daa",
+      "recipient_name": "Rema A. Alkhoneen",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.elm.sa/jobs/frontend-engineer-riyadh",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:c42060cb23278daa",
+      "generated_at": "2026-12-27T17:15:28.155Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "56f4e7c5c08a4b62",
+      "recipient_name": "Arwa Aldohaim",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.elm.sa/jobs/frontend-engineer-riyadh",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:56f4e7c5c08a4b62",
+      "generated_at": "2026-12-27T17:15:29.089Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "490082b464e006f4",
+      "recipient_name": "Sara Alibraheem",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:490082b464e006f4",
+      "generated_at": "2026-12-27T17:16:45.133Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "1b4da67bdd653430",
+      "contact_id": "8de77e637d289ea6",
+      "recipient_name": "Maha Albadrany",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "1b4da67bdd653430:8de77e637d289ea6",
+      "generated_at": "2026-12-27T17:17:34.758Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "ce02fb266f6b28d2",
+      "contact_id": "43ffdad76508b6d0",
+      "recipient_name": "Burhanuddin Udaipurwala",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "ce02fb266f6b28d2:43ffdad76508b6d0",
+      "generated_at": "2026-12-27T17:18:50.788Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "senior-frontend-engineer-hudhud",
+      "contact_id": "contact_ahmed_fathi_hudhud",
+      "recipient_name": "Ahmed Fathi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://hudhud.breezy.hr/p/ef68f9a820a5-senior-frontend-engineer",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "senior-frontend-engineer-hudhud:contact_ahmed_fathi_hudhud",
+      "generated_at": "2026-12-27T17:20:50.071Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -127867,6 +128368,30 @@
     {
       "id": "imap:1885713082371635220",
       "processed_at": "2026-12-27T07:29:46.673Z"
+    },
+    {
+      "id": "imap:1885720632956987980",
+      "processed_at": "2026-12-27T17:07:11.492Z"
+    },
+    {
+      "id": "imap:1885723907579661397",
+      "processed_at": "2026-12-27T17:07:11.492Z"
+    },
+    {
+      "id": "imap:1885726998488566216",
+      "processed_at": "2026-12-27T17:07:11.492Z"
+    },
+    {
+      "id": "imap:1885728181128611040",
+      "processed_at": "2026-12-27T17:07:11.492Z"
+    },
+    {
+      "id": "imap:1885733947202167546",
+      "processed_at": "2026-12-27T17:07:11.492Z"
+    },
+    {
+      "id": "imap:1885737109516640496",
+      "processed_at": "2026-12-27T17:07:11.492Z"
     }
   ],
   "bounced_emails": [
@@ -127876,5 +128401,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-27T07:29:28.410Z"
+  "last_scheduled_run_at": "2026-12-27T17:06:32.148Z"
 }
