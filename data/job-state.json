@@ -4799,9 +4799,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-24T19:47:42.111Z",
+      "contacts_discovered_at": "2026-12-27T07:29:54.992Z",
       "contacts_found": 1,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-22T12:07:27.147Z",
       "careers_email": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
@@ -15110,7 +15110,7 @@
       "contacts_discovered_at": "2026-12-24T19:47:49.275Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-20T06:50:20.241Z",
+      "careers_fallback_checked_at": "2026-12-27T07:30:04.617Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
     },
@@ -15253,7 +15253,7 @@
       "contacts_discovered_at": "2026-12-24T19:48:06.397Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-20T06:50:20.302Z",
+      "careers_fallback_checked_at": "2026-12-27T07:30:04.672Z",
       "careers_email": null,
       "digested_at": "2026-12-20T06:50:33.265Z"
     },
@@ -15261,17 +15261,21 @@
       "id": "4502286393",
       "title": "Front End Engineer – React Native & React.js",
       "company": "Dicetek LLC",
-      "location": "Dubai, United Arab Emirates",
-      "work_mode": null,
-      "employment_type": null,
-      "experience_required": "7+ years",
-      "description": "Front-end engineering role specializing in React Native and React.js for banking and fintech applications, requiring strong experience in API-driven architecture and mobile security.",
+      "location": "Dubai, United Arab Emirates (UAE)",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "7 - 10 Years",
+      "description": "Lead design, development, and maintenance of mobile and web banking applications. Responsibilities include frontend architecture, component development, and performance optimization.",
       "skills": [
         "React Native",
         "React.js",
         "JavaScript",
         "TypeScript",
+        "HTML5",
+        "CSS3",
         "Redux",
+        "Context API",
+        "React Hooks",
         "REST APIs",
         "GraphQL"
       ],
@@ -15281,12 +15285,13 @@
       "posting_date_verified": false,
       "posting_time_verified": false,
       "posting_source_evidence": null,
-      "job_url": "https://www.linkedin.com/jobs/view/4502286393",
-      "source": "LinkedIn",
+      "job_url": "https://www.naukrigulf.com/front-end-engineer-react-native-reac-js-jobs-in-dubai-uae-in-dicetek-llc-7-to-10-years-m-cd-41691-jid-141226000176",
+      "source": "Naukrigulf",
       "status": "rejected",
-      "discovered_at": "2026-12-20T13:39:01.074Z",
+      "discovered_at": "2026-12-27T07:29:42.908Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-20T13:39:04.892Z"
+      "validated_at": "2026-12-27T07:29:46.769Z",
+      "rechecked": true
     },
     {
       "id": "4490467375",
@@ -15513,9 +15518,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-24T19:48:27.183Z",
+      "contacts_discovered_at": "2026-12-27T07:30:03.051Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-24T19:51:01.743Z",
       "careers_email": null
     },
@@ -17966,6 +17971,71 @@
       "discovered_at": "2026-12-26T18:18:24.715Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
       "validated_at": "2026-12-26T18:18:28.396Z"
+    },
+    {
+      "id": "cd-40005261-jid-190526500453",
+      "title": "Senior Frontend Engineer",
+      "company": "Digital.enterprises",
+      "location": "Doha, Qatar",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "5 - 7 Years",
+      "description": "Design and build user-facing experience for ADAPT platform. Responsibilities include building responsive UI with React, collaborating with UX/UI designers, and performance optimization.",
+      "skills": [
+        "React.js",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Redux",
+        "Redux Toolkit",
+        "React Router",
+        "Jest",
+        "React Testing Library"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.naukrigulf.com/senior-frontend-engineer-jobs-in-doha-qatar-in-digital-enterprises-5-to-7-years-n-cd-40005261-jid-190526500453",
+      "source": "Naukrigulf",
+      "status": "rejected",
+      "discovered_at": "2026-12-27T07:29:42.908Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-27T07:29:46.769Z"
+    },
+    {
+      "id": "7540112353611247616",
+      "title": "Frontend Developer (React.js & TypeScript)",
+      "company": "Undisclosed Tech Company",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "Remote / Hybrid",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Develop and maintain responsive single-page applications for SaaS, HRTech, and FinTech sectors. Collaboration with engineering, product, and design teams.",
+      "skills": [
+        "React.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "REST APIs",
+        "Node.js",
+        "Cypress"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/posts/emad-mohamed-081a73373_hiring-frontenddeveloper-reactjs-activity-7540112353611247616-q-ZM",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-27T07:29:42.908Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-27T07:29:46.769Z"
     }
   ],
   "contacts": [
@@ -84755,7 +84825,7 @@
       "source": "LinkedIn",
       "contact_type": "talent_acquisition",
       "email_verified": false,
-      "evidence": "Dominic Price-Lyall is publicly listed as a Talent Acquisition professional at Binance based in Dubai, as found on his public professional LinkedIn profile. This is relevant as the job is based in Dubai and he is part of the local talent acquisition team.",
+      "evidence": "Dominic Price-Lyall is listed on LinkedIn as working in Talent Acquisition for Binance in Dubai. He is a relevant professional contact for job applications at the company's Dubai office.",
       "status": "validated",
       "validation_reason": null
     },
@@ -127789,6 +127859,14 @@
     {
       "id": "imap:1885652682394321158",
       "processed_at": "2026-12-26T18:18:28.291Z"
+    },
+    {
+      "id": "imap:1885705531126236227",
+      "processed_at": "2026-12-27T07:29:46.673Z"
+    },
+    {
+      "id": "imap:1885713082371635220",
+      "processed_at": "2026-12-27T07:29:46.673Z"
     }
   ],
   "bounced_emails": [
@@ -127798,5 +127876,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-26T18:17:45.112Z"
+  "last_scheduled_run_at": "2026-12-27T07:29:28.410Z"
 }
