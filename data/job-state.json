@@ -17057,9 +17057,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-25T19:27:57.516Z",
+      "contacts_discovered_at": "2026-12-28T08:26:58.910Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-25T11:44:28.643Z",
       "careers_email": null
     },
@@ -128392,6 +128392,14 @@
     {
       "id": "imap:1885737109516640496",
       "processed_at": "2026-12-27T17:07:11.492Z"
+    },
+    {
+      "id": "imap:1885796128977762782",
+      "processed_at": "2026-12-28T08:26:53.371Z"
+    },
+    {
+      "id": "imap:1885803678446894067",
+      "processed_at": "2026-12-28T08:26:53.371Z"
     }
   ],
   "bounced_emails": [
@@ -128401,5 +128409,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-27T17:06:32.148Z"
+  "last_scheduled_run_at": "2026-12-28T08:26:29.318Z"
 }
