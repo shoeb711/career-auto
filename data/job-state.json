@@ -2806,9 +2806,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-26T18:18:52.588Z",
-      "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2026-12-28T21:06:12.829Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-24T12:06:09.416Z",
       "careers_email": null,
       "digested_at": "2026-12-24T12:06:26.914Z"
@@ -5259,31 +5259,32 @@
       "id": "73a7ded77f62cc9b",
       "title": "Senior Frontend Engineer",
       "company": "BBGC",
-      "location": "Dubai, UAE",
-      "work_mode": "On-site",
-      "employment_type": null,
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "on_site",
+      "employment_type": "Full-time",
       "experience_required": null,
-      "description": "Lead design/delivery of React and React Native applications, frontend architecture, enterprise dashboards; Dubai office.",
+      "description": "Leading the design and delivery of scalable user interfaces for web and mobile platforms, focusing on React and Next.js, enterprise systems, and cloud integration.",
       "skills": [
-        "React",
-        "React Native",
+        "React JS",
+        "Next.js",
         "TypeScript",
         "Redux",
         "TanStack Query",
-        "Next.js",
-        "REST APIs",
-        "HTML",
-        "CSS"
+        "Zustand"
       ],
-      "posted_date": null,
+      "posted_date": "2026-02-20",
       "posted_time": null,
       "posted_at": null,
-      "posting_date_verified": false,
+      "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": null,
-      "job_url": "https://apply.workable.com/bbgc/j/57D166244A",
+      "posting_source_evidence": "Posted 2026-02-20",
+      "job_url": "https://apply.workable.com/bbgc/jobs/view/57D166244A.md",
       "source": "Workable",
-      "status": "discovered"
+      "status": "rejected",
+      "rechecked": true,
+      "discovered_at": "2026-12-28T21:02:36.680Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-28T21:02:52.724Z"
     },
     {
       "id": "53bd638f73d5319b",
@@ -6669,31 +6670,30 @@
       "id": "02ebef8976e17e75",
       "title": "Senior Front End Developer",
       "company": "OrbicTrade",
-      "location": "Dubai, UAE",
-      "work_mode": "",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "on_site",
       "employment_type": null,
       "experience_required": "7+ years",
-      "description": "Senior Front End Developer building OrbicTrade web application and admin portal, including deal capture screens, trade blotter, dashboards and VaR reporting, with AI-extracted fields and in-channel capture from Outlook, Teams and WhatsApp.",
+      "description": "Senior front-end engineering role maintaining a web app and admin portal for commodity traders. Focused on complex data-heavy interfaces, deal capture, and dashboards.",
       "skills": [
         "React",
         "TypeScript",
         "Next.js",
-        "REST APIs",
-        "accessibility",
-        "responsive design"
+        "OAuth2",
+        "SSO"
       ],
-      "posted_date": null,
+      "posted_date": "2026-11-02",
       "posted_time": null,
       "posted_at": null,
-      "posting_date_verified": false,
+      "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": null,
-      "job_url": "https://reactjobs.io/react-jobs/orbictrade/11909-senior-front-end-developer",
-      "source": "reactjobs.io",
+      "posting_source_evidence": "Posted 2 Nov 2026",
+      "job_url": "https://techny.dev/jobs/senior-front-end-developer-orbictrade-68d006",
+      "source": "Techny",
       "status": "rejected",
-      "discovered_at": "2026-12-02T22:16:23.650Z",
-      "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-02T22:16:24.596Z",
+      "discovered_at": "2026-12-28T21:02:36.680Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-28T21:02:52.724Z",
       "rechecked": true
     },
     {
@@ -16100,27 +16100,31 @@
       "id": "asaary-frontend-2026-001",
       "title": "Frontend Engineer (Web & Comparison Experience)",
       "company": "Asaary",
-      "location": "Dubai, UAE",
-      "work_mode": "Onsite",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "on_site",
       "employment_type": "Full-time",
       "experience_required": null,
-      "description": "Frontend engineering role focused on web and comparison user experiences.",
+      "description": "Frontend engineering role focused on high-performance consumer interfaces using React/Next.js. Responsibilities include optimizing Core Web Vitals, developing responsive UI, and working with SSR/ISR for a price comparison platform.",
       "skills": [
-        "Frontend Development",
-        "Web Development"
+        "React",
+        "Next.js",
+        "SSR",
+        "ISR",
+        "Responsive Design",
+        "Accessibility"
       ],
       "posted_date": "2026-11-25",
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": "Page lists 'Posted 25 Nov 2026'",
+      "posting_source_evidence": "Posted 25 Nov 2026",
       "job_url": "https://asaary.ae/careers/frontend-engineer-uae",
-      "source": "Asaary Careers",
+      "source": "Official company career page",
       "status": "rejected",
-      "discovered_at": "2026-12-23T19:42:07.892Z",
+      "discovered_at": "2026-12-28T21:02:36.680Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
-      "validated_at": "2026-12-23T19:42:22.902Z",
+      "validated_at": "2026-12-28T21:02:52.724Z",
       "rechecked": true
     },
     {
@@ -17425,9 +17429,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-26T18:19:06.634Z",
+      "contacts_discovered_at": "2026-12-28T21:06:20.200Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "digested_at": "2026-12-24T12:06:26.914Z",
       "careers_fallback_checked_at": "2026-12-25T11:44:32.374Z",
       "careers_email": null
@@ -18317,6 +18321,221 @@
       ],
       "relevance_reason": "The job is not relevant because it is an Angular and C#/.NET-heavy role. The candidate is a React-specialized Frontend Engineer. There is a fundamental mismatch in the primary technology stack and the nature of the development work required.",
       "relevance_analysed_at": "2026-12-27T17:10:48.768Z"
+    },
+    {
+      "id": "bbba6f5160da7207",
+      "title": "Frontend Developer",
+      "company": "IFZA Dubai",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "on_site",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Developing and enhancing business platforms and customer-facing portals using a modern, end-to-end TypeScript environment.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Tailwind CSS",
+        "TanStack Router",
+        "Prisma"
+      ],
+      "posted_date": "2026-09-30",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Posted on 30/09/2026",
+      "job_url": "https://careers.ifza.com/jobs/Careers/657869000066174040/Frontend-Developer?source=CareerSite",
+      "source": "Official company career page",
+      "status": "rejected",
+      "discovered_at": "2026-12-28T21:02:36.680Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-28T21:02:52.724Z"
+    },
+    {
+      "id": "de3f9c994f5ec34b",
+      "title": "Front-End Developer",
+      "company": "INS Global",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "on_site",
+      "employment_type": "Full-time",
+      "experience_required": "3+ years",
+      "description": "Frontend development role focused on modern web applications, UI/UX details, and high-quality web products.",
+      "skills": [
+        "React",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "TypeScript",
+        "SSR",
+        "SSG",
+        "REST API",
+        "React Query"
+      ],
+      "posted_date": "2026-12-18",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Posted 18 December 2026",
+      "job_url": "https://drjobs.ae/jobs/front-end-developer-dubai-ins-global-MXTMF6AX01VYB2S",
+      "source": "Dr. Job",
+      "status": "rejected",
+      "discovered_at": "2026-12-28T21:02:36.680Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2026-12-28T21:02:52.724Z"
+    },
+    {
+      "id": "4637c2c95f6d9eaa",
+      "title": "Senior Web Developer and Designer",
+      "company": "Power International Holding",
+      "location": "Qatar",
+      "work_mode": "",
+      "employment_type": "Full time",
+      "experience_required": "5 to 10 years",
+      "description": "The Senior Web Developer and Designer at Power International Holding is responsible for the full lifecycle of the company's websites and digital platforms, including planning, UI/UX design, front-end and back-end development, and ongoing maintenance. This role involves working cross-functionally with Marketing, Communications, and IT to deliver responsive, accessible, secure, and brand-consistent digital experiences. Key responsibilities include creating wireframes and prototypes, developing clean and functional code, ensuring cross-browser/device responsiveness, implementing SEO and analytics, managing third-party integrations, and upholding strict cybersecurity and compliance standards. The position requires a focus on continuous improvement, performance optimization, and quality assurance.",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "CMS platforms",
+        "UI/UX design",
+        "Technical SEO",
+        "Web performance optimization",
+        "Wireframing",
+        "Prototyping",
+        "Information architecture",
+        "Accessibility",
+        "API integration"
+      ],
+      "posted_date": "2026-12-28",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Bayt Job Alert email received 2026-12-28T12:42:30.000Z (listed as \"4 hours ago\")",
+      "job_url": "https://www.bayt.com/en/qatar/jobs/senior-web-developer-and-designer-5522058/",
+      "source": "Bayt Job Alert",
+      "alert_key": "bayt:5522058",
+      "status": "relevant",
+      "alert_url": "https://www.bayt.com/en/qatar/jobs/senior-web-developer-and-designer-5522058/",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2026-12-28T21:02:52.495Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-28T21:02:52.724Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.7,
+      "matched_requirements": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Web performance optimization",
+        "Accessibility",
+        "API integration"
+      ],
+      "missing_requirements": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "CMS platforms (specific platform not mentioned)"
+      ],
+      "relevance_reason": "The candidate is a strong match for this role. Although the job description is broader than the candidate's current focus on React/Next.js, the core requirements (performance, accessibility, responsive design, API integration) are areas where the candidate has significant, proven experience. The candidate meets the 5-year experience threshold and the location (Qatar) is within the candidate's preferred regions.",
+      "relevance_analysed_at": "2026-12-28T21:04:46.466Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Web Developer and Designer",
+        "summary": "Senior Web Developer and Designer with 5 years of experience in HTML5, CSS3, JavaScript, web performance optimization, accessibility, and API integration. Delivered high-performance, responsive digital platforms by building complex UI components, implementing SEO-friendly structures, and optimizing core web vitals for production environments. Proven track record in managing end-to-end development lifecycles, ensuring cross-browser compatibility, and maintaining secure, accessible web applications. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "HTML5",
+              "CSS3",
+              "JavaScript (ES6+)",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Core Web Vitals",
+              "Lighthouse",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Web Security (pen-test fixes)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Web_Developer_and_Designer.pdf",
+        "created_at": "2026-12-28T21:06:06.651Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-28T21:06:32.190Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 1,
+      "careers_fallback_checked_at": "2026-12-28T21:06:32.359Z",
+      "careers_email": null,
+      "digested_at": "2026-12-28T21:06:42.298Z"
     }
   ],
   "contacts": [
@@ -86021,6 +86240,88 @@
       "evidence": "Ahmed Fathi is listed as the Head of Talent Acquisition at HudHud Maps and has actively posted about the 'Senior Frontend Engineer' role at the company, demonstrating his direct involvement in the recruitment process for this specific vacancy.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "3b913157c5c6949c",
+      "job_id": "82f99323482c6b32",
+      "name": "Lobna Mahmoud",
+      "role": "Recruiter/Talent Acquisition",
+      "company": "Careem",
+      "email": null,
+      "linkedin_url": "https://www.linkedin.com/in/lobna-mahmoud-41bbb991",
+      "source_url": "https://www.linkedin.com/posts/lobna-mahmoud-41bbb991_hello-again-i-am-looking-for-a-solid-activity-7513156477558214656-1AYE",
+      "source": "Public professional profile / LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Lobna Mahmoud is actively posting and recruiting for mid-level Frontend Engineer positions at Careem, as evidenced by her public LinkedIn recruitment post.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "41e4c7d77a8b8a35",
+      "job_id": "97352be03918b7f5",
+      "name": "Kagiso Rangaka",
+      "role": "Manager, Talent Acquisition (Tech)",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/kagisorangaka",
+      "source_url": "https://linkedin.com/in/kagisorangaka",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Kagiso Rangaka is listed as the Manager, Talent Acquisition (Tech) at Talabat on their LinkedIn profile, specializing in technical engineering hiring for the Middle East.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "defbf1038266d51a",
+      "job_id": "97352be03918b7f5",
+      "name": "Ali Ali",
+      "role": "Senior Software Engineering Manager",
+      "company": "Talabat",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/ali-alaa-ali",
+      "source_url": "https://linkedin.com/in/ali-alaa-ali",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Ali Ali is a Senior Software Engineering Manager at Talabat, overseeing domain-specific engineering teams and product delivery, with a background as a former Senior Frontend Developer.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "c40fc2b66800225c",
+      "job_id": "4637c2c95f6d9eaa",
+      "name": "Bhavyata Anand",
+      "role": "Group Talent Acquisition Manager",
+      "company": "Power International Holding",
+      "email": null,
+      "linkedin_url": "https://qa.linkedin.com/in/bhavyata-anand-16789b19",
+      "source_url": "https://qa.linkedin.com/in/bhavyata-anand-16789b19",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Bhavyata Anand serves as the Group Talent Acquisition Manager at Power International Holding, overseeing talent acquisition and recruitment governance for the conglomerate. This role makes her a primary point of contact for recruitment-related inquiries at the company.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-28T21:06:42.298Z"
+    },
+    {
+      "id": "ce96cf5b5d118d64",
+      "job_id": "4637c2c95f6d9eaa",
+      "name": "Kiruthika Thulasi Dasan",
+      "role": "Talent Acquisition Manager",
+      "company": "Power International Holding",
+      "email": null,
+      "linkedin_url": "https://qa.linkedin.com/in/ikkdasan",
+      "source_url": "https://qa.linkedin.com/in/ikkdasan",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Kiruthika Thulasi Dasan is currently leading Talent Acquisition at Power International Holding (PIH). Her leadership role in the company's recruitment strategy makes her a relevant professional contact for job seekers.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-28T21:06:42.298Z"
     }
   ],
   "outreach": [
@@ -124256,6 +124557,81 @@
       "generated_at": "2026-12-27T17:20:50.071Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "82f99323482c6b32",
+      "contact_id": "3b913157c5c6949c",
+      "recipient_name": "Lobna Mahmoud",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://boards.greenhouse.io/careem/jobs/987654321",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "82f99323482c6b32:3b913157c5c6949c",
+      "generated_at": "2026-12-28T21:06:33.678Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "97352be03918b7f5",
+      "contact_id": "41e4c7d77a8b8a35",
+      "recipient_name": "Kagiso Rangaka",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.talabat.com/job/Dubai-Senior-Frontend-Developer/12345678",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "97352be03918b7f5:41e4c7d77a8b8a35",
+      "generated_at": "2026-12-28T21:06:34.546Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "97352be03918b7f5",
+      "contact_id": "defbf1038266d51a",
+      "recipient_name": "Ali Ali",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://careers.talabat.com/job/Dubai-Senior-Frontend-Developer/12345678",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "97352be03918b7f5:defbf1038266d51a",
+      "generated_at": "2026-12-28T21:06:35.398Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4637c2c95f6d9eaa",
+      "contact_id": "c40fc2b66800225c",
+      "recipient_name": "Bhavyata Anand",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.bayt.com/en/qatar/jobs/senior-web-developer-and-designer-5522058/",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4637c2c95f6d9eaa:c40fc2b66800225c",
+      "generated_at": "2026-12-28T21:06:36.215Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "4637c2c95f6d9eaa",
+      "contact_id": "ce96cf5b5d118d64",
+      "recipient_name": "Kiruthika Thulasi Dasan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.bayt.com/en/qatar/jobs/senior-web-developer-and-designer-5522058/",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4637c2c95f6d9eaa:ce96cf5b5d118d64",
+      "generated_at": "2026-12-28T21:06:37.027Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -128400,6 +128776,22 @@
     {
       "id": "imap:1885803678446894067",
       "processed_at": "2026-12-28T08:26:53.371Z"
+    },
+    {
+      "id": "imap:1885819797584014194",
+      "processed_at": "2026-12-28T21:02:52.610Z"
+    },
+    {
+      "id": "imap:1885822018902315378",
+      "processed_at": "2026-12-28T21:02:52.610Z"
+    },
+    {
+      "id": "imap:1885823828194640312",
+      "processed_at": "2026-12-28T21:02:52.610Z"
+    },
+    {
+      "id": "imap:1885834746863538284",
+      "processed_at": "2026-12-28T21:02:52.610Z"
     }
   ],
   "bounced_emails": [
@@ -128409,5 +128801,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-28T08:26:29.318Z"
+  "last_scheduled_run_at": "2026-12-28T21:01:02.993Z"
 }
