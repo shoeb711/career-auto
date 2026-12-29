@@ -4909,7 +4909,7 @@
       "contacts_discovered_at": "2026-12-27T07:29:54.992Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-22T12:07:27.147Z",
+      "careers_fallback_checked_at": "2026-12-29T12:56:11.371Z",
       "careers_email": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
     },
@@ -5885,11 +5885,10 @@
       "work_mode": "On-site",
       "employment_type": null,
       "experience_required": null,
-      "description": "Frontend engineer role building and improving core web applications for trainer workflows, customer operations, and internal tooling.",
+      "description": "Frontend Engineering role focusing on React and TypeScript development.",
       "skills": [
         "React",
-        "TypeScript",
-        "TanStack"
+        "TypeScript"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -5901,9 +5900,9 @@
       "source": "LinkedIn",
       "status": "rejected",
       "rechecked": true,
-      "discovered_at": "2026-12-25T11:43:41.940Z",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-25T11:43:45.370Z"
+      "validated_at": "2026-12-29T12:55:56.887Z"
     },
     {
       "id": "3d762a63aae688ac",
@@ -7476,15 +7475,15 @@
       "id": "86fa1d0345addf8c",
       "title": "Front End Developer",
       "company": "Chalhoub Group",
-      "location": "Dubai, United Arab Emirates",
+      "location": "Dubai, Dubai, United Arab Emirates",
       "work_mode": "On-site",
       "employment_type": null,
       "experience_required": null,
-      "description": "Front-End Developer for a luxury retail e-commerce platform, maintaining customer-facing storefronts, developing React components, and integrating GraphQL commerce APIs.",
+      "description": "Building and maintaining the customer-facing storefront for a luxury retail platform using React.js and Next.js.",
       "skills": [
         "React.js",
         "Next.js",
-        "GraphQL"
+        "JavaScript"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -7495,9 +7494,9 @@
       "job_url": "https://www.linkedin.com/jobs/view/front-end-developer-at-chalhoub-group-4440489243",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-25T11:43:41.940Z",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-25T11:43:45.370Z",
+      "validated_at": "2026-12-29T12:55:56.887Z",
       "rechecked": true
     },
     {
@@ -15487,23 +15486,14 @@
       "id": "4502286393",
       "title": "Front End Engineer – React Native & React.js",
       "company": "Dicetek LLC",
-      "location": "Dubai, United Arab Emirates (UAE)",
+      "location": "Dubai, Dubai, United Arab Emirates",
       "work_mode": "On-site",
-      "employment_type": "Full-time",
-      "experience_required": "7 - 10 Years",
-      "description": "Lead design, development, and maintenance of mobile and web banking applications. Responsibilities include frontend architecture, component development, and performance optimization.",
+      "employment_type": null,
+      "experience_required": "7+ years",
+      "description": "Front-end engineering for banking and fintech applications, requiring React Native and React.js expertise.",
       "skills": [
         "React Native",
-        "React.js",
-        "JavaScript",
-        "TypeScript",
-        "HTML5",
-        "CSS3",
-        "Redux",
-        "Context API",
-        "React Hooks",
-        "REST APIs",
-        "GraphQL"
+        "React.js"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -15511,12 +15501,12 @@
       "posting_date_verified": false,
       "posting_time_verified": false,
       "posting_source_evidence": null,
-      "job_url": "https://www.naukrigulf.com/front-end-engineer-react-native-reac-js-jobs-in-dubai-uae-in-dicetek-llc-7-to-10-years-m-cd-41691-jid-141226000176",
-      "source": "Naukrigulf",
+      "job_url": "https://www.linkedin.com/jobs/view/4502286393",
+      "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-27T07:29:42.908Z",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-27T07:29:46.769Z",
+      "validated_at": "2026-12-29T12:55:56.887Z",
       "rechecked": true
     },
     {
@@ -15557,9 +15547,9 @@
       "company": "iShieldSoft Ltd.",
       "location": "Dubai, United Arab Emirates",
       "work_mode": "On-site",
-      "employment_type": null,
+      "employment_type": "Full-time",
       "experience_required": null,
-      "description": "Frontend development for enterprise software platforms, focusing on responsive, accessible, and high-performance applications using React and TypeScript for complex business workflows and dashboards.",
+      "description": "Product engineering role developing interfaces for complex business workflows, transactional operations, analytical dashboards, and enterprise reporting using React and TypeScript.",
       "skills": [
         "React",
         "TypeScript"
@@ -15573,9 +15563,9 @@
       "job_url": "https://www.linkedin.com/jobs/view/4502683832",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-25T11:43:41.940Z",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-25T11:43:45.370Z",
+      "validated_at": "2026-12-29T12:55:56.887Z",
       "rechecked": true
     },
     {
@@ -15744,9 +15734,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-27T07:30:03.051Z",
+      "contacts_discovered_at": "2026-12-29T12:56:10.002Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-24T19:51:01.743Z",
       "careers_email": null
     },
@@ -15948,7 +15938,7 @@
       "contacts_discovered_at": "2026-12-24T19:48:31.970Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 2,
-      "careers_fallback_checked_at": "2026-12-22T12:07:27.235Z",
+      "careers_fallback_checked_at": "2026-12-29T12:56:12.260Z",
       "careers_email": null,
       "digested_at": "2026-12-22T12:13:43.519Z"
     },
@@ -16804,11 +16794,9 @@
       "work_mode": "On-site",
       "employment_type": null,
       "experience_required": null,
-      "description": "Develop and maintain web application interfaces using React, build reusable UI components, integrate APIs, and implement interfaces based on approved designs.",
+      "description": "Developing and maintaining web application interfaces using React, building reusable UI components, and integrating with APIs.",
       "skills": [
-        "React",
-        "JavaScript",
-        "API Integration"
+        "React"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -16819,9 +16807,10 @@
       "job_url": "https://www.linkedin.com/jobs/view/4504513371",
       "source": "LinkedIn",
       "status": "rejected",
-      "discovered_at": "2026-12-23T11:44:17.858Z",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
       "rejection_reason": "POSTING_DATE_UNVERIFIED",
-      "validated_at": "2026-12-23T11:44:37.084Z"
+      "validated_at": "2026-12-29T12:55:56.887Z",
+      "rechecked": true
     },
     {
       "id": "c1145e3166a4edfd",
@@ -18536,6 +18525,83 @@
       "careers_fallback_checked_at": "2026-12-28T21:06:32.359Z",
       "careers_email": null,
       "digested_at": "2026-12-28T21:06:42.298Z"
+    },
+    {
+      "id": "4449625810",
+      "title": "Frontend Engineer - React",
+      "company": "D4 Insight",
+      "location": "Dubai, UAE",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": "5–10 Years",
+      "description": "Build modern, responsive, and high-performance user interfaces for enterprise banking applications using React.js and React Native.",
+      "skills": [
+        "React.js",
+        "React Native"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.linkedin.com/jobs/view/frontend-engineer-react-at-d4-insight-4449625810",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-29T12:55:56.887Z"
+    },
+    {
+      "id": "4341422609",
+      "title": "Senior Frontend Developer",
+      "company": "O Gold",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Designing, developing, testing, and maintaining user-facing web applications to deliver engaging and seamless user experiences using modern frameworks like React.",
+      "skills": [
+        "React"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://ae.linkedin.com/jobs/view/senior-frontend-developer-at-o-gold-4341422609",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-29T12:55:56.887Z"
+    },
+    {
+      "id": "4475228780",
+      "title": "Front-End React.js + TypeScript Engineer",
+      "company": "Suadeo",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "work_mode": "On-site",
+      "employment_type": null,
+      "experience_required": null,
+      "description": "React-first, front-end-focused role building and maintaining modern front-ends in React and TypeScript with a focus on performance, reusable components, and UX.",
+      "skills": [
+        "React.js",
+        "TypeScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://ae.linkedin.com/jobs/view/front-end-react-js-typescript-engineer-inside-uae-candidate-only-at-suadeo-4475228780",
+      "source": "LinkedIn",
+      "status": "rejected",
+      "discovered_at": "2026-12-29T12:55:53.550Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2026-12-29T12:55:56.887Z"
     }
   ],
   "contacts": [
@@ -128792,6 +128858,34 @@
     {
       "id": "imap:1885834746863538284",
       "processed_at": "2026-12-28T21:02:52.610Z"
+    },
+    {
+      "id": "imap:1885886725399916983",
+      "processed_at": "2026-12-29T12:55:56.807Z"
+    },
+    {
+      "id": "imap:1885894275284532179",
+      "processed_at": "2026-12-29T12:55:56.807Z"
+    },
+    {
+      "id": "imap:1885901824540081791",
+      "processed_at": "2026-12-29T12:55:56.807Z"
+    },
+    {
+      "id": "imap:1885902431754937086",
+      "processed_at": "2026-12-29T12:55:56.807Z"
+    },
+    {
+      "id": "imap:1885904776839297608",
+      "processed_at": "2026-12-29T12:55:56.807Z"
+    },
+    {
+      "id": "imap:1885907852368930365",
+      "processed_at": "2026-12-29T12:55:56.807Z"
+    },
+    {
+      "id": "imap:1885909375388641635",
+      "processed_at": "2026-12-29T12:55:56.807Z"
     }
   ],
   "bounced_emails": [
@@ -128801,5 +128895,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-28T21:01:02.993Z"
+  "last_scheduled_run_at": "2026-12-29T12:55:33.556Z"
 }
