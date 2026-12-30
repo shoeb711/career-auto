@@ -7004,7 +7004,7 @@
       "contacts_discovered_at": "2026-12-21T12:08:45.748Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T19:47:18.245Z",
+      "careers_fallback_checked_at": "2026-12-30T20:24:11.341Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -8551,7 +8551,7 @@
       "contacts_discovered_at": "2026-12-11T21:19:49.813Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T11:51:33.415Z",
+      "careers_fallback_checked_at": "2026-12-30T20:24:12.028Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -9143,7 +9143,7 @@
       "contacts_discovered_at": "2026-12-11T21:20:23.611Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T11:51:34.705Z",
+      "careers_fallback_checked_at": "2026-12-30T20:24:13.574Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -9432,7 +9432,7 @@
       "contacts_discovered_at": "2026-12-11T21:20:36.776Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T11:51:51.950Z",
+      "careers_fallback_checked_at": "2026-12-30T20:24:24.699Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -9580,7 +9580,7 @@
       "contacts_discovered_at": "2026-12-12T20:06:18.780Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T11:51:52.040Z",
+      "careers_fallback_checked_at": "2026-12-30T20:24:24.787Z",
       "careers_email": null,
       "digested_at": "2026-12-16T06:46:54.992Z"
     },
@@ -10556,7 +10556,7 @@
       "contacts_discovered_at": "2026-12-16T06:44:33.784Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T11:51:52.114Z",
+      "careers_fallback_checked_at": "2026-12-30T20:24:24.857Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -129267,6 +129267,30 @@
     {
       "id": "imap:1885999970416022765",
       "processed_at": "2026-12-30T12:08:06.366Z"
+    },
+    {
+      "id": "imap:1886007522994531620",
+      "processed_at": "2026-12-30T20:24:10.733Z"
+    },
+    {
+      "id": "imap:1886008321092321032",
+      "processed_at": "2026-12-30T20:24:10.733Z"
+    },
+    {
+      "id": "imap:1886015071097516139",
+      "processed_at": "2026-12-30T20:24:10.733Z"
+    },
+    {
+      "id": "imap:1886018266517462429",
+      "processed_at": "2026-12-30T20:24:10.733Z"
+    },
+    {
+      "id": "imap:1886022622096278346",
+      "processed_at": "2026-12-30T20:24:10.733Z"
+    },
+    {
+      "id": "imap:1886030170357105837",
+      "processed_at": "2026-12-30T20:24:10.733Z"
     }
   ],
   "bounced_emails": [
@@ -129276,5 +129300,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-30T12:07:22.188Z"
+  "last_scheduled_run_at": "2026-12-30T20:23:44.387Z"
 }
