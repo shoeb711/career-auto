@@ -2809,7 +2809,7 @@
       "contacts_discovered_at": "2026-12-28T21:06:12.829Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-24T12:06:09.416Z",
+      "careers_fallback_checked_at": "2026-12-31T12:45:23.098Z",
       "careers_email": null,
       "digested_at": "2026-12-24T12:06:26.914Z"
     },
@@ -10756,7 +10756,7 @@
       "contacts_discovered_at": "2026-12-16T18:18:23.751Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T11:51:53.815Z",
+      "careers_fallback_checked_at": "2026-12-31T12:45:26.393Z",
       "careers_email": null
     },
     {
@@ -11107,7 +11107,7 @@
       "contacts_discovered_at": "2026-12-13T19:31:28.863Z",
       "contacts_found": 5,
       "contact_discovery_attempts": 2,
-      "careers_fallback_checked_at": "2026-12-23T19:47:30.153Z",
+      "careers_fallback_checked_at": "2026-12-31T12:45:37.520Z",
       "careers_email": null,
       "digested_at": "2026-12-16T18:19:18.509Z"
     },
@@ -11370,7 +11370,7 @@
       "contacts_discovered_at": "2026-12-16T06:45:06.263Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T19:47:30.231Z",
+      "careers_fallback_checked_at": "2026-12-31T12:45:37.592Z",
       "careers_email": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
     },
@@ -11568,7 +11568,7 @@
       "contacts_discovered_at": "2026-12-17T16:54:31.913Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T19:47:33.599Z",
+      "careers_fallback_checked_at": "2026-12-31T12:45:41.326Z",
       "careers_email": null,
       "digested_at": "2026-12-17T16:58:34.738Z"
     },
@@ -12196,7 +12196,7 @@
       "contacts_discovered_at": "2026-12-11T21:20:58.625Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
-      "careers_fallback_checked_at": "2026-12-23T19:47:39.067Z",
+      "careers_fallback_checked_at": "2026-12-31T12:45:45.954Z",
       "careers_email": null
     },
     {
@@ -18519,9 +18519,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-28T21:06:32.190Z",
+      "contacts_discovered_at": "2026-12-31T12:44:50.299Z",
       "contacts_found": 2,
-      "contact_discovery_attempts": 1,
+      "contact_discovery_attempts": 2,
       "careers_fallback_checked_at": "2026-12-28T21:06:32.359Z",
       "careers_email": null,
       "digested_at": "2026-12-28T21:06:42.298Z"
@@ -18782,6 +18782,465 @@
       "resume_tailoring_version": 4,
       "contacts_discovered_at": "2026-12-30T12:11:58.756Z",
       "contacts_found": 1,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "fba4d650-5f20-4792-9ae7-472ef447b768",
+      "title": "Full-Stack Engineer (Internal Tools)",
+      "company": "Ziina",
+      "location": "Dubai, UAE",
+      "work_mode": "OnSite",
+      "employment_type": "Full-time",
+      "experience_required": "4+ years",
+      "description": "Building and extending internal tools, back-office platforms, and operational workflows. Owning features from discovery through production.",
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Nest.js",
+        "PostgreSQL"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.ashbyhq.com/Ziina/fba4d650-5f20-4792-9ae7-472ef447b768",
+      "source": "Ashby",
+      "status": "relevant",
+      "discovered_at": "2026-12-31T12:36:04.785Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-31T12:36:08.341Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "4+ years experience"
+      ],
+      "missing_requirements": [
+        "Nest.js",
+        "PostgreSQL"
+      ],
+      "relevance_reason": "The candidate is a perfect match for this role. They meet the experience requirement, are located in Dubai, and possess the core technical stack (React, Next.js, TypeScript, Node.js). The role's focus on internal tools and full-stack ownership aligns well with the candidate's background in building complex dashboards and enterprise-grade platforms.",
+      "relevance_analysed_at": "2026-12-31T12:39:40.949Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Full-Stack Engineer",
+        "summary": "Full-Stack Engineer with 5 years of experience in React, Next.js, TypeScript, and Node.js. Built a production appointment booking platform with Next.js and integrated REST APIs for business-specific workflows. Developed and maintained backend Report API and Calling Bot services in .NET, and contributed to Node.js/Express REST APIs for farm management systems. Delivered full-stack features for internal admin portals and operational dashboards across 11 client environments. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman",
+              "SSE/WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Jenkins",
+              "Azure",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Node.js",
+              "Express.js",
+              "ASP.NET Core (C#)",
+              "Python (Django REST Framework, early career)",
+              "SQL",
+              "MySQL",
+              "PHP"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Full_Stack_Engineer.pdf",
+        "created_at": "2026-12-31T12:41:08.708Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-31T12:44:57.150Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1,
+      "digested_at": "2026-12-31T12:47:02.245Z"
+    },
+    {
+      "id": "655bb667-020e-49ae-bc37-427dcf2b9916",
+      "title": "Senior Frontend Engineer",
+      "company": "ether.fi",
+      "location": "Dubai, UAE",
+      "work_mode": "OnSite",
+      "employment_type": "Full-time",
+      "experience_required": "3+ years",
+      "description": "Focusing on shaping the platform user interface, planning complex components, building DeFi integrations, and assisting with frontend performance and security.",
+      "skills": [
+        "React",
+        "JavaScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.ashbyhq.com/ether.fi/655bb667-020e-49ae-bc37-427dcf2b9916",
+      "source": "Ashby",
+      "status": "relevant",
+      "discovered_at": "2026-12-31T12:36:04.785Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-31T12:36:08.341Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "JavaScript",
+        "Frontend focus",
+        "Dubai location"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The candidate is a perfect match for this role. They exceed the experience requirements, are located in the target region (Dubai), and possess the specific technical expertise (React, Web3) and architectural experience (complex components, performance) required by the job.",
+      "relevance_analysed_at": "2026-12-31T12:39:40.949Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Senior Frontend Engineer",
+        "summary": "Senior Frontend Engineer with 5 years of experience building high-performance web applications with React and JavaScript. Integrated smart contracts using Web3.js and web3-react for token locking, voting, and reward claiming transactions. Engineered modular frontend architectures with Vite Module Federation and created secure Axios layers with automatic token refresh. Resolved web security pen-test findings and improved initial load performance using route-level code splitting. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "JavaScript (ES6+)",
+              "TypeScript",
+              "Next.js",
+              "Web3.js",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Micro Frontends",
+              "Module Federation",
+              "Responsive Design",
+              "Storybook",
+              "ApexCharts",
+              "Cross-browser Compatibility"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "Zustand",
+              "TanStack Query",
+              "Context API",
+              "React Hooks",
+              "React Router"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "Vite",
+              "Webpack",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Web Security (pen-test fixes)",
+              "Code Splitting",
+              "Agile/Scrum",
+              "Core Web Vitals",
+              "Code Reviews",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "Mentoring"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Frontend_Engineer.pdf",
+        "created_at": "2026-12-31T12:44:18.271Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-31T12:45:05.938Z",
+      "contacts_found": 3,
+      "contact_discovery_attempts": 1,
+      "digested_at": "2026-12-31T12:47:02.245Z"
+    },
+    {
+      "id": "a550ac98-a122-46a4-bb13-de1c5860f076",
+      "title": "Senior Software Engineer",
+      "company": "Alan",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "Hybrid",
+      "employment_type": "Contract",
+      "experience_required": "5+ years",
+      "description": "Building products for the Saudi healthcare market, adapting global platforms to local regulations, and acting as local technical security lead.",
+      "skills": [
+        "React",
+        "JavaScript",
+        "Python"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.ashbyhq.com/alan/a550ac98-a122-46a4-bb13-de1c5860f076",
+      "source": "Ashby",
+      "status": "relevant",
+      "discovered_at": "2026-12-31T12:36:04.785Z",
+      "rejection_reason": null,
+      "validated_at": "2026-12-31T12:36:08.341Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.75,
+      "matched_requirements": [
+        "React",
+        "JavaScript",
+        "5+ years experience"
+      ],
+      "missing_requirements": [
+        "Python"
+      ],
+      "relevance_reason": "The job is highly relevant due to the candidate's 5 years of experience, strong React/JavaScript expertise, and specific domain experience in the Saudi healthcare/government tech sector (Masdr/GOSI). The location (Riyadh) is a preferred location for the candidate.",
+      "relevance_analysed_at": "2026-12-31T12:39:40.949Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "python",
+        "india": false,
+        "title": "Senior Software Engineer",
+        "summary": "Senior Software Engineer with 5 years of experience building scalable web applications with React, JavaScript and Python. Led frontend development for a medical diagnostics platform covering patient booking journeys, prescriptions and lab reports, while contributing backend Python services. Hardened web security by resolving penetration-test findings across 11 client deployments, and implemented bilingual Arabic/English localization with RTL support. Based in Dubai, available immediately and open to relocating to Riyadh.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "JavaScript (ES6+)",
+              "TypeScript",
+              "Next.js",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Micro Frontends",
+              "Responsive Design",
+              "Storybook",
+              "ApexCharts",
+              "Cross-browser Compatibility",
+              "Styled Components"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Hooks",
+              "Zustand",
+              "React Router",
+              "Redux-Thunk"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "Axios",
+              "GraphQL",
+              "Apollo Client",
+              "Postman",
+              "JWT Auth"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "React Testing Library",
+              "Jest",
+              "Vitest",
+              "Unit Testing",
+              "Component Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "Azure Pipelines",
+              "CI/CD",
+              "Azure",
+              "Docker (basic)",
+              "Vite",
+              "Webpack",
+              "ESLint",
+              "SonarQube",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Web Security (pen-test fixes)",
+              "Arabic & English Localization (i18n)",
+              "RTL/LTR",
+              "Performance Optimization",
+              "Code Splitting",
+              "Accessibility (WCAG)",
+              "Agile/Scrum",
+              "Production Support (11 client environments)"
+            ]
+          ],
+          [
+            "Backend",
+            [
+              "Python (Django REST Framework, early career)",
+              "FastAPI (contributed at Masdr)",
+              "Node.js",
+              "SQL",
+              "MySQL"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Senior_Software_Engineer.pdf",
+        "created_at": "2026-12-31T12:44:44.106Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2026-12-31T12:45:19.256Z",
+      "contacts_found": 0,
       "contact_discovery_attempts": 1
     }
   ],
@@ -50136,7 +50595,8 @@
       "email_verified": false,
       "evidence": "Talal Toukan is identified as the Co-Founder & CTO of Ziina, previously serving as the Head of Engineering, and leads the technical strategy and engineering team, making him highly relevant for a Senior Full-Stack Engineer role.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-31T12:47:02.245Z"
     },
     {
       "id": "81a11189c3cdbdf0",
@@ -74413,7 +74873,8 @@
       "email_verified": false,
       "evidence": "Anthony Saade identifies himself as a Recruiter at Ziina (زينة) in a LinkedIn post from May 13, 2025, where he states: 'Anthony Saade: Recruiter at Ziina زينة for 1 year 3 months with 8 years 8 months of total professional experience.' In the same post, he announces that Ziina is looking for talented engineers to join their team, specifically mentioning Senior Backend Engineer, Senior Platform Engineer, and Android Engineer roles. As a recruiter actively hiring engineers at Ziina, he is a relevant contact for the Full-Stack Engineer position.",
       "status": "validated",
-      "validation_reason": null
+      "validation_reason": null,
+      "digested_at": "2026-12-31T12:47:02.245Z"
     },
     {
       "id": "1794ff6e6d068f12",
@@ -86649,6 +87110,138 @@
       "evidence": "Official company contact email listed on the 'Contact Us' page of the company's website (fit.ae) for product and general inquiries.",
       "status": "validated",
       "validation_reason": null
+    },
+    {
+      "id": "e78c58ce518bdfcd",
+      "job_id": "4637c2c95f6d9eaa",
+      "name": "Bhavyata Anand",
+      "role": "Group Talent Acquisition Manager",
+      "company": "Power International Holding",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/bhavyata-anand-16789b19",
+      "source_url": "https://linkedin.com/in/bhavyata-anand-16789b19",
+      "source": "Official professional profile",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Bhavyata Anand is listed as the Group Talent Acquisition Manager at Power International Holding on her official LinkedIn profile. She manages executive and C-suite hiring and recruitment governance for the company, making her a highly relevant point of contact for a senior-level role.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "2fcb9482effba397",
+      "job_id": "4637c2c95f6d9eaa",
+      "name": null,
+      "role": "General Recruitment",
+      "company": "Power International Holding",
+      "email": "info@powerholding-intl.com",
+      "linkedin_url": null,
+      "source_url": "https://linkedin.com/company/powerholdingqatar",
+      "source": "Official company LinkedIn page",
+      "contact_type": "company_recruiting_contact",
+      "email_verified": false,
+      "evidence": "The official LinkedIn page for Power International Holding lists info@powerholding-intl.com as a primary company contact email address, which is appropriate for general recruitment inquiries when specific hiring manager emails are not publicly listed.",
+      "status": "rejected",
+      "validation_reason": "CONTACT_NAME_MISSING"
+    },
+    {
+      "id": "660262def208c5df",
+      "job_id": "fba4d650-5f20-4792-9ae7-472ef447b768",
+      "name": "Anthony Saade",
+      "role": "Recruiter",
+      "company": "Ziina",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/asaade",
+      "source_url": "https://linkedin.com/in/asaade",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile explicitly states 'Recruiter' at Ziina with a focus on engineering roles as of December 2026.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "bb2dc1b0c5f9915b",
+      "job_id": "fba4d650-5f20-4792-9ae7-472ef447b768",
+      "name": "Anton Taranenko",
+      "role": "Talent Acquisition",
+      "company": "Ziina",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/antontaranenko",
+      "source_url": "https://linkedin.com/in/antontaranenko",
+      "source": "LinkedIn",
+      "contact_type": "talent_acquisition",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile identifies as 'Talent Acquisition at Ziina' as of December 2026.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "e5b3602affb70359",
+      "job_id": "fba4d650-5f20-4792-9ae7-472ef447b768",
+      "name": "Vladimir Merkurev",
+      "role": "Technical Lead",
+      "company": "Ziina",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/vladimir-merkurev",
+      "source_url": "https://linkedin.com/in/vladimir-merkurev",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Public LinkedIn profile states current position as 'Technical Lead' in the Engineering and Technical department at Ziina.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-31T12:47:02.245Z"
+    },
+    {
+      "id": "e9f7f48a2fdd175a",
+      "job_id": "655bb667-020e-49ae-bc37-427dcf2b9916",
+      "name": "Seongyun Ko",
+      "role": "VP of Engineering",
+      "company": "ether.fi",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/seongyun-ko-7aa698b2",
+      "source_url": "https://linkedin.com/in/seongyun-ko-7aa698b2",
+      "source": "LinkedIn",
+      "contact_type": "engineering_manager",
+      "email_verified": false,
+      "evidence": "Verified as VP of Engineering at ether.fi via public LinkedIn profile. Relevant as a key engineering leader overseeing development.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-31T12:47:02.245Z"
+    },
+    {
+      "id": "5e69eb6a433e8a1b",
+      "job_id": "655bb667-020e-49ae-bc37-427dcf2b9916",
+      "name": "David Wang",
+      "role": "Senior Software Engineer",
+      "company": "ether.fi",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/davidew2",
+      "source_url": "https://linkedin.com/in/davidew2",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Verified as Senior Software Engineer at ether.fi via public LinkedIn profile. Relevant as a member of the engineering team.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-31T12:47:02.245Z"
+    },
+    {
+      "id": "7f6cebc1a90651e6",
+      "job_id": "655bb667-020e-49ae-bc37-427dcf2b9916",
+      "name": "Shivam A.",
+      "role": "Senior Software Engineer",
+      "company": "ether.fi",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/shivam-a-223a3984",
+      "source_url": "https://linkedin.com/in/shivam-a-223a3984",
+      "source": "LinkedIn",
+      "contact_type": "relevant_employee",
+      "email_verified": false,
+      "evidence": "Verified as Senior Software Engineer at ether.fi via public LinkedIn profile. Relevant as a member of the engineering team.",
+      "status": "validated",
+      "validation_reason": null,
+      "digested_at": "2026-12-31T12:47:02.245Z"
     }
   ],
   "outreach": [
@@ -125022,6 +125615,111 @@
       "sent_at": "2026-12-30T12:12:30.605Z",
       "gmail_message_id": "<c4b6a50c-f2f7-523b-be9c-13e11d56e68f@gmail.com>",
       "gmail_thread_id": null
+    },
+    {
+      "job_id": "4637c2c95f6d9eaa",
+      "contact_id": "e78c58ce518bdfcd",
+      "recipient_name": "Bhavyata Anand",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://www.bayt.com/en/qatar/jobs/senior-web-developer-and-designer-5522058/",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "4637c2c95f6d9eaa:e78c58ce518bdfcd",
+      "generated_at": "2026-12-31T12:45:47.203Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fba4d650-5f20-4792-9ae7-472ef447b768",
+      "contact_id": "660262def208c5df",
+      "recipient_name": "Anthony Saade",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/Ziina/fba4d650-5f20-4792-9ae7-472ef447b768",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fba4d650-5f20-4792-9ae7-472ef447b768:660262def208c5df",
+      "generated_at": "2026-12-31T12:45:48.277Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fba4d650-5f20-4792-9ae7-472ef447b768",
+      "contact_id": "bb2dc1b0c5f9915b",
+      "recipient_name": "Anton Taranenko",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/Ziina/fba4d650-5f20-4792-9ae7-472ef447b768",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fba4d650-5f20-4792-9ae7-472ef447b768:bb2dc1b0c5f9915b",
+      "generated_at": "2026-12-31T12:46:02.482Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "fba4d650-5f20-4792-9ae7-472ef447b768",
+      "contact_id": "e5b3602affb70359",
+      "recipient_name": "Vladimir Merkurev",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/Ziina/fba4d650-5f20-4792-9ae7-472ef447b768",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "fba4d650-5f20-4792-9ae7-472ef447b768:e5b3602affb70359",
+      "generated_at": "2026-12-31T12:46:24.223Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "655bb667-020e-49ae-bc37-427dcf2b9916",
+      "contact_id": "e9f7f48a2fdd175a",
+      "recipient_name": "Seongyun Ko",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/ether.fi/655bb667-020e-49ae-bc37-427dcf2b9916",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "655bb667-020e-49ae-bc37-427dcf2b9916:e9f7f48a2fdd175a",
+      "generated_at": "2026-12-31T12:46:30.945Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "655bb667-020e-49ae-bc37-427dcf2b9916",
+      "contact_id": "5e69eb6a433e8a1b",
+      "recipient_name": "David Wang",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/ether.fi/655bb667-020e-49ae-bc37-427dcf2b9916",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "655bb667-020e-49ae-bc37-427dcf2b9916:5e69eb6a433e8a1b",
+      "generated_at": "2026-12-31T12:46:48.197Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "655bb667-020e-49ae-bc37-427dcf2b9916",
+      "contact_id": "7f6cebc1a90651e6",
+      "recipient_name": "Shivam A.",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.ashbyhq.com/ether.fi/655bb667-020e-49ae-bc37-427dcf2b9916",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "655bb667-020e-49ae-bc37-427dcf2b9916:7f6cebc1a90651e6",
+      "generated_at": "2026-12-31T12:46:57.468Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -129291,6 +129989,42 @@
     {
       "id": "imap:1886030170357105837",
       "processed_at": "2026-12-30T20:24:10.733Z"
+    },
+    {
+      "id": "imap:1886037719816095450",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886045269251208381",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886061181020632133",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886067920074940439",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886075469172782342",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886083018293535430",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886088155741051276",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886090567491174138",
+      "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886093526270193219",
+      "processed_at": "2026-12-31T12:36:08.254Z"
     }
   ],
   "bounced_emails": [
@@ -129300,5 +130034,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-30T20:23:44.387Z"
+  "last_scheduled_run_at": "2026-12-31T12:35:41.921Z"
 }
