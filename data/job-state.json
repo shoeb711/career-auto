@@ -2239,19 +2239,11 @@
       "title": "Senior Frontend Engineer - Stablecoin",
       "company": "Binance",
       "location": "UAE, Dubai",
-      "work_mode": "Work-from-home",
-      "employment_type": null,
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
       "experience_required": null,
-      "description": "Frontend role for Stablecoin team's technical design and performance optimization. Strong React, TypeScript, HTML/CSS/JS required.",
-      "skills": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Webpack",
-        "Performance Optimization"
-      ],
+      "description": "Senior frontend engineering for stablecoin projects.",
+      "skills": [],
       "posted_date": null,
       "posted_time": null,
       "posted_at": null,
@@ -2260,7 +2252,24 @@
       "posting_source_evidence": null,
       "job_url": "https://jobs.lever.co/binance/d1a13207-95f2-484a-976f-a25593eaa3e9",
       "source": "Lever",
-      "status": "discovered"
+      "status": "not_relevant",
+      "rechecked": true,
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": null,
+      "validated_at": "2027-01-01T13:02:34.527Z",
+      "relevance": "insufficient_information",
+      "relevance_confidence": 0.4,
+      "matched_requirements": [
+        "Frontend engineering focus",
+        "Location: Dubai, UAE"
+      ],
+      "missing_requirements": [
+        "Specific technology stack",
+        "Detailed responsibilities",
+        "Experience expectations"
+      ],
+      "relevance_reason": "The job description is too sparse to perform a meaningful assessment. While the role title and location are a good match, there is no information regarding the required tech stack, specific project responsibilities, or technical expectations to confirm relevance.",
+      "relevance_analysed_at": "2027-01-01T13:12:13.862Z"
     },
     {
       "id": "4ff95d46889e0b53",
@@ -3698,18 +3707,19 @@
       "work_mode": "Remote",
       "employment_type": "Full-time",
       "experience_required": "2+ years",
-      "description": "Build responsive, accessible web interfaces with React/TypeScript, Next.js, Tailwind; integrate APIs; optimize performance; ensure WCAG compliance.",
+      "description": "Building and maintaining modern, performant, and accessible web experiences using React, TypeScript, and Next.js, collaborating cross-functionally and optimizing UI performance.",
       "skills": [
         "React",
         "TypeScript",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
         "Next.js",
         "Tailwind CSS",
-        "REST APIs",
         "Jest",
         "React Testing Library",
-        "Vite",
-        "Git",
-        "WCAG"
+        "REST APIs",
+        "GraphQL"
       ],
       "posted_date": null,
       "posted_time": null,
@@ -3719,7 +3729,122 @@
       "posting_source_evidence": null,
       "job_url": "https://jobs.lever.co/skillerszone/50b219cb-f5e8-423d-9d39-cde0cb714e51",
       "source": "Lever",
-      "status": "discovered"
+      "status": "relevant",
+      "rechecked": true,
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": null,
+      "validated_at": "2027-01-01T13:02:34.527Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Jest",
+        "React Testing Library",
+        "REST APIs"
+      ],
+      "missing_requirements": [
+        "GraphQL"
+      ],
+      "relevance_reason": "This is a highly relevant role. The candidate possesses all the core technical skills requested, has more than the required years of experience, and has a proven track record in the exact responsibilities (performance, accessibility, React/Next.js) outlined in the job description.",
+      "relevance_analysed_at": "2027-01-01T13:12:13.862Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Front-End Developer",
+        "summary": "Front-End Developer with 5 years of experience in React, TypeScript, Next.js, JavaScript, HTML5, CSS3, Tailwind CSS, Jest, React Testing Library, REST APIs, and GraphQL. Built a production appointment booking platform with Next.js and React Hook Form, reducing API response times by optimizing backend webhook processing. Delivered high-performance dashboards using Vite Module Federation and ApexCharts, ensuring consistent UI via Storybook. Built the frontend of AI-powered customer-experience analytics dashboards. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "TypeScript",
+              "Next.js",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "REST APIs",
+              "GraphQL",
+              "React Hook Form",
+              "Zod",
+              "Axios",
+              "JWT Auth",
+              "Postman"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "Vite",
+              "Webpack",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Front_End_Developer.pdf",
+        "created_at": "2027-01-01T13:13:41.080Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2027-01-01T13:18:08.697Z",
+      "contacts_found": 1,
+      "contact_discovery_attempts": 1
     },
     {
       "id": "4cb6171519d0e8eb",
@@ -4358,9 +4483,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-30T12:11:26.089Z",
+      "contacts_discovered_at": "2027-01-01T13:18:16.903Z",
       "contacts_found": 0,
-      "contact_discovery_attempts": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-27T17:15:25.425Z",
       "careers_email": null,
       "digested_at": "2026-12-27T17:20:55.247Z"
@@ -6348,9 +6473,9 @@
       },
       "resume_tailoring_attempts": 1,
       "resume_tailoring_version": 4,
-      "contacts_discovered_at": "2026-12-30T12:11:31.481Z",
-      "contacts_found": 1,
-      "contact_discovery_attempts": 2,
+      "contacts_discovered_at": "2027-01-01T13:18:25.699Z",
+      "contacts_found": 2,
+      "contact_discovery_attempts": 3,
       "careers_fallback_checked_at": "2026-12-27T17:15:25.505Z",
       "careers_email": null,
       "digested_at": "2026-12-27T17:20:55.247Z"
@@ -12381,7 +12506,7 @@
       "contacts_discovered_at": "2026-12-17T16:54:44.485Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-23T19:47:48.928Z",
+      "careers_fallback_checked_at": "2027-01-01T13:19:51.116Z",
       "careers_email": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
     },
@@ -12815,7 +12940,7 @@
       "contacts_discovered_at": "2026-12-12T20:06:28.340Z",
       "contacts_found": 1,
       "contact_discovery_attempts": 1,
-      "careers_fallback_checked_at": "2026-12-24T12:06:10.216Z",
+      "careers_fallback_checked_at": "2027-01-01T13:19:52.066Z",
       "careers_email": null
     },
     {
@@ -12959,7 +13084,7 @@
       "contacts_discovered_at": "2026-12-17T16:55:25.187Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-24T12:06:10.289Z",
+      "careers_fallback_checked_at": "2027-01-01T13:19:52.137Z",
       "careers_email": null
     },
     {
@@ -13111,7 +13236,7 @@
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
       "digested_at": "2026-12-16T06:46:54.992Z",
-      "careers_fallback_checked_at": "2026-12-24T12:06:10.369Z",
+      "careers_fallback_checked_at": "2027-01-01T13:19:52.197Z",
       "careers_email": null
     },
     {
@@ -13165,7 +13290,7 @@
       "contacts_discovered_at": "2026-12-18T06:54:23.067Z",
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-24T12:06:11.473Z",
+      "careers_fallback_checked_at": "2027-01-01T13:19:53.270Z",
       "careers_email": null,
       "digested_at": "2026-12-17T07:39:00.985Z"
     },
@@ -13316,7 +13441,7 @@
       "contacts_found": 2,
       "contact_discovery_attempts": 3,
       "digested_at": "2026-12-16T18:19:18.509Z",
-      "careers_fallback_checked_at": "2026-12-24T12:06:12.189Z",
+      "careers_fallback_checked_at": "2027-01-01T13:19:54.678Z",
       "careers_email": null
     },
     {
@@ -19242,6 +19367,596 @@
       "contacts_discovered_at": "2026-12-31T12:45:19.256Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 1
+    },
+    {
+      "id": "58ab1dd7-d57d-4958-bfb8-b86d63cacee4",
+      "title": "Software Engineer, Frontend (Angular)",
+      "company": "1inch",
+      "location": "Dubai",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Building and maintaining the 1inch dApp using Angular, RxJS, and TypeScript, contributing to technical decision-making and frontend architecture.",
+      "skills": [
+        "Angular",
+        "RxJS",
+        "TypeScript",
+        "SCSS",
+        "CSS",
+        "HTTP"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/1inch/58ab1dd7-d57d-4958-bfb8-b86d63cacee4",
+      "source": "Lever",
+      "status": "rejected",
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": "ROLE_DEAL_BREAKER",
+      "validated_at": "2027-01-01T13:02:34.527Z"
+    },
+    {
+      "id": "4fd613b5-5c89-4758-8514-480b0ef99731",
+      "title": "Senior Frontend Developer (React & React Native)",
+      "company": "Jobgether Partner",
+      "location": "United Arab Emirates",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Senior frontend engineer building web and mobile experiences using React and React Native, focusing on feature delivery, code quality, and performance.",
+      "skills": [
+        "React",
+        "React Native"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/jobgether/4fd613b5-5c89-4758-8514-480b0ef99731",
+      "source": "Lever",
+      "status": "rejected",
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": "ROLE_DEAL_BREAKER",
+      "validated_at": "2027-01-01T13:02:34.527Z"
+    },
+    {
+      "id": "295d21c9-cb8c-4e88-a71e-8ccfe610ec07",
+      "title": "Frontend Developer (React)",
+      "company": "Jobgether Partner",
+      "location": "Saudi Arabia",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Developing and maintaining interactive, responsive, and high-performance web applications using React, contributing to architecture and technical decisions.",
+      "skills": [
+        "React"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/jobgether/295d21c9-cb8c-4e88-a71e-8ccfe610ec07",
+      "source": "Lever",
+      "status": "relevant",
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": null,
+      "validated_at": "2027-01-01T13:02:34.527Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.95,
+      "matched_requirements": [
+        "React",
+        "Frontend development",
+        "Responsive design",
+        "Performance optimization"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job is a strong match for the candidate's expertise in React and frontend architecture. The responsibilities align well with the candidate's background in building complex, high-performance UIs.",
+      "relevance_analysed_at": "2027-01-01T13:12:13.862Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Developer",
+        "summary": "Frontend Developer with 5 years of experience building interactive, responsive, and high-performance web applications using React.js and Next.js. Delivered complex CX analytics dashboards featuring ApexCharts and Vite Module Federation, ensuring consistent performance and state management. Led frontend architecture for medical diagnostics platforms, implementing route-level code splitting and secure authentication. Proven track record in optimizing API response times and maintaining production-grade codebases. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Responsive Design",
+              "Cross-browser Compatibility"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "GraphQL",
+              "Apollo Client",
+              "Axios",
+              "JWT Auth"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Developer.pdf",
+        "created_at": "2027-01-01T13:15:15.121Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4
+    },
+    {
+      "id": "522a7a47-3175-4f94-8c6a-92fab4aa405b",
+      "title": "Frontend Developer (React)",
+      "company": "Jobgether Partner",
+      "location": "United Arab Emirates",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Frontend development role using React for web application product development and maintenance.",
+      "skills": [
+        "React"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/jobgether/522a7a47-3175-4f94-8c6a-92fab4aa405b",
+      "source": "Lever",
+      "status": "relevant",
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": null,
+      "validated_at": "2027-01-01T13:02:34.527Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "React",
+        "Frontend development"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job is a direct match for the candidate's core expertise in React-based frontend development. While the job description is brief, it aligns perfectly with the candidate's target role, location preference (UAE), and primary technical skill set.",
+      "relevance_analysed_at": "2027-01-01T13:12:13.862Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Frontend Developer",
+        "summary": "Frontend Developer with 5 years of experience in React, TypeScript, and modern web application development. Built complex CX analytics dashboards using React, Redux Toolkit, and ApexCharts, delivering actionable insights through interactive data visualization. Developed high-performance booking platforms with Next.js, implementing RTL layouts and i18next for bilingual support. Expert in optimizing API integrations and state management to ensure seamless user experiences. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React",
+              "TypeScript",
+              "Next.js",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "ApexCharts",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "TanStack Query",
+              "Context API",
+              "React Hooks",
+              "React Router"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Postman",
+              "Payment Gateways (Paytm, Razorpay)"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "CI/CD",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira",
+              "npm"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "Arabic & English Localization (i18n)",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Frontend_Developer.pdf",
+        "created_at": "2027-01-01T13:16:32.582Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2027-01-01T13:19:32.957Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "25afc658-bfe6-4ae1-947f-3ebe8d645218",
+      "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
+      "company": "Jobgether Partner",
+      "location": "United Arab Emirates",
+      "work_mode": "Remote",
+      "employment_type": "Contract",
+      "experience_required": null,
+      "description": "Building web applications with React/TypeScript frontend and Java backend, taking ownership of features from design to production.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Java"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/jobgether/25afc658-bfe6-4ae1-947f-3ebe8d645218",
+      "source": "Lever",
+      "status": "blocked_fit_check",
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": null,
+      "validated_at": "2027-01-01T13:02:34.527Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.85,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "Full-stack development",
+        "United Arab Emirates location"
+      ],
+      "missing_requirements": [
+        "Java"
+      ],
+      "relevance_reason": "The job is highly relevant as it matches the candidate's core frontend stack (React/TypeScript), their target role (Full-stack/Software Engineer), and their preferred location (UAE). The candidate's experience with backend integration and feature ownership makes them a strong fit despite the specific requirement for Java.",
+      "relevance_analysed_at": "2027-01-01T13:12:13.862Z",
+      "fit_check": {
+        "hard_blockers": [
+          "Java/Spring role"
+        ],
+        "notes": "title check",
+        "checked_at": "2027-01-01T13:16:32.664Z"
+      }
+    },
+    {
+      "id": "2125aae8-99c2-4a28-9f9a-b99fbfed9392",
+      "title": "Frontend Engineering Lead",
+      "company": "Jobgether Partner",
+      "location": "United Arab Emirates",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Frontend Engineering Lead role in the United Arab Emirates.",
+      "skills": [],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/jobgether/2125aae8-99c2-4a28-9f9a-b99fbfed9392",
+      "source": "Lever",
+      "status": "not_relevant",
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": null,
+      "validated_at": "2027-01-01T13:02:34.527Z",
+      "relevance": "insufficient_information",
+      "relevance_confidence": 0.2,
+      "matched_requirements": [],
+      "missing_requirements": [],
+      "relevance_reason": "The provided job description is extremely sparse, consisting only of the title and location. It lacks any details regarding technical requirements, responsibilities, or seniority expectations, making it impossible to perform a meaningful assessment of relevance.",
+      "relevance_analysed_at": "2027-01-01T13:12:13.862Z"
+    },
+    {
+      "id": "ed9ba781-bd1b-4db1-acfc-bd3c8db05fe7",
+      "title": "Lead Software Engineer (Node.js | React | TypeScript)",
+      "company": "Jobgether Partner",
+      "location": "Saudi Arabia",
+      "work_mode": "Remote",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Lead engineering position focused on Node.js, React, and TypeScript in Saudi Arabia.",
+      "skills": [
+        "Node.js",
+        "React",
+        "TypeScript"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://jobs.lever.co/jobgether/ed9ba781-bd1b-4db1-acfc-bd3c8db05fe7",
+      "source": "Lever",
+      "status": "relevant",
+      "discovered_at": "2027-01-01T13:02:20.933Z",
+      "rejection_reason": null,
+      "validated_at": "2027-01-01T13:02:34.527Z",
+      "relevance": "relevant",
+      "relevance_confidence": 0.75,
+      "matched_requirements": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "missing_requirements": [],
+      "relevance_reason": "The job is highly relevant as it matches the candidate's primary technology stack (React, TypeScript, Node.js) and preferred location (Saudi Arabia). The candidate's 5 years of experience and history of mentoring and architectural work make them a strong fit for a Lead-level role.",
+      "relevance_analysed_at": "2027-01-01T13:12:13.862Z",
+      "resume_plan": {
+        "version": 4,
+        "variant": "frontend",
+        "india": false,
+        "title": "Lead Software Engineer",
+        "summary": "Lead Software Engineer with 5 years of experience in React, TypeScript, and Node.js. Built complex farm management systems and REST APIs using Node.js and Express.js, delivering end-to-end solutions from development to production. Developed high-performance React dashboards and scalable frontend architectures for diverse enterprise platforms. Expert in optimizing application performance, state management, and cross-functional team collaboration. Based in Dubai, available immediately.",
+        "skills": [
+          [
+            "Frontend",
+            [
+              "React.js",
+              "TypeScript",
+              "JavaScript (ES6+)",
+              "HTML5",
+              "CSS3",
+              "Tailwind CSS",
+              "Styled Components",
+              "Storybook",
+              "Responsive Design",
+              "Cross-browser Compatibility",
+              "Figma (design handoff)"
+            ]
+          ],
+          [
+            "State Management",
+            [
+              "Redux Toolkit",
+              "Redux",
+              "Redux-Thunk",
+              "TanStack Query",
+              "Context API",
+              "React Router",
+              "React Hooks"
+            ]
+          ],
+          [
+            "Forms & APIs",
+            [
+              "React Hook Form",
+              "Zod",
+              "Formik",
+              "Yup",
+              "REST APIs",
+              "Axios",
+              "JWT Auth",
+              "Swagger",
+              "Postman",
+              "SSE/WebSockets"
+            ]
+          ],
+          [
+            "Testing",
+            [
+              "Jest",
+              "Vitest",
+              "React Testing Library",
+              "Unit Testing",
+              "Component Testing",
+              "85%+ Test Coverage",
+              "Debugging & Troubleshooting"
+            ]
+          ],
+          [
+            "DevOps & Tools",
+            [
+              "Git",
+              "GitHub",
+              "GitLab",
+              "CI/CD",
+              "Jenkins",
+              "Azure",
+              "Azure Pipelines",
+              "Docker (basic)",
+              "SonarQube",
+              "ESLint",
+              "Vite",
+              "Webpack",
+              "Jira"
+            ]
+          ],
+          [
+            "General",
+            [
+              "Performance Optimization",
+              "Code Splitting",
+              "Lighthouse",
+              "Core Web Vitals",
+              "Accessibility (WCAG)",
+              "RTL/LTR",
+              "Arabic & English Localization (i18n)",
+              "i18next",
+              "Agile/Scrum",
+              "Code Reviews",
+              "Mentoring",
+              "Production Support (11 client environments)"
+            ]
+          ]
+        ],
+        "fileName": "Shoeb_Shaikh_Resume_Lead_Software_Engineer.pdf",
+        "created_at": "2027-01-01T13:17:55.163Z"
+      },
+      "resume_tailoring_attempts": 1,
+      "resume_tailoring_version": 4,
+      "contacts_discovered_at": "2027-01-01T13:19:38.123Z",
+      "contacts_found": 0,
+      "contact_discovery_attempts": 1
+    },
+    {
+      "id": "3412ca42a342ea87",
+      "title": "Full Stack Web Developer",
+      "company": "Dubai Medical University",
+      "location": "Dubai - United Arab Emirates (UAE)",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": "3+ years",
+      "description": "We are looking for a talented and driven Web Developer to join our growing team. In this role, you will design, build, and maintain high-performance websites and digital experiences primarily on WordPress, while owning SEO strategy and ensuring every site we launch is fast, accessible, and built to rank. Key responsibilities include designing and developing WordPress websites from scratch, building responsive interfaces using HTML5, CSS3, JavaScript, Python and PHP, and implementing technical SEO strategies. You will integrate third-party tools, manage web hosting environments, and monitor analytics. You will collaborate with UX/UI designers and content teams to bring projects from concept to launch.",
+      "skills": [
+        "WordPress",
+        "PHP",
+        "HTML5",
+        "CSS3",
+        "SCSS",
+        "JavaScript",
+        "ES6+",
+        "jQuery",
+        "WooCommerce",
+        "SEO",
+        "Git",
+        "GitHub",
+        "cPanel",
+        "Plesk",
+        "WP Engine",
+        "Cloudflare",
+        "AWS",
+        "Figma",
+        "Adobe XD",
+        "Google Analytics",
+        "HubSpot",
+        "React",
+        "Vue.js",
+        "Mailchimp"
+      ],
+      "posted_date": "2026-12-29",
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": true,
+      "posting_time_verified": false,
+      "posting_source_evidence": "Naukrigulf Job Alert email received 2027-01-01T03:28:18.000Z (listed as \"3d\")",
+      "job_url": "https://www.naukrigulf.com/full-stack-web-developer-jobs-in-dubai-uae-in-dubai-medical-university-3-to-8-years-n-cd-342581-jid-281226000070",
+      "source": "Naukrigulf Job Alert",
+      "alert_key": "naukrigulf:dubai medical university|full stack web developer",
+      "status": "rejected",
+      "alert_url": "https://ccs-tracking.naukrigulf.com?data=%7B%22deviceType%22%3A%22WEB%22%2C%22additionalParams%22%3A%7B%7D%2C%22communicationId%22%3A%226b371c29079e41b5abf91499%22%2C%22clickPosition%22%3A8%2C%22communicationType%22%3A%22mail%22%2C%22templateId%22%3A%22ng-reco-mail-tmpl_v2%22%2C%22encRecipientId%22%3A%22412%3ARHc5tDLgElHzT%5C%2F1%2B0Lnt%5C%2F84rSl28daNOZN7oquiZ7aPJWmGMFQOK8w%3D%3D%22%2C%22userId%22%3A%2266684895%22%2C%22eventCode%22%3A%22ng_js_reco_mailer1%22%2C%22encEmail%22%3A%22a2751d74e34bda3f46012dd5f116b4b44b621c5371d5ca57c1e8d253e3fd919fb8197ded423be680%22%2C%22mailType%22%3A%22reco%22%2C%22recipientType%22%3A%22jobseeker%22%2C%22provider%22%3A%22EmailSmtpProviderDRNaukriGulf%22%2C%22mailerId%22%3A%22ng_js_reco_mailer1_20270101%22%2C%22appId%22%3A120%2C%22tenantId%22%3A%222%22%2C%22eventName%22%3A%22communicationClick%22%2C%22initTime%22%3A1798773801384%7D&redirect=https%3A%2F%2Fwww.naukrigulf.com%2Fnglogin%2Fuser%2FmailerLogin%3Fconmailer%3D811b4aca4c1a0c0788d3a3670bf5ae6655430a1ea1376e2e0d825a05690c1245%257C%7E%257Cc2hhaWtoc2hvZWI3MTFAZ21haWwuY29t%257C%252A%252A%252A%252A%257C1%257C%7E%7E%257C1799033006735%26rUrl%3Dhttps%3A%2F%2Fwww.naukrigulf.com%2Ffull-stack-web-developer-jobs-in-dubai-uae-in-dubai-medical-university-3-to-8-years-n-cd-342581-jid-281226000070%253Futm_medium%253Demail%2526utm_source%253Dreco%2526utm_campaign%253DrecoEmail%2526mailerId%253Dng_js_reco_mailer1_20270101%2526lang%253Den%2526filename%253D281226000070%2526jobPosition%253D4%2526utm_term%253D1%26utm_medium%3Demail%26utm_source%3Dreco%26utm_campaign%3DrecoEmail%26mailerId%3Dng_js_reco_mailer1_20270101%26lang%3Den%26filename%3D281226000070%26jobPosition%3D4%26utm_term%3D1",
+      "is_open": true,
+      "enrichment_status": "found",
+      "discovered_at": "2027-01-01T13:02:34.369Z",
+      "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
+      "validated_at": "2027-01-01T13:02:34.527Z"
     }
   ],
   "contacts": [
@@ -61819,15 +62534,15 @@
       "id": "26aeab5b3b60e6d4",
       "job_id": "46ea71eedef3d64a",
       "name": "Shahida Arobi",
-      "role": "HR / Talent Acquisition",
-      "company": "Skillerszone LLC",
+      "role": "Sr. Executive HR & Admin",
+      "company": "SkillersZone LLC",
       "email": null,
       "linkedin_url": "https://www.linkedin.com/in/shahida-arobi-684853395",
       "source_url": "https://www.linkedin.com/in/shahida-arobi-684853395",
-      "source": "LinkedIn",
+      "source": "Public professional profile (LinkedIn)",
       "contact_type": "talent_acquisition",
       "email_verified": false,
-      "evidence": "LinkedIn profile lists 'Executive, HR-Skillers Zone Ltd.' at SkillersZone LLC; profile notes 'recruitment & talent acquisition'. Company page confirms SkillersZone LLC is the employer. No individual email shown; career@skillerszone.com referenced in company hiring posts as recruiting contact.",
+      "evidence": "Shahida Arobi holds a senior HR position at SkillersZone LLC and is actively involved in HR and administrative operations for the organization. As a senior member of the HR team, she is a relevant contact for recruitment and talent acquisition inquiries.",
       "status": "validated",
       "validation_reason": null
     },
@@ -87242,6 +87957,38 @@
       "status": "validated",
       "validation_reason": null,
       "digested_at": "2026-12-31T12:47:02.245Z"
+    },
+    {
+      "id": "3e11b680d98285e8",
+      "job_id": "da70fb095346fb1e",
+      "name": "Audrey Wenjie",
+      "role": "Global Talent Acquisition Partner",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/audrey-wen",
+      "source_url": "https://linkedin.com/in/audrey-wen",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Audrey Wenjie is currently a Global Talent Acquisition Partner at Binance, specifically hiring for Web 3.0 roles as of December 2026. She has been in this role since July 2025 and is actively involved in technical recruiting for the engineering teams.",
+      "status": "validated",
+      "validation_reason": null
+    },
+    {
+      "id": "bb10542c0b2bb010",
+      "job_id": "da70fb095346fb1e",
+      "name": "Danny Duggan",
+      "role": "Talent Acquisition Specialist",
+      "company": "Binance",
+      "email": null,
+      "linkedin_url": "https://linkedin.com/in/danny-duggan-60a7135",
+      "source_url": "https://linkedin.com/in/danny-duggan-60a7135",
+      "source": "LinkedIn",
+      "contact_type": "recruiter",
+      "email_verified": false,
+      "evidence": "Danny Duggan is currently a Talent Acquisition Specialist at Binance based in Dubai, having held the position since January 2025. He actively posts about Binance hiring events and career opportunities in the region.",
+      "status": "validated",
+      "validation_reason": null
     }
   ],
   "outreach": [
@@ -125720,6 +126467,69 @@
       "generated_at": "2026-12-31T12:46:57.468Z",
       "send_status": "rejected",
       "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "46ea71eedef3d64a",
+      "contact_id": "edf7130e7df965b5",
+      "recipient_name": "Shahida Arobi",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/skillerszone/50b219cb-f5e8-423d-9d39-cde0cb714e51",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "46ea71eedef3d64a:edf7130e7df965b5",
+      "generated_at": "2027-01-01T13:19:55.963Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "46ea71eedef3d64a",
+      "contact_id": "9f5dd3d7c5b72a22",
+      "recipient_name": "SkillersZone LLC hiring team",
+      "recipient_email": "career@skillerszone.com",
+      "subject": "Referral request: Front-End Developer at Skillerszone | 5 yrs | Dubai, immediate joiner",
+      "body": "Hello SkillersZone LLC hiring team,\n\nI am writing to express my interest in the Front-End Developer role at Skillerszone. If you feel my background could be a fit, I would really appreciate a referral. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built multi-tenant and AI-powered platforms at Masdr\n\nStrong points for this role:\n- Extensive experience with React, Next.js, and TypeScript\n- Proven track record of 85%+ test coverage using Jest and React Testing Library\n- Expertise in optimizing UI performance and accessibility\n\nJob posting: https://jobs.lever.co/skillerszone/50b219cb-f5e8-423d-9d39-cde0cb714e51\n\nThank you,\nShoeb Shaikh\nshaikhshoeb711@gmail.com | +971 58 142 0380",
+      "job_url": "https://jobs.lever.co/skillerszone/50b219cb-f5e8-423d-9d39-cde0cb714e51",
+      "resume_attachment_required": true,
+      "status": "draft",
+      "id": "46ea71eedef3d64a:9f5dd3d7c5b72a22",
+      "generated_at": "2027-01-01T13:19:57.240Z",
+      "send_status": "sent",
+      "validation_reason": null,
+      "sent_at": "2027-01-01T13:20:06.278Z",
+      "gmail_message_id": "<93ceb31f-66de-eb5d-0d50-b731f9fb0ec2@gmail.com>",
+      "gmail_thread_id": null
+    },
+    {
+      "job_id": "da70fb095346fb1e",
+      "contact_id": "3e11b680d98285e8",
+      "recipient_name": "Audrey Wenjie",
+      "recipient_email": null,
+      "subject": "Referral request: Senior Frontend Engineer - Cloud (Web3) at Binance | 5 yrs | Dubai, immediate joiner",
+      "body": "Hi Audrey,\n\nI am interested in the Senior Frontend Engineer - Cloud (Web3) role at Binance. If you're comfortable doing so, I would really appreciate a referral for this position. I've attached my resume for your reference.\n\nQuick overview:\n- 5 years as a Frontend Engineer (React, Next.js, TypeScript)\n- Based in Dubai, UAE, available to join immediately\n- Most recently built complex NFT marketplace modules and exchange-style interfaces\n\nStrong points for this role:\n- Extensive experience building Web3 applications using Web3.js\n- Proven track record developing high-performance dashboards and data visualizations\n- Strong focus on frontend performance optimization and responsive design\n\nJob posting: https://jobs.lever.co/binance/df5c52ee-4900-44e4-9e08-c96d671aae4b\n\nThank you,\nShoeb Shaikh",
+      "job_url": "https://jobs.lever.co/binance/df5c52ee-4900-44e4-9e08-c96d671aae4b",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "da70fb095346fb1e:3e11b680d98285e8",
+      "generated_at": "2027-01-01T13:19:58.425Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
+    },
+    {
+      "job_id": "da70fb095346fb1e",
+      "contact_id": "bb10542c0b2bb010",
+      "recipient_name": "Danny Duggan",
+      "recipient_email": null,
+      "subject": "",
+      "body": "",
+      "job_url": "https://jobs.lever.co/binance/df5c52ee-4900-44e4-9e08-c96d671aae4b",
+      "resume_attachment_required": true,
+      "status": "blocked_no_verified_email",
+      "id": "da70fb095346fb1e:bb10542c0b2bb010",
+      "generated_at": "2027-01-01T13:19:59.157Z",
+      "send_status": "rejected",
+      "rejection_reason": "NO_VERIFIED_EMAIL"
     }
   ],
   "sent": [
@@ -128647,6 +129457,19 @@
       "gmail_thread_id": null,
       "sent_at": "2026-12-30T12:12:30.605Z",
       "status": "sent"
+    },
+    {
+      "send_key": "46ea71eedef3d64a|9f5dd3d7c5b72a22|career@skillerszone.com",
+      "id": "46ea71eedef3d64a:9f5dd3d7c5b72a22:sent",
+      "job_id": "46ea71eedef3d64a",
+      "contact_id": "9f5dd3d7c5b72a22",
+      "outreach_id": "46ea71eedef3d64a:9f5dd3d7c5b72a22",
+      "recipient_email": "career@skillerszone.com",
+      "subject": "Referral request: Front-End Developer at Skillerszone | 5 yrs | Dubai, immediate joiner",
+      "gmail_message_id": "<93ceb31f-66de-eb5d-0d50-b731f9fb0ec2@gmail.com>",
+      "gmail_thread_id": null,
+      "sent_at": "2027-01-01T13:20:06.278Z",
+      "status": "sent"
     }
   ],
   "processed_alert_emails": [
@@ -130025,6 +130848,22 @@
     {
       "id": "imap:1886093526270193219",
       "processed_at": "2026-12-31T12:36:08.254Z"
+    },
+    {
+      "id": "imap:1886100282483147351",
+      "processed_at": "2027-01-01T13:02:34.445Z"
+    },
+    {
+      "id": "imap:1886151349449775708",
+      "processed_at": "2027-01-01T13:02:34.445Z"
+    },
+    {
+      "id": "imap:1886181165863887989",
+      "processed_at": "2027-01-01T13:02:34.445Z"
+    },
+    {
+      "id": "imap:1886186780631375808",
+      "processed_at": "2027-01-01T13:02:34.445Z"
     }
   ],
   "bounced_emails": [
@@ -130034,5 +130873,5 @@
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2026-12-31T12:35:41.921Z"
+  "last_scheduled_run_at": "2027-01-01T13:02:03.152Z"
 }
