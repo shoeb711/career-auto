@@ -6093,11 +6093,11 @@
       "id": "6756e1b885dabd84",
       "title": "Senior React Developer",
       "company": "FRESME",
-      "location": "Riyadh, Saudi Arabia / Remote",
+      "location": "Riyadh, Saudi Arabia",
       "work_mode": "Hybrid/Remote",
       "employment_type": "Full-time",
       "experience_required": "4+ years",
-      "description": "Building high-performance React applications for ERP and FinTech product suites, including enterprise-grade dashboards and customer-facing platforms.",
+      "description": "Senior React Developer role focusing on enterprise web applications for ERP and FinTech products. Responsible for building high-performance React applications, translating Figma designs, mentoring, and ensuring performance and accessibility.",
       "skills": [
         "React",
         "TypeScript",
@@ -6107,21 +6107,23 @@
         "REST APIs",
         "Vite",
         "Webpack",
-        "Git"
+        "Git",
+        "Next.js",
+        "Figma"
       ],
-      "posted_date": "2026-10-20",
+      "posted_date": "2026-10-19",
       "posted_time": null,
       "posted_at": null,
       "posting_date_verified": true,
       "posting_time_verified": false,
-      "posting_source_evidence": "20 October 2026",
+      "posting_source_evidence": "Posted 19 October 2026",
       "job_url": "https://www.fresme.com/sa/careers/senior-react-developer",
       "source": "FRESME Careers",
       "status": "rejected",
       "rechecked": true,
-      "discovered_at": "2026-12-17T16:47:55.832Z",
+      "discovered_at": "2027-01-02T11:42:09.793Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
-      "validated_at": "2026-12-17T16:48:25.179Z"
+      "validated_at": "2027-01-02T11:42:13.960Z"
     },
     {
       "id": "17df01e8ba5998f9",
@@ -13641,7 +13643,7 @@
       "contacts_discovered_at": "2026-12-20T06:49:12.321Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-24T19:50:56.838Z",
+      "careers_fallback_checked_at": "2027-01-02T11:42:25.764Z",
       "careers_email": null,
       "digested_at": "2026-12-17T16:58:34.738Z"
     },
@@ -14113,7 +14115,7 @@
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
       "digested_at": "2026-12-17T07:39:00.985Z",
-      "careers_fallback_checked_at": "2026-12-24T19:50:57.180Z",
+      "careers_fallback_checked_at": "2027-01-02T11:42:26.535Z",
       "careers_email": null
     },
     {
@@ -14261,7 +14263,7 @@
       "contacts_found": 1,
       "contact_discovery_attempts": 3,
       "digested_at": "2026-12-17T07:39:00.985Z",
-      "careers_fallback_checked_at": "2026-12-24T19:50:58.936Z",
+      "careers_fallback_checked_at": "2027-01-02T11:42:27.992Z",
       "careers_email": null
     },
     {
@@ -14421,7 +14423,7 @@
       "contacts_discovered_at": "2026-12-21T12:09:14.936Z",
       "contacts_found": 0,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-24T19:50:59.014Z",
+      "careers_fallback_checked_at": "2027-01-02T11:42:28.057Z",
       "careers_email": null
     },
     {
@@ -14652,7 +14654,7 @@
       "contacts_found": 2,
       "contact_discovery_attempts": 1,
       "digested_at": "2026-12-17T16:58:34.738Z",
-      "careers_fallback_checked_at": "2026-12-25T11:44:28.555Z",
+      "careers_fallback_checked_at": "2027-01-02T11:42:42.203Z",
       "careers_email": null
     },
     {
@@ -14898,7 +14900,7 @@
       "contacts_discovered_at": "2026-12-23T19:46:46.233Z",
       "contacts_found": 3,
       "contact_discovery_attempts": 3,
-      "careers_fallback_checked_at": "2026-12-25T19:27:58.944Z",
+      "careers_fallback_checked_at": "2027-01-02T11:42:43.475Z",
       "careers_email": null,
       "digested_at": "2026-12-18T14:23:05.181Z"
     },
@@ -19957,6 +19959,122 @@
       "discovered_at": "2027-01-01T13:02:34.369Z",
       "rejection_reason": "OUTSIDE_DISCOVERY_WINDOW",
       "validated_at": "2027-01-01T13:02:34.527Z"
+    },
+    {
+      "id": "b64125561e18a7ac",
+      "title": "Senior Frontend Developer",
+      "company": "Emdad by Elm",
+      "location": "Riyadh, Saudi Arabia",
+      "work_mode": "On-site",
+      "employment_type": "Full-time",
+      "experience_required": null,
+      "description": "Developing and maintaining web application interfaces using React, building reusable UI components, API integration, and optimizing performance for enterprise systems.",
+      "skills": [
+        "React",
+        "Git",
+        "Performance Optimization"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.founditgulf.com/job/sr-react-frontend-developer-emdad-by-elm-saudi-arabia-70391681",
+      "source": "founditgulf",
+      "status": "rejected",
+      "discovered_at": "2027-01-02T11:42:09.793Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2027-01-02T11:42:13.960Z"
+    },
+    {
+      "id": "55c34a31710b65dd",
+      "title": "Senior Frontend Engineer",
+      "company": "BBG-Consulting",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": null,
+      "description": "Senior Frontend Engineer focusing on state management, component architecture, and React-based development for fintech products.",
+      "skills": [
+        "Redux",
+        "React.js",
+        "TypeScript",
+        "React Native",
+        "Next.js",
+        "REST APIs"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.founditgulf.com/search/frontend-engineer-jobs",
+      "source": "founditgulf",
+      "status": "rejected",
+      "discovered_at": "2027-01-02T11:42:09.793Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2027-01-02T11:42:13.960Z"
+    },
+    {
+      "id": "0af661242e049161",
+      "title": "Mobile & Frontend Engineer",
+      "company": "Xovia Technology",
+      "location": "Dubai, United Arab Emirates",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "4 - 9 Years",
+      "description": "Developing accessible multilingual platforms using React Native, Expo, and Next.js with a focus on mobile user experience and performance.",
+      "skills": [
+        "React Native",
+        "Expo",
+        "Next.js"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.naukrigulf.com/react-jobs",
+      "source": "Naukrigulf",
+      "status": "rejected",
+      "discovered_at": "2027-01-02T11:42:09.793Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2027-01-02T11:42:13.960Z"
+    },
+    {
+      "id": "9cd9e39c4c53f7a3",
+      "title": "Senior Frontend Developer",
+      "company": "hyroi solutions",
+      "location": "Doha, Qatar",
+      "work_mode": null,
+      "employment_type": null,
+      "experience_required": "7-9 years",
+      "description": "Senior Frontend Developer role focusing on RTL development and modern React/Next.js stack.",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Next.js App Router",
+        "Jest",
+        "React Testing Library",
+        "Playwright",
+        "OAuth 2.0"
+      ],
+      "posted_date": null,
+      "posted_time": null,
+      "posted_at": null,
+      "posting_date_verified": false,
+      "posting_time_verified": false,
+      "posting_source_evidence": null,
+      "job_url": "https://www.founditgulf.com/search/frontend-engineer-jobs",
+      "source": "founditgulf",
+      "status": "rejected",
+      "discovered_at": "2027-01-02T11:42:09.793Z",
+      "rejection_reason": "POSTING_DATE_UNVERIFIED",
+      "validated_at": "2027-01-02T11:42:13.960Z"
     }
   ],
   "contacts": [
@@ -126495,7 +126613,7 @@
       "status": "draft",
       "id": "46ea71eedef3d64a:9f5dd3d7c5b72a22",
       "generated_at": "2027-01-01T13:19:57.240Z",
-      "send_status": "sent",
+      "send_status": "bounced",
       "validation_reason": null,
       "sent_at": "2027-01-01T13:20:06.278Z",
       "gmail_message_id": "<93ceb31f-66de-eb5d-0d50-b731f9fb0ec2@gmail.com>",
@@ -130864,14 +130982,79 @@
     {
       "id": "imap:1886186780631375808",
       "processed_at": "2027-01-01T13:02:34.445Z"
+    },
+    {
+      "id": "imap:1886187539957984060",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886188713892829722",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886189546282824013",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886191193302234723",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886196265193302117",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886203814794154662",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886207167640436815",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886207596543481831",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886211363432971383",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886218914534201650",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886230350128070607",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886242098519492432",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886249112042559286",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886256663748431019",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886264211803014739",
+      "processed_at": "2027-01-02T11:42:13.860Z"
+    },
+    {
+      "id": "imap:1886271761896266603",
+      "processed_at": "2027-01-02T11:42:13.860Z"
     }
   ],
   "bounced_emails": [
     "ancy@circles.asia",
+    "career@skillerszone.com",
     "careers@stc.com.sa",
     "hello@ruya.ai",
     "info@wassel.re",
     "recruitment.sg@circles.asia"
   ],
-  "last_scheduled_run_at": "2027-01-01T13:02:03.152Z"
+  "last_scheduled_run_at": "2027-01-02T11:41:50.611Z"
 }
